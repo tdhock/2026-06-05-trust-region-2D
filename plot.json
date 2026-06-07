@@ -1,0 +1,9114 @@
+{
+ "geoms": {
+ "geom1_line_steps": {
+ "geom": "line",
+"classed": "geom1_line_steps",
+"aes": {
+"x": "step.num",
+"y": "value",
+"showSelected1": "x.start",
+"showSelected2": "Delta.start"
+},
+"params": {
+ "na.rm": false,
+"na.rm": false,
+"showSelected": [ "x.start", "Delta.start" ],
+"help_showSelected": [ "x.start", "Delta.start" ] 
+},
+"types": {
+"y": "numeric",
+"x": "numeric",
+"showSelected1": "character",
+"showSelected2": "numeric",
+"PANEL": "factor",
+"group": "character"
+},
+"chunk_order": [
+ "Delta.start" 
+],
+"nest_order": [
+ "showSelected1",
+"PANEL" 
+],
+"subset_order": [
+ "showSelected1",
+"PANEL" 
+],
+"chunks": {
+ "0.015625": 1,
+"0.0625": 2,
+"0.25": 3,
+"1": 4,
+"4": 5,
+"16": 6,
+"64": 7 
+},
+"total": 7,
+"chunk_info": {
+ "geom1_line_steps_chunk1.tsv": {
+ "bytes":    77964,
+"rows": 2946 
+},
+"geom1_line_steps_chunk2.tsv": {
+ "bytes":    65888,
+"rows": 2499 
+},
+"geom1_line_steps_chunk3.tsv": {
+ "bytes":    54551,
+"rows": 2073 
+},
+"geom1_line_steps_chunk4.tsv": {
+ "bytes":    46573,
+"rows": 1773 
+},
+"geom1_line_steps_chunk5.tsv": {
+ "bytes":    47319,
+"rows": 1803 
+},
+"geom1_line_steps_chunk6.tsv": {
+ "bytes":    60443,
+"rows": 2304 
+},
+"geom1_line_steps_chunk7.tsv": {
+ "bytes":    74124,
+"rows": 2817 
+} 
+} 
+},
+"geom2_text_steps": {
+ "geom": "text",
+"classed": "geom2_text_steps",
+"aes": {
+"x": "step.num",
+"y": "-Inf",
+"label": "substr(next.action, 1, 1)",
+"showSelected1": "x.start",
+"showSelected2": "Delta.start"
+},
+"params": {
+ "parse": false,
+"check_overlap": false,
+"na.rm": false,
+"na.rm": false,
+"showSelected": [ "x.start", "Delta.start" ],
+"help_showSelected": [ "x.start", "Delta.start" ] 
+},
+"types": {
+"y": "numeric",
+"x": "numeric",
+"label": "character",
+"showSelected1": "character",
+"showSelected2": "numeric",
+"PANEL": "factor",
+"group": "character"
+},
+"chunk_order": [
+ "Delta.start" 
+],
+"nest_order": [
+ "showSelected1",
+"PANEL" 
+],
+"subset_order": [
+ "showSelected1",
+"PANEL" 
+],
+"columns": {
+ "common": [
+ "group",
+"PANEL",
+"y" 
+] 
+},
+"chunks": {
+ "0.015625": 1,
+"0.0625": 2,
+"0.25": 3,
+"1": 4,
+"4": 5,
+"16": 6,
+"64": 7 
+},
+"total": 7,
+"chunk_info": {
+ "geom2_text_steps_chunk_common.tsv": {
+ "bytes":       36,
+"rows": 1 
+},
+"geom2_text_steps_chunk1.tsv": {
+ "bytes":    15816,
+"rows": 982 
+},
+"geom2_text_steps_chunk2.tsv": {
+ "bytes":    13326,
+"rows": 833 
+},
+"geom2_text_steps_chunk3.tsv": {
+ "bytes":    11009,
+"rows": 691 
+},
+"geom2_text_steps_chunk4.tsv": {
+ "bytes":     9421,
+"rows": 591 
+},
+"geom2_text_steps_chunk5.tsv": {
+ "bytes":     9572,
+"rows": 601 
+},
+"geom2_text_steps_chunk6.tsv": {
+ "bytes":    12289,
+"rows": 768 
+},
+"geom2_text_steps_chunk7.tsv": {
+ "bytes":    15164,
+"rows": 939 
+} 
+} 
+},
+"geom3_tallrect_steps": {
+ "geom": "tallrect",
+"classed": "geom3_tallrect_steps",
+"aes": {
+"key": "key",
+"xmin": "min",
+"xmax": "max",
+"clickSelects.variable": "var",
+"clickSelects.value": "click.val",
+"showSelected.variable": "var",
+"showSelected.value": "show.val"
+},
+"params": {
+ "na.rm": false,
+"na.rm": false,
+"alpha":      0.5,
+"showSelected": "show.val",
+"clickSelects": "click.val",
+"help_showSelected": "step.num",
+"help_clickSelects": "step.num" 
+},
+"types": {
+"xmin": "numeric",
+"xmax": "numeric",
+"key": "character",
+"clickSelects.variable": "character",
+"clickSelects.value": "numeric",
+"showSelected.variable": "character",
+"showSelected.value": "numeric",
+"PANEL": "factor",
+"group": "character"
+},
+"chunk_order": [],
+"nest_order": [
+ "PANEL",
+"showSelected.variable",
+"showSelected.value" 
+],
+"subset_order": [
+ "PANEL",
+"showSelected.variable" 
+],
+"chunks": 1,
+"total": 1,
+"chunk_info": {
+ "geom3_tallrect_steps_chunk1.tsv": {
+ "bytes":    46722,
+"rows": 1200 
+} 
+} 
+},
+"geom4_point_steps": {
+ "geom": "point",
+"classed": "geom4_point_steps",
+"aes": {
+"x": "0",
+"y": "log2(Delta.start)",
+"clickSelects": "Delta.start"
+},
+"params": {
+ "na.rm": false,
+"na.rm": false,
+"size":        7,
+"fill": "#FFFFFF",
+"colour": "#000000",
+"clickSelects": "Delta.start",
+"help_clickSelects": "Delta.start" 
+},
+"types": {
+"y": "numeric",
+"x": "numeric",
+"clickSelects": "numeric",
+"PANEL": "factor",
+"group": "character"
+},
+"chunk_order": [],
+"nest_order": [
+ "PANEL" 
+],
+"subset_order": [
+ "PANEL" 
+],
+"chunks": 1,
+"total": 1,
+"chunk_info": {
+ "geom4_point_steps_chunk1.tsv": {
+ "bytes":       99,
+"rows": 7 
+} 
+} 
+},
+"geom5_text_steps": {
+ "geom": "text",
+"classed": "geom5_text_steps",
+"aes": {
+"x": "0",
+"y": "log2(Delta.start) - 0.5",
+"label": "step.num",
+"clickSelects": "Delta.start",
+"showSelected1": "x.start"
+},
+"params": {
+ "parse": false,
+"check_overlap": false,
+"na.rm": false,
+"na.rm": false,
+"colour": "#FF0000",
+"clickSelects": "Delta.start",
+"showSelected": "x.start",
+"help_clickSelects": "Delta.start",
+"help_showSelected": "x.start" 
+},
+"types": {
+"y": "numeric",
+"x": "numeric",
+"label": "numeric",
+"clickSelects": "numeric",
+"showSelected1": "character",
+"PANEL": "factor",
+"group": "character"
+},
+"chunk_order": [],
+"nest_order": [
+ "showSelected1",
+"PANEL" 
+],
+"subset_order": [
+ "showSelected1",
+"PANEL" 
+],
+"chunks": 1,
+"total": 1,
+"chunk_info": {
+ "geom5_text_steps_chunk1.tsv": {
+ "bytes":    14368,
+"rows": 567 
+} 
+} 
+},
+"geom6_tile_variables": {
+ "geom": "rect",
+"classed": "geom6_tile_variables",
+"aes": {
+"x": "V1",
+"y": "V2",
+"fill": "log10.f"
+},
+"params": {
+ "na.rm": false,
+"na.rm": false,
+"colour": "transparent" 
+},
+"types": {
+"fill": "rgb",
+"x": "numeric",
+"y": "numeric",
+"PANEL": "integer",
+"group": "character",
+"xmin": "numeric",
+"xmax": "numeric",
+"ymin": "numeric",
+"ymax": "numeric"
+},
+"chunk_order": [],
+"nest_order": [],
+"subset_order": [],
+"chunks": 1,
+"total": 1,
+"chunk_info": {
+ "geom6_tile_variables_chunk1.tsv": {
+ "bytes":   456145,
+"rows": 10201 
+} 
+} 
+},
+"geom7_path_variables": {
+ "geom": "path",
+"classed": "geom7_path_variables",
+"aes": {
+"x": "x",
+"y": "y",
+"group": "1",
+"key": "1",
+"showSelected1": "x.start",
+"showSelected2": "Delta.start",
+"showSelected3": "step.num"
+},
+"params": {
+ "lineend": "butt",
+"linejoin": "round",
+"linemitre":        1,
+"na.rm": false,
+"na.rm": false,
+"showSelected": [ "x.start", "Delta.start", "step.num" ],
+"help_showSelected": [ "x.start", "Delta.start", "step.num" ] 
+},
+"types": {
+"x": "numeric",
+"y": "numeric",
+"group": "character",
+"key": "numeric",
+"showSelected1": "character",
+"showSelected2": "numeric",
+"showSelected3": "numeric",
+"PANEL": "integer"
+},
+"chunk_order": [
+ "x.start",
+"Delta.start" 
+],
+"nest_order": [
+ "showSelected3",
+"group" 
+],
+"subset_order": [
+ "showSelected3" 
+],
+"chunks": {
+ "-4.0, -4.0": {
+ "0.015625": 1,
+"0.0625": 2,
+"0.25": 3,
+"1": 4,
+"4": 5,
+"16": 6,
+"64": 7 
+},
+"-4.0, -3.0": {
+ "0.015625": 8,
+"0.0625": 9,
+"0.25": 10,
+"1": 11,
+"4": 12,
+"16": 13,
+"64": 14 
+},
+"-4.0, -2.0": {
+ "0.015625": 15,
+"0.0625": 16,
+"0.25": 17,
+"1": 18,
+"4": 19,
+"16": 20,
+"64": 21 
+},
+"-4.0, -1.0": {
+ "0.015625": 22,
+"0.0625": 23,
+"0.25": 24,
+"1": 25,
+"4": 26,
+"16": 27,
+"64": 28 
+},
+"-4.0, 0.0": {
+ "0.015625": 29,
+"0.0625": 30,
+"0.25": 31,
+"1": 32,
+"4": 33,
+"16": 34,
+"64": 35 
+},
+"-4.0, 1.0": {
+ "0.015625": 36,
+"0.0625": 37,
+"0.25": 38,
+"1": 39,
+"4": 40,
+"16": 41,
+"64": 42 
+},
+"-4.0, 2.0": {
+ "0.015625": 43,
+"0.0625": 44,
+"0.25": 45,
+"1": 46,
+"4": 47,
+"16": 48,
+"64": 49 
+},
+"-4.0, 3.0": {
+ "0.015625": 50,
+"0.0625": 51,
+"0.25": 52,
+"1": 53,
+"4": 54,
+"16": 55,
+"64": 56 
+},
+"-4.0, 4.0": {
+ "0.015625": 57,
+"0.0625": 58,
+"0.25": 59,
+"1": 60,
+"4": 61,
+"16": 62,
+"64": 63 
+},
+"-3.0, -4.0": {
+ "0.015625": 64,
+"0.0625": 65,
+"0.25": 66,
+"1": 67,
+"4": 68,
+"16": 69,
+"64": 70 
+},
+"-3.0, -3.0": {
+ "0.015625": 71,
+"0.0625": 72,
+"0.25": 73,
+"1": 74,
+"4": 75,
+"16": 76,
+"64": 77 
+},
+"-3.0, -2.0": {
+ "0.015625": 78,
+"0.0625": 79,
+"0.25": 80,
+"1": 81,
+"4": 82,
+"16": 83,
+"64": 84 
+},
+"-3.0, -1.0": {
+ "0.015625": 85,
+"0.0625": 86,
+"0.25": 87,
+"1": 88,
+"4": 89,
+"16": 90,
+"64": 91 
+},
+"-3.0, 0.0": {
+ "0.015625": 92,
+"0.0625": 93,
+"0.25": 94,
+"1": 95,
+"4": 96,
+"16": 97,
+"64": 98 
+},
+"-3.0, 1.0": {
+ "0.015625": 99,
+"0.0625": 100,
+"0.25": 101,
+"1": 102,
+"4": 103,
+"16": 104,
+"64": 105 
+},
+"-3.0, 2.0": {
+ "0.015625": 106,
+"0.0625": 107,
+"0.25": 108,
+"1": 109,
+"4": 110,
+"16": 111,
+"64": 112 
+},
+"-3.0, 3.0": {
+ "0.015625": 113,
+"0.0625": 114,
+"0.25": 115,
+"1": 116,
+"4": 117,
+"16": 118,
+"64": 119 
+},
+"-3.0, 4.0": {
+ "0.015625": 120,
+"0.0625": 121,
+"0.25": 122,
+"1": 123,
+"4": 124,
+"16": 125,
+"64": 126 
+},
+"-2.0, -4.0": {
+ "0.015625": 127,
+"0.0625": 128,
+"0.25": 129,
+"1": 130,
+"4": 131,
+"16": 132,
+"64": 133 
+},
+"-2.0, -3.0": {
+ "0.015625": 134,
+"0.0625": 135,
+"0.25": 136,
+"1": 137,
+"4": 138,
+"16": 139,
+"64": 140 
+},
+"-2.0, -2.0": {
+ "0.015625": 141,
+"0.0625": 142,
+"0.25": 143,
+"1": 144,
+"4": 145,
+"16": 146,
+"64": 147 
+},
+"-2.0, -1.0": {
+ "0.015625": 148,
+"0.0625": 149,
+"0.25": 150,
+"1": 151,
+"4": 152,
+"16": 153,
+"64": 154 
+},
+"-2.0, 0.0": {
+ "0.015625": 155,
+"0.0625": 156,
+"0.25": 157,
+"1": 158,
+"4": 159,
+"16": 160,
+"64": 161 
+},
+"-2.0, 1.0": {
+ "0.015625": 162,
+"0.0625": 163,
+"0.25": 164,
+"1": 165,
+"4": 166,
+"16": 167,
+"64": 168 
+},
+"-2.0, 2.0": {
+ "0.015625": 169,
+"0.0625": 170,
+"0.25": 171,
+"1": 172,
+"4": 173,
+"16": 174,
+"64": 175 
+},
+"-2.0, 3.0": {
+ "0.015625": 176,
+"0.0625": 177,
+"0.25": 178,
+"1": 179,
+"4": 180,
+"16": 181,
+"64": 182 
+},
+"-2.0, 4.0": {
+ "0.015625": 183,
+"0.0625": 184,
+"0.25": 185,
+"1": 186,
+"4": 187,
+"16": 188,
+"64": 189 
+},
+"-1.0, -4.0": {
+ "0.015625": 190,
+"0.0625": 191,
+"0.25": 192,
+"1": 193,
+"4": 194,
+"16": 195,
+"64": 196 
+},
+"-1.0, -3.0": {
+ "0.015625": 197,
+"0.0625": 198,
+"0.25": 199,
+"1": 200,
+"4": 201,
+"16": 202,
+"64": 203 
+},
+"-1.0, -2.0": {
+ "0.015625": 204,
+"0.0625": 205,
+"0.25": 206,
+"1": 207,
+"4": 208,
+"16": 209,
+"64": 210 
+},
+"-1.0, -1.0": {
+ "0.015625": 211,
+"0.0625": 212,
+"0.25": 213,
+"1": 214,
+"4": 215,
+"16": 216,
+"64": 217 
+},
+"-1.0, 0.0": {
+ "0.015625": 218,
+"0.0625": 219,
+"0.25": 220,
+"1": 221,
+"4": 222,
+"16": 223,
+"64": 224 
+},
+"-1.0, 1.0": {
+ "0.015625": 225,
+"0.0625": 226,
+"0.25": 227,
+"1": 228,
+"4": 229,
+"16": 230,
+"64": 231 
+},
+"-1.0, 2.0": {
+ "0.015625": 232,
+"0.0625": 233,
+"0.25": 234,
+"1": 235,
+"4": 236,
+"16": 237,
+"64": 238 
+},
+"-1.0, 3.0": {
+ "0.015625": 239,
+"0.0625": 240,
+"0.25": 241,
+"1": 242,
+"4": 243,
+"16": 244,
+"64": 245 
+},
+"-1.0, 4.0": {
+ "0.015625": 246,
+"0.0625": 247,
+"0.25": 248,
+"1": 249,
+"4": 250,
+"16": 251,
+"64": 252 
+},
+"0.0, -4.0": {
+ "0.015625": 253,
+"0.0625": 254,
+"0.25": 255,
+"1": 256,
+"4": 257,
+"16": 258,
+"64": 259 
+},
+"0.0, -3.0": {
+ "0.015625": 260,
+"0.0625": 261,
+"0.25": 262,
+"1": 263,
+"4": 264,
+"16": 265,
+"64": 266 
+},
+"0.0, -2.0": {
+ "0.015625": 267,
+"0.0625": 268,
+"0.25": 269,
+"1": 270,
+"4": 271,
+"16": 272,
+"64": 273 
+},
+"0.0, -1.0": {
+ "0.015625": 274,
+"0.0625": 275,
+"0.25": 276,
+"1": 277,
+"4": 278,
+"16": 279,
+"64": 280 
+},
+"0.0, 0.0": {
+ "0.015625": 281,
+"0.0625": 282,
+"0.25": 283,
+"1": 284,
+"4": 285,
+"16": 286,
+"64": 287 
+},
+"0.0, 1.0": {
+ "0.015625": 288,
+"0.0625": 289,
+"0.25": 290,
+"1": 291,
+"4": 292,
+"16": 293,
+"64": 294 
+},
+"0.0, 2.0": {
+ "0.015625": 295,
+"0.0625": 296,
+"0.25": 297,
+"1": 298,
+"4": 299,
+"16": 300,
+"64": 301 
+},
+"0.0, 3.0": {
+ "0.015625": 302,
+"0.0625": 303,
+"0.25": 304,
+"1": 305,
+"4": 306,
+"16": 307,
+"64": 308 
+},
+"0.0, 4.0": {
+ "0.015625": 309,
+"0.0625": 310,
+"0.25": 311,
+"1": 312,
+"4": 313,
+"16": 314,
+"64": 315 
+},
+"1.0, -4.0": {
+ "0.015625": 316,
+"0.0625": 317,
+"0.25": 318,
+"1": 319,
+"4": 320,
+"16": 321,
+"64": 322 
+},
+"1.0, -3.0": {
+ "0.015625": 323,
+"0.0625": 324,
+"0.25": 325,
+"1": 326,
+"4": 327,
+"16": 328,
+"64": 329 
+},
+"1.0, -2.0": {
+ "0.015625": 330,
+"0.0625": 331,
+"0.25": 332,
+"1": 333,
+"4": 334,
+"16": 335,
+"64": 336 
+},
+"1.0, -1.0": {
+ "0.015625": 337,
+"0.0625": 338,
+"0.25": 339,
+"1": 340,
+"4": 341,
+"16": 342,
+"64": 343 
+},
+"1.0, 0.0": {
+ "0.015625": 344,
+"0.0625": 345,
+"0.25": 346,
+"1": 347,
+"4": 348,
+"16": 349,
+"64": 350 
+},
+"1.0, 1.0": {
+ "0.015625": 351,
+"0.0625": 352,
+"0.25": 353,
+"1": 354,
+"4": 355,
+"16": 356,
+"64": 357 
+},
+"1.0, 2.0": {
+ "0.015625": 358,
+"0.0625": 359,
+"0.25": 360,
+"1": 361,
+"4": 362,
+"16": 363,
+"64": 364 
+},
+"1.0, 3.0": {
+ "0.015625": 365,
+"0.0625": 366,
+"0.25": 367,
+"1": 368,
+"4": 369,
+"16": 370,
+"64": 371 
+},
+"1.0, 4.0": {
+ "0.015625": 372,
+"0.0625": 373,
+"0.25": 374,
+"1": 375,
+"4": 376,
+"16": 377,
+"64": 378 
+},
+"2.0, -4.0": {
+ "0.015625": 379,
+"0.0625": 380,
+"0.25": 381,
+"1": 382,
+"4": 383,
+"16": 384,
+"64": 385 
+},
+"2.0, -3.0": {
+ "0.015625": 386,
+"0.0625": 387,
+"0.25": 388,
+"1": 389,
+"4": 390,
+"16": 391,
+"64": 392 
+},
+"2.0, -2.0": {
+ "0.015625": 393,
+"0.0625": 394,
+"0.25": 395,
+"1": 396,
+"4": 397,
+"16": 398,
+"64": 399 
+},
+"2.0, -1.0": {
+ "0.015625": 400,
+"0.0625": 401,
+"0.25": 402,
+"1": 403,
+"4": 404,
+"16": 405,
+"64": 406 
+},
+"2.0, 0.0": {
+ "0.015625": 407,
+"0.0625": 408,
+"0.25": 409,
+"1": 410,
+"4": 411,
+"16": 412,
+"64": 413 
+},
+"2.0, 1.0": {
+ "0.015625": 414,
+"0.0625": 415,
+"0.25": 416,
+"1": 417,
+"4": 418,
+"16": 419,
+"64": 420 
+},
+"2.0, 2.0": {
+ "0.015625": 421,
+"0.0625": 422,
+"0.25": 423,
+"1": 424,
+"4": 425,
+"16": 426,
+"64": 427 
+},
+"2.0, 3.0": {
+ "0.015625": 428,
+"0.0625": 429,
+"0.25": 430,
+"1": 431,
+"4": 432,
+"16": 433,
+"64": 434 
+},
+"2.0, 4.0": {
+ "0.015625": 435,
+"0.0625": 436,
+"0.25": 437,
+"1": 438,
+"4": 439,
+"16": 440,
+"64": 441 
+},
+"3.0, -4.0": {
+ "0.015625": 442,
+"0.0625": 443,
+"0.25": 444,
+"1": 445,
+"4": 446,
+"16": 447,
+"64": 448 
+},
+"3.0, -3.0": {
+ "0.015625": 449,
+"0.0625": 450,
+"0.25": 451,
+"1": 452,
+"4": 453,
+"16": 454,
+"64": 455 
+},
+"3.0, -2.0": {
+ "0.015625": 456,
+"0.0625": 457,
+"0.25": 458,
+"1": 459,
+"4": 460,
+"16": 461,
+"64": 462 
+},
+"3.0, -1.0": {
+ "0.015625": 463,
+"0.0625": 464,
+"0.25": 465,
+"1": 466,
+"4": 467,
+"16": 468,
+"64": 469 
+},
+"3.0, 0.0": {
+ "0.015625": 470,
+"0.0625": 471,
+"0.25": 472,
+"1": 473,
+"4": 474,
+"16": 475,
+"64": 476 
+},
+"3.0, 1.0": {
+ "0.015625": 477,
+"0.0625": 478,
+"0.25": 479,
+"1": 480,
+"4": 481,
+"16": 482,
+"64": 483 
+},
+"3.0, 3.0": {
+ "0.015625": 484,
+"0.0625": 485,
+"0.25": 486,
+"1": 487,
+"4": 488,
+"16": 489,
+"64": 490 
+},
+"3.0, 4.0": {
+ "0.015625": 491,
+"0.0625": 492,
+"0.25": 493,
+"1": 494,
+"4": 495,
+"16": 496,
+"64": 497 
+},
+"4.0, -4.0": {
+ "0.015625": 498,
+"0.0625": 499,
+"0.25": 500,
+"1": 501,
+"4": 502,
+"16": 503,
+"64": 504 
+},
+"4.0, -3.0": {
+ "0.015625": 505,
+"0.0625": 506,
+"0.25": 507,
+"1": 508,
+"4": 509,
+"16": 510,
+"64": 511 
+},
+"4.0, -2.0": {
+ "0.015625": 512,
+"0.0625": 513,
+"0.25": 514,
+"1": 515,
+"4": 516,
+"16": 517,
+"64": 518 
+},
+"4.0, -1.0": {
+ "0.015625": 519,
+"0.0625": 520,
+"0.25": 521,
+"1": 522,
+"4": 523,
+"16": 524,
+"64": 525 
+},
+"4.0, 0.0": {
+ "0.015625": 526,
+"0.0625": 527,
+"0.25": 528,
+"1": 529,
+"4": 530,
+"16": 531,
+"64": 532 
+},
+"4.0, 1.0": {
+ "0.015625": 533,
+"0.0625": 534,
+"0.25": 535,
+"1": 536,
+"4": 537,
+"16": 538,
+"64": 539 
+},
+"4.0, 2.0": {
+ "0.015625": 540,
+"0.0625": 541,
+"0.25": 542,
+"1": 543,
+"4": 544,
+"16": 545,
+"64": 546 
+},
+"4.0, 3.0": {
+ "0.015625": 547,
+"0.0625": 548,
+"0.25": 549,
+"1": 550,
+"4": 551,
+"16": 552,
+"64": 553 
+},
+"4.0, 4.0": {
+ "0.015625": 554,
+"0.0625": 555,
+"0.25": 556,
+"1": 557,
+"4": 558,
+"16": 559,
+"64": 560 
+} 
+},
+"total": 560,
+"chunk_info": {
+ "geom7_path_variables_chunk1.tsv": {
+ "bytes":    71580,
+"rows": 1800 
+},
+"geom7_path_variables_chunk2.tsv": {
+ "bytes":    55664,
+"rows": 1400 
+},
+"geom7_path_variables_chunk3.tsv": {
+ "bytes":    39728,
+"rows": 1000 
+},
+"geom7_path_variables_chunk4.tsv": {
+ "bytes":    39782,
+"rows": 1000 
+},
+"geom7_path_variables_chunk5.tsv": {
+ "bytes":    31255,
+"rows": 1000 
+},
+"geom7_path_variables_chunk6.tsv": {
+ "bytes":    19186,
+"rows": 1000 
+},
+"geom7_path_variables_chunk7.tsv": {
+ "bytes":    14486,
+"rows": 1000 
+},
+"geom7_path_variables_chunk8.tsv": {
+ "bytes":    63584,
+"rows": 1600 
+},
+"geom7_path_variables_chunk9.tsv": {
+ "bytes":    47724,
+"rows": 1200 
+},
+"geom7_path_variables_chunk10.tsv": {
+ "bytes":    39758,
+"rows": 1000 
+},
+"geom7_path_variables_chunk11.tsv": {
+ "bytes":    31781,
+"rows": 800 
+},
+"geom7_path_variables_chunk12.tsv": {
+ "bytes":    25160,
+"rows": 800 
+},
+"geom7_path_variables_chunk13.tsv": {
+ "bytes":    15333,
+"rows": 800 
+},
+"geom7_path_variables_chunk14.tsv": {
+ "bytes":    11587,
+"rows": 800 
+},
+"geom7_path_variables_chunk15.tsv": {
+ "bytes":    87628,
+"rows": 2200 
+},
+"geom7_path_variables_chunk16.tsv": {
+ "bytes":    71573,
+"rows": 1800 
+},
+"geom7_path_variables_chunk17.tsv": {
+ "bytes":    55626,
+"rows": 1400 
+},
+"geom7_path_variables_chunk18.tsv": {
+ "bytes":    45913,
+"rows": 1200 
+},
+"geom7_path_variables_chunk19.tsv": {
+ "bytes":    48650,
+"rows": 1400 
+},
+"geom7_path_variables_chunk20.tsv": {
+ "bytes":    51191,
+"rows": 2000 
+},
+"geom7_path_variables_chunk21.tsv": {
+ "bytes":    35760,
+"rows": 2200 
+},
+"geom7_path_variables_chunk22.tsv": {
+ "bytes":    94327,
+"rows": 2400 
+},
+"geom7_path_variables_chunk23.tsv": {
+ "bytes":    77792,
+"rows": 2000 
+},
+"geom7_path_variables_chunk24.tsv": {
+ "bytes":    71836,
+"rows": 1800 
+},
+"geom7_path_variables_chunk25.tsv": {
+ "bytes":    45795,
+"rows": 1200 
+},
+"geom7_path_variables_chunk26.tsv": {
+ "bytes":    50616,
+"rows": 1400 
+},
+"geom7_path_variables_chunk27.tsv": {
+ "bytes":    39720,
+"rows": 2000 
+},
+"geom7_path_variables_chunk28.tsv": {
+ "bytes":    38599,
+"rows": 2600 
+},
+"geom7_path_variables_chunk29.tsv": {
+ "bytes":    95576,
+"rows": 2400 
+},
+"geom7_path_variables_chunk30.tsv": {
+ "bytes":    85982,
+"rows": 2200 
+},
+"geom7_path_variables_chunk31.tsv": {
+ "bytes":    62435,
+"rows": 1600 
+},
+"geom7_path_variables_chunk32.tsv": {
+ "bytes":    63841,
+"rows": 1600 
+},
+"geom7_path_variables_chunk33.tsv": {
+ "bytes":    38293,
+"rows": 1200 
+},
+"geom7_path_variables_chunk34.tsv": {
+ "bytes":    51719,
+"rows": 2000 
+},
+"geom7_path_variables_chunk35.tsv": {
+ "bytes":    42208,
+"rows": 2600 
+},
+"geom7_path_variables_chunk36.tsv": {
+ "bytes":   102099,
+"rows": 2600 
+},
+"geom7_path_variables_chunk37.tsv": {
+ "bytes":    85982,
+"rows": 2200 
+},
+"geom7_path_variables_chunk38.tsv": {
+ "bytes":    70177,
+"rows": 1800 
+},
+"geom7_path_variables_chunk39.tsv": {
+ "bytes":    54726,
+"rows": 1400 
+},
+"geom7_path_variables_chunk40.tsv": {
+ "bytes":    44502,
+"rows": 1200 
+},
+"geom7_path_variables_chunk41.tsv": {
+ "bytes":    51266,
+"rows": 2000 
+},
+"geom7_path_variables_chunk42.tsv": {
+ "bytes":    41228,
+"rows": 2600 
+},
+"geom7_path_variables_chunk43.tsv": {
+ "bytes":    85474,
+"rows": 2200 
+},
+"geom7_path_variables_chunk44.tsv": {
+ "bytes":    69908,
+"rows": 1800 
+},
+"geom7_path_variables_chunk45.tsv": {
+ "bytes":    54369,
+"rows": 1400 
+},
+"geom7_path_variables_chunk46.tsv": {
+ "bytes":    46568,
+"rows": 1200 
+},
+"geom7_path_variables_chunk47.tsv": {
+ "bytes":    51026,
+"rows": 1400 
+},
+"geom7_path_variables_chunk48.tsv": {
+ "bytes":    47993,
+"rows": 1800 
+},
+"geom7_path_variables_chunk49.tsv": {
+ "bytes":    28376,
+"rows": 1800 
+},
+"geom7_path_variables_chunk50.tsv": {
+ "bytes":    77539,
+"rows": 2000 
+},
+"geom7_path_variables_chunk51.tsv": {
+ "bytes":    62053,
+"rows": 1600 
+},
+"geom7_path_variables_chunk52.tsv": {
+ "bytes":    46463,
+"rows": 1200 
+},
+"geom7_path_variables_chunk53.tsv": {
+ "bytes":    38740,
+"rows": 1000 
+},
+"geom7_path_variables_chunk54.tsv": {
+ "bytes":    31813,
+"rows": 1000 
+},
+"geom7_path_variables_chunk55.tsv": {
+ "bytes":    19026,
+"rows": 1000 
+},
+"geom7_path_variables_chunk56.tsv": {
+ "bytes":    14520,
+"rows": 1000 
+},
+"geom7_path_variables_chunk57.tsv": {
+ "bytes":    77491,
+"rows": 2000 
+},
+"geom7_path_variables_chunk58.tsv": {
+ "bytes":    62018,
+"rows": 1600 
+},
+"geom7_path_variables_chunk59.tsv": {
+ "bytes":    54247,
+"rows": 1400 
+},
+"geom7_path_variables_chunk60.tsv": {
+ "bytes":    38865,
+"rows": 1000 
+},
+"geom7_path_variables_chunk61.tsv": {
+ "bytes":    31470,
+"rows": 1000 
+},
+"geom7_path_variables_chunk62.tsv": {
+ "bytes":    19030,
+"rows": 1000 
+},
+"geom7_path_variables_chunk63.tsv": {
+ "bytes":    14509,
+"rows": 1000 
+},
+"geom7_path_variables_chunk64.tsv": {
+ "bytes":    71591,
+"rows": 1800 
+},
+"geom7_path_variables_chunk65.tsv": {
+ "bytes":    63605,
+"rows": 1600 
+},
+"geom7_path_variables_chunk66.tsv": {
+ "bytes":    47665,
+"rows": 1200 
+},
+"geom7_path_variables_chunk67.tsv": {
+ "bytes":    30587,
+"rows": 800 
+},
+"geom7_path_variables_chunk68.tsv": {
+ "bytes":    31297,
+"rows": 1000 
+},
+"geom7_path_variables_chunk69.tsv": {
+ "bytes":    19187,
+"rows": 1000 
+},
+"geom7_path_variables_chunk70.tsv": {
+ "bytes":    14499,
+"rows": 1000 
+},
+"geom7_path_variables_chunk71.tsv": {
+ "bytes":    71600,
+"rows": 1800 
+},
+"geom7_path_variables_chunk72.tsv": {
+ "bytes":    55651,
+"rows": 1400 
+},
+"geom7_path_variables_chunk73.tsv": {
+ "bytes":    47705,
+"rows": 1200 
+},
+"geom7_path_variables_chunk74.tsv": {
+ "bytes":    39735,
+"rows": 1000 
+},
+"geom7_path_variables_chunk75.tsv": {
+ "bytes":    31562,
+"rows": 1000 
+},
+"geom7_path_variables_chunk76.tsv": {
+ "bytes":    19201,
+"rows": 1000 
+},
+"geom7_path_variables_chunk77.tsv": {
+ "bytes":    14514,
+"rows": 1000 
+},
+"geom7_path_variables_chunk78.tsv": {
+ "bytes":    87721,
+"rows": 2200 
+},
+"geom7_path_variables_chunk79.tsv": {
+ "bytes":    71556,
+"rows": 1800 
+},
+"geom7_path_variables_chunk80.tsv": {
+ "bytes":    55637,
+"rows": 1400 
+},
+"geom7_path_variables_chunk81.tsv": {
+ "bytes":    45510,
+"rows": 1200 
+},
+"geom7_path_variables_chunk82.tsv": {
+ "bytes":    48825,
+"rows": 1400 
+},
+"geom7_path_variables_chunk83.tsv": {
+ "bytes":    50945,
+"rows": 2000 
+},
+"geom7_path_variables_chunk84.tsv": {
+ "bytes":    31910,
+"rows": 2000 
+},
+"geom7_path_variables_chunk85.tsv": {
+ "bytes":    86553,
+"rows": 2200 
+},
+"geom7_path_variables_chunk86.tsv": {
+ "bytes":    77923,
+"rows": 2000 
+},
+"geom7_path_variables_chunk87.tsv": {
+ "bytes":    61752,
+"rows": 1600 
+},
+"geom7_path_variables_chunk88.tsv": {
+ "bytes":    55763,
+"rows": 1400 
+},
+"geom7_path_variables_chunk89.tsv": {
+ "bytes":    42644,
+"rows": 1200 
+},
+"geom7_path_variables_chunk90.tsv": {
+ "bytes":    50898,
+"rows": 2000 
+},
+"geom7_path_variables_chunk91.tsv": {
+ "bytes":    42464,
+"rows": 2600 
+},
+"geom7_path_variables_chunk92.tsv": {
+ "bytes":   104291,
+"rows": 2600 
+},
+"geom7_path_variables_chunk93.tsv": {
+ "bytes":    87434,
+"rows": 2200 
+},
+"geom7_path_variables_chunk94.tsv": {
+ "bytes":    70919,
+"rows": 1800 
+},
+"geom7_path_variables_chunk95.tsv": {
+ "bytes":    61591,
+"rows": 1600 
+},
+"geom7_path_variables_chunk96.tsv": {
+ "bytes":    52630,
+"rows": 1400 
+},
+"geom7_path_variables_chunk97.tsv": {
+ "bytes":    51415,
+"rows": 2000 
+},
+"geom7_path_variables_chunk98.tsv": {
+ "bytes":    41638,
+"rows": 2600 
+},
+"geom7_path_variables_chunk99.tsv": {
+ "bytes":    85934,
+"rows": 2200 
+},
+"geom7_path_variables_chunk100.tsv": {
+ "bytes":    70226,
+"rows": 1800 
+},
+"geom7_path_variables_chunk101.tsv": {
+ "bytes":    54635,
+"rows": 1400 
+},
+"geom7_path_variables_chunk102.tsv": {
+ "bytes":    54459,
+"rows": 1400 
+},
+"geom7_path_variables_chunk103.tsv": {
+ "bytes":    52382,
+"rows": 1400 
+},
+"geom7_path_variables_chunk104.tsv": {
+ "bytes":    38532,
+"rows": 2000 
+},
+"geom7_path_variables_chunk105.tsv": {
+ "bytes":    41194,
+"rows": 2600 
+},
+"geom7_path_variables_chunk106.tsv": {
+ "bytes":    77539,
+"rows": 2000 
+},
+"geom7_path_variables_chunk107.tsv": {
+ "bytes":    62007,
+"rows": 1600 
+},
+"geom7_path_variables_chunk108.tsv": {
+ "bytes":    46439,
+"rows": 1200 
+},
+"geom7_path_variables_chunk109.tsv": {
+ "bytes":    38878,
+"rows": 1000 
+},
+"geom7_path_variables_chunk110.tsv": {
+ "bytes":    51176,
+"rows": 1400 
+},
+"geom7_path_variables_chunk111.tsv": {
+ "bytes":    43277,
+"rows": 1600 
+},
+"geom7_path_variables_chunk112.tsv": {
+ "bytes":    25211,
+"rows": 1600 
+},
+"geom7_path_variables_chunk113.tsv": {
+ "bytes":    46526,
+"rows": 1200 
+},
+"geom7_path_variables_chunk114.tsv": {
+ "bytes":    38754,
+"rows": 1000 
+},
+"geom7_path_variables_chunk115.tsv": {
+ "bytes":    30968,
+"rows": 800 
+},
+"geom7_path_variables_chunk116.tsv": {
+ "bytes":    30978,
+"rows": 800 
+},
+"geom7_path_variables_chunk117.tsv": {
+ "bytes":    25676,
+"rows": 800 
+},
+"geom7_path_variables_chunk118.tsv": {
+ "bytes":    15224,
+"rows": 800 
+},
+"geom7_path_variables_chunk119.tsv": {
+ "bytes":    11626,
+"rows": 800 
+},
+"geom7_path_variables_chunk120.tsv": {
+ "bytes":    69757,
+"rows": 1800 
+},
+"geom7_path_variables_chunk121.tsv": {
+ "bytes":    54276,
+"rows": 1400 
+},
+"geom7_path_variables_chunk122.tsv": {
+ "bytes":    46490,
+"rows": 1200 
+},
+"geom7_path_variables_chunk123.tsv": {
+ "bytes":    38735,
+"rows": 1000 
+},
+"geom7_path_variables_chunk124.tsv": {
+ "bytes":    31795,
+"rows": 1000 
+},
+"geom7_path_variables_chunk125.tsv": {
+ "bytes":    19028,
+"rows": 1000 
+},
+"geom7_path_variables_chunk126.tsv": {
+ "bytes":    14538,
+"rows": 1000 
+},
+"geom7_path_variables_chunk127.tsv": {
+ "bytes":    86022,
+"rows": 2200 
+},
+"geom7_path_variables_chunk128.tsv": {
+ "bytes":    70006,
+"rows": 1800 
+},
+"geom7_path_variables_chunk129.tsv": {
+ "bytes":    54268,
+"rows": 1400 
+},
+"geom7_path_variables_chunk130.tsv": {
+ "bytes":    55430,
+"rows": 1400 
+},
+"geom7_path_variables_chunk131.tsv": {
+ "bytes":    49854,
+"rows": 1400 
+},
+"geom7_path_variables_chunk132.tsv": {
+ "bytes":    51373,
+"rows": 2000 
+},
+"geom7_path_variables_chunk133.tsv": {
+ "bytes":    42271,
+"rows": 2600 
+},
+"geom7_path_variables_chunk134.tsv": {
+ "bytes":    87725,
+"rows": 2200 
+},
+"geom7_path_variables_chunk135.tsv": {
+ "bytes":    71598,
+"rows": 1800 
+},
+"geom7_path_variables_chunk136.tsv": {
+ "bytes":    53877,
+"rows": 1400 
+},
+"geom7_path_variables_chunk137.tsv": {
+ "bytes":    47758,
+"rows": 1200 
+},
+"geom7_path_variables_chunk138.tsv": {
+ "bytes":    44620,
+"rows": 1400 
+},
+"geom7_path_variables_chunk139.tsv": {
+ "bytes":    39141,
+"rows": 2000 
+},
+"geom7_path_variables_chunk140.tsv": {
+ "bytes":    38643,
+"rows": 2600 
+},
+"geom7_path_variables_chunk141.tsv": {
+ "bytes":    85967,
+"rows": 2200 
+},
+"geom7_path_variables_chunk142.tsv": {
+ "bytes":    69908,
+"rows": 1800 
+},
+"geom7_path_variables_chunk143.tsv": {
+ "bytes":    61479,
+"rows": 1600 
+},
+"geom7_path_variables_chunk144.tsv": {
+ "bytes":    55416,
+"rows": 1400 
+},
+"geom7_path_variables_chunk145.tsv": {
+ "bytes":    50683,
+"rows": 1400 
+},
+"geom7_path_variables_chunk146.tsv": {
+ "bytes":    51299,
+"rows": 2000 
+},
+"geom7_path_variables_chunk147.tsv": {
+ "bytes":    42486,
+"rows": 2600 
+},
+"geom7_path_variables_chunk148.tsv": {
+ "bytes":   104527,
+"rows": 2600 
+},
+"geom7_path_variables_chunk149.tsv": {
+ "bytes":    88102,
+"rows": 2200 
+},
+"geom7_path_variables_chunk150.tsv": {
+ "bytes":    71936,
+"rows": 1800 
+},
+"geom7_path_variables_chunk151.tsv": {
+ "bytes":    45868,
+"rows": 1200 
+},
+"geom7_path_variables_chunk152.tsv": {
+ "bytes":    45230,
+"rows": 1400 
+},
+"geom7_path_variables_chunk153.tsv": {
+ "bytes":    51429,
+"rows": 2000 
+},
+"geom7_path_variables_chunk154.tsv": {
+ "bytes":    42344,
+"rows": 2600 
+},
+"geom7_path_variables_chunk155.tsv": {
+ "bytes":   104659,
+"rows": 2600 
+},
+"geom7_path_variables_chunk156.tsv": {
+ "bytes":    87529,
+"rows": 2200 
+},
+"geom7_path_variables_chunk157.tsv": {
+ "bytes":    70886,
+"rows": 1800 
+},
+"geom7_path_variables_chunk158.tsv": {
+ "bytes":    62560,
+"rows": 1600 
+},
+"geom7_path_variables_chunk159.tsv": {
+ "bytes":    45720,
+"rows": 1400 
+},
+"geom7_path_variables_chunk160.tsv": {
+ "bytes":    45476,
+"rows": 1800 
+},
+"geom7_path_variables_chunk161.tsv": {
+ "bytes":    41714,
+"rows": 2600 
+},
+"geom7_path_variables_chunk162.tsv": {
+ "bytes":    86032,
+"rows": 2200 
+},
+"geom7_path_variables_chunk163.tsv": {
+ "bytes":    70237,
+"rows": 1800 
+},
+"geom7_path_variables_chunk164.tsv": {
+ "bytes":    62416,
+"rows": 1600 
+},
+"geom7_path_variables_chunk165.tsv": {
+ "bytes":    54300,
+"rows": 1400 
+},
+"geom7_path_variables_chunk166.tsv": {
+ "bytes":    52536,
+"rows": 1400 
+},
+"geom7_path_variables_chunk167.tsv": {
+ "bytes":    45052,
+"rows": 1800 
+},
+"geom7_path_variables_chunk168.tsv": {
+ "bytes":    41785,
+"rows": 2600 
+},
+"geom7_path_variables_chunk169.tsv": {
+ "bytes":    77491,
+"rows": 2000 
+},
+"geom7_path_variables_chunk170.tsv": {
+ "bytes":    62028,
+"rows": 1600 
+},
+"geom7_path_variables_chunk171.tsv": {
+ "bytes":    54202,
+"rows": 1400 
+},
+"geom7_path_variables_chunk172.tsv": {
+ "bytes":    38858,
+"rows": 1000 
+},
+"geom7_path_variables_chunk173.tsv": {
+ "bytes":    51129,
+"rows": 1400 
+},
+"geom7_path_variables_chunk174.tsv": {
+ "bytes":    37669,
+"rows": 1400 
+},
+"geom7_path_variables_chunk175.tsv": {
+ "bytes":    22009,
+"rows": 1400 
+},
+"geom7_path_variables_chunk176.tsv": {
+ "bytes":    69716,
+"rows": 1800 
+},
+"geom7_path_variables_chunk177.tsv": {
+ "bytes":    54237,
+"rows": 1400 
+},
+"geom7_path_variables_chunk178.tsv": {
+ "bytes":    38702,
+"rows": 1000 
+},
+"geom7_path_variables_chunk179.tsv": {
+ "bytes":    38783,
+"rows": 1000 
+},
+"geom7_path_variables_chunk180.tsv": {
+ "bytes":    45066,
+"rows": 1200 
+},
+"geom7_path_variables_chunk181.tsv": {
+ "bytes":    32388,
+"rows": 1200 
+},
+"geom7_path_variables_chunk182.tsv": {
+ "bytes":    18839,
+"rows": 1200 
+},
+"geom7_path_variables_chunk183.tsv": {
+ "bytes":    77508,
+"rows": 2000 
+},
+"geom7_path_variables_chunk184.tsv": {
+ "bytes":    62037,
+"rows": 1600 
+},
+"geom7_path_variables_chunk185.tsv": {
+ "bytes":    54246,
+"rows": 1400 
+},
+"geom7_path_variables_chunk186.tsv": {
+ "bytes":    38871,
+"rows": 1000 
+},
+"geom7_path_variables_chunk187.tsv": {
+ "bytes":    38264,
+"rows": 1200 
+},
+"geom7_path_variables_chunk188.tsv": {
+ "bytes":    22812,
+"rows": 1200 
+},
+"geom7_path_variables_chunk189.tsv": {
+ "bytes":    17429,
+"rows": 1200 
+},
+"geom7_path_variables_chunk190.tsv": {
+ "bytes":   104598,
+"rows": 2600 
+},
+"geom7_path_variables_chunk191.tsv": {
+ "bytes":    85629,
+"rows": 2200 
+},
+"geom7_path_variables_chunk192.tsv": {
+ "bytes":    69216,
+"rows": 1800 
+},
+"geom7_path_variables_chunk193.tsv": {
+ "bytes":    64511,
+"rows": 1800 
+},
+"geom7_path_variables_chunk194.tsv": {
+ "bytes":    38187,
+"rows": 1200 
+},
+"geom7_path_variables_chunk195.tsv": {
+ "bytes":    39668,
+"rows": 2000 
+},
+"geom7_path_variables_chunk196.tsv": {
+ "bytes":    38648,
+"rows": 2600 
+},
+"geom7_path_variables_chunk197.tsv": {
+ "bytes":   104198,
+"rows": 2600 
+},
+"geom7_path_variables_chunk198.tsv": {
+ "bytes":    87537,
+"rows": 2200 
+},
+"geom7_path_variables_chunk199.tsv": {
+ "bytes":    71518,
+"rows": 1800 
+},
+"geom7_path_variables_chunk200.tsv": {
+ "bytes":    53364,
+"rows": 1400 
+},
+"geom7_path_variables_chunk201.tsv": {
+ "bytes":    50400,
+"rows": 1400 
+},
+"geom7_path_variables_chunk202.tsv": {
+ "bytes":    52507,
+"rows": 2000 
+},
+"geom7_path_variables_chunk203.tsv": {
+ "bytes":    42024,
+"rows": 2600 
+},
+"geom7_path_variables_chunk204.tsv": {
+ "bytes":   103873,
+"rows": 2600 
+},
+"geom7_path_variables_chunk205.tsv": {
+ "bytes":    87603,
+"rows": 2200 
+},
+"geom7_path_variables_chunk206.tsv": {
+ "bytes":    71655,
+"rows": 1800 
+},
+"geom7_path_variables_chunk207.tsv": {
+ "bytes":    53411,
+"rows": 1400 
+},
+"geom7_path_variables_chunk208.tsv": {
+ "bytes":    43852,
+"rows": 1200 
+},
+"geom7_path_variables_chunk209.tsv": {
+ "bytes":    51651,
+"rows": 2000 
+},
+"geom7_path_variables_chunk210.tsv": {
+ "bytes":    42265,
+"rows": 2600 
+},
+"geom7_path_variables_chunk211.tsv": {
+ "bytes":    94744,
+"rows": 2400 
+},
+"geom7_path_variables_chunk212.tsv": {
+ "bytes":    78234,
+"rows": 2000 
+},
+"geom7_path_variables_chunk213.tsv": {
+ "bytes":    69372,
+"rows": 1800 
+},
+"geom7_path_variables_chunk214.tsv": {
+ "bytes":    63589,
+"rows": 1600 
+},
+"geom7_path_variables_chunk215.tsv": {
+ "bytes":    39923,
+"rows": 1200 
+},
+"geom7_path_variables_chunk216.tsv": {
+ "bytes":    51657,
+"rows": 2000 
+},
+"geom7_path_variables_chunk217.tsv": {
+ "bytes":    42249,
+"rows": 2600 
+},
+"geom7_path_variables_chunk218.tsv": {
+ "bytes":    97030,
+"rows": 2400 
+},
+"geom7_path_variables_chunk219.tsv": {
+ "bytes":    79947,
+"rows": 2000 
+},
+"geom7_path_variables_chunk220.tsv": {
+ "bytes":    63485,
+"rows": 1600 
+},
+"geom7_path_variables_chunk221.tsv": {
+ "bytes":    62914,
+"rows": 1600 
+},
+"geom7_path_variables_chunk222.tsv": {
+ "bytes":    45930,
+"rows": 1200 
+},
+"geom7_path_variables_chunk223.tsv": {
+ "bytes":    51566,
+"rows": 2000 
+},
+"geom7_path_variables_chunk224.tsv": {
+ "bytes":    42039,
+"rows": 2600 
+},
+"geom7_path_variables_chunk225.tsv": {
+ "bytes":   102421,
+"rows": 2600 
+},
+"geom7_path_variables_chunk226.tsv": {
+ "bytes":    86226,
+"rows": 2200 
+},
+"geom7_path_variables_chunk227.tsv": {
+ "bytes":    70280,
+"rows": 1800 
+},
+"geom7_path_variables_chunk228.tsv": {
+ "bytes":    46746,
+"rows": 1200 
+},
+"geom7_path_variables_chunk229.tsv": {
+ "bytes":    45561,
+"rows": 1200 
+},
+"geom7_path_variables_chunk230.tsv": {
+ "bytes":    51361,
+"rows": 2000 
+},
+"geom7_path_variables_chunk231.tsv": {
+ "bytes":    41809,
+"rows": 2600 
+},
+"geom7_path_variables_chunk232.tsv": {
+ "bytes":    86147,
+"rows": 2200 
+},
+"geom7_path_variables_chunk233.tsv": {
+ "bytes":    78045,
+"rows": 2000 
+},
+"geom7_path_variables_chunk234.tsv": {
+ "bytes":    62339,
+"rows": 1600 
+},
+"geom7_path_variables_chunk235.tsv": {
+ "bytes":    46684,
+"rows": 1200 
+},
+"geom7_path_variables_chunk236.tsv": {
+ "bytes":    52103,
+"rows": 1400 
+},
+"geom7_path_variables_chunk237.tsv": {
+ "bytes":    50785,
+"rows": 2000 
+},
+"geom7_path_variables_chunk238.tsv": {
+ "bytes":    41925,
+"rows": 2600 
+},
+"geom7_path_variables_chunk239.tsv": {
+ "bytes":    85765,
+"rows": 2200 
+},
+"geom7_path_variables_chunk240.tsv": {
+ "bytes":    70054,
+"rows": 1800 
+},
+"geom7_path_variables_chunk241.tsv": {
+ "bytes":    46668,
+"rows": 1200 
+},
+"geom7_path_variables_chunk242.tsv": {
+ "bytes":    54490,
+"rows": 1400 
+},
+"geom7_path_variables_chunk243.tsv": {
+ "bytes":    52240,
+"rows": 1400 
+},
+"geom7_path_variables_chunk244.tsv": {
+ "bytes":    52230,
+"rows": 2000 
+},
+"geom7_path_variables_chunk245.tsv": {
+ "bytes":    38604,
+"rows": 2600 
+},
+"geom7_path_variables_chunk246.tsv": {
+ "bytes":    86215,
+"rows": 2200 
+},
+"geom7_path_variables_chunk247.tsv": {
+ "bytes":    78192,
+"rows": 2000 
+},
+"geom7_path_variables_chunk248.tsv": {
+ "bytes":    70090,
+"rows": 1800 
+},
+"geom7_path_variables_chunk249.tsv": {
+ "bytes":    54554,
+"rows": 1400 
+},
+"geom7_path_variables_chunk250.tsv": {
+ "bytes":    51982,
+"rows": 1400 
+},
+"geom7_path_variables_chunk251.tsv": {
+ "bytes":    50815,
+"rows": 2000 
+},
+"geom7_path_variables_chunk252.tsv": {
+ "bytes":    42224,
+"rows": 2600 
+},
+"geom7_path_variables_chunk253.tsv": {
+ "bytes":   114044,
+"rows": 2800 
+},
+"geom7_path_variables_chunk254.tsv": {
+ "bytes":    94227,
+"rows": 2400 
+},
+"geom7_path_variables_chunk255.tsv": {
+ "bytes":    69921,
+"rows": 1800 
+},
+"geom7_path_variables_chunk256.tsv": {
+ "bytes":    66084,
+"rows": 1800 
+},
+"geom7_path_variables_chunk257.tsv": {
+ "bytes":    32168,
+"rows": 1000 
+},
+"geom7_path_variables_chunk258.tsv": {
+ "bytes":    46122,
+"rows": 1800 
+},
+"geom7_path_variables_chunk259.tsv": {
+ "bytes":    42307,
+"rows": 2600 
+},
+"geom7_path_variables_chunk260.tsv": {
+ "bytes":   103820,
+"rows": 2600 
+},
+"geom7_path_variables_chunk261.tsv": {
+ "bytes":    86750,
+"rows": 2200 
+},
+"geom7_path_variables_chunk262.tsv": {
+ "bytes":    76337,
+"rows": 2000 
+},
+"geom7_path_variables_chunk263.tsv": {
+ "bytes":    59802,
+"rows": 1600 
+},
+"geom7_path_variables_chunk264.tsv": {
+ "bytes":    33353,
+"rows": 1000 
+},
+"geom7_path_variables_chunk265.tsv": {
+ "bytes":    44741,
+"rows": 1800 
+},
+"geom7_path_variables_chunk266.tsv": {
+ "bytes":    41273,
+"rows": 2600 
+},
+"geom7_path_variables_chunk267.tsv": {
+ "bytes":    95142,
+"rows": 2400 
+},
+"geom7_path_variables_chunk268.tsv": {
+ "bytes":    78325,
+"rows": 2000 
+},
+"geom7_path_variables_chunk269.tsv": {
+ "bytes":    62136,
+"rows": 1600 
+},
+"geom7_path_variables_chunk270.tsv": {
+ "bytes":    53789,
+"rows": 1400 
+},
+"geom7_path_variables_chunk271.tsv": {
+ "bytes":    65738,
+"rows": 1800 
+},
+"geom7_path_variables_chunk272.tsv": {
+ "bytes":    44462,
+"rows": 1800 
+},
+"geom7_path_variables_chunk273.tsv": {
+ "bytes":    41236,
+"rows": 2600 
+},
+"geom7_path_variables_chunk274.tsv": {
+ "bytes":   112308,
+"rows": 2800 
+},
+"geom7_path_variables_chunk275.tsv": {
+ "bytes":    95295,
+"rows": 2400 
+},
+"geom7_path_variables_chunk276.tsv": {
+ "bytes":    78483,
+"rows": 2000 
+},
+"geom7_path_variables_chunk277.tsv": {
+ "bytes":    62781,
+"rows": 1600 
+},
+"geom7_path_variables_chunk278.tsv": {
+ "bytes":    65816,
+"rows": 1800 
+},
+"geom7_path_variables_chunk279.tsv": {
+ "bytes":    44637,
+"rows": 1800 
+},
+"geom7_path_variables_chunk280.tsv": {
+ "bytes":    41318,
+"rows": 2600 
+},
+"geom7_path_variables_chunk281.tsv": {
+ "bytes":   105086,
+"rows": 2600 
+},
+"geom7_path_variables_chunk282.tsv": {
+ "bytes":    87525,
+"rows": 2200 
+},
+"geom7_path_variables_chunk283.tsv": {
+ "bytes":    70479,
+"rows": 1800 
+},
+"geom7_path_variables_chunk284.tsv": {
+ "bytes":    61525,
+"rows": 1600 
+},
+"geom7_path_variables_chunk285.tsv": {
+ "bytes":    47047,
+"rows": 1400 
+},
+"geom7_path_variables_chunk286.tsv": {
+ "bytes":    50516,
+"rows": 2000 
+},
+"geom7_path_variables_chunk287.tsv": {
+ "bytes":    44575,
+"rows": 2800 
+},
+"geom7_path_variables_chunk288.tsv": {
+ "bytes":   102786,
+"rows": 2600 
+},
+"geom7_path_variables_chunk289.tsv": {
+ "bytes":    78191,
+"rows": 2000 
+},
+"geom7_path_variables_chunk290.tsv": {
+ "bytes":    77215,
+"rows": 2000 
+},
+"geom7_path_variables_chunk291.tsv": {
+ "bytes":    64463,
+"rows": 1800 
+},
+"geom7_path_variables_chunk292.tsv": {
+ "bytes":    53616,
+"rows": 1600 
+},
+"geom7_path_variables_chunk293.tsv": {
+ "bytes":    59553,
+"rows": 2200 
+},
+"geom7_path_variables_chunk294.tsv": {
+ "bytes":    54386,
+"rows": 3000 
+},
+"geom7_path_variables_chunk295.tsv": {
+ "bytes":   102341,
+"rows": 2600 
+},
+"geom7_path_variables_chunk296.tsv": {
+ "bytes":    85703,
+"rows": 2200 
+},
+"geom7_path_variables_chunk297.tsv": {
+ "bytes":    61857,
+"rows": 1600 
+},
+"geom7_path_variables_chunk298.tsv": {
+ "bytes":    61621,
+"rows": 1600 
+},
+"geom7_path_variables_chunk299.tsv": {
+ "bytes":    52638,
+"rows": 1400 
+},
+"geom7_path_variables_chunk300.tsv": {
+ "bytes":    44466,
+"rows": 1800 
+},
+"geom7_path_variables_chunk301.tsv": {
+ "bytes":    41288,
+"rows": 2600 
+},
+"geom7_path_variables_chunk302.tsv": {
+ "bytes":   103437,
+"rows": 2600 
+},
+"geom7_path_variables_chunk303.tsv": {
+ "bytes":    86630,
+"rows": 2200 
+},
+"geom7_path_variables_chunk304.tsv": {
+ "bytes":    70227,
+"rows": 1800 
+},
+"geom7_path_variables_chunk305.tsv": {
+ "bytes":    46414,
+"rows": 1200 
+},
+"geom7_path_variables_chunk306.tsv": {
+ "bytes":    45292,
+"rows": 1200 
+},
+"geom7_path_variables_chunk307.tsv": {
+ "bytes":    35378,
+"rows": 1800 
+},
+"geom7_path_variables_chunk308.tsv": {
+ "bytes":    38673,
+"rows": 2600 
+},
+"geom7_path_variables_chunk309.tsv": {
+ "bytes":   103158,
+"rows": 2600 
+},
+"geom7_path_variables_chunk310.tsv": {
+ "bytes":    86150,
+"rows": 2200 
+},
+"geom7_path_variables_chunk311.tsv": {
+ "bytes":    62505,
+"rows": 1600 
+},
+"geom7_path_variables_chunk312.tsv": {
+ "bytes":    54536,
+"rows": 1400 
+},
+"geom7_path_variables_chunk313.tsv": {
+ "bytes":    45026,
+"rows": 1200 
+},
+"geom7_path_variables_chunk314.tsv": {
+ "bytes":    52358,
+"rows": 2000 
+},
+"geom7_path_variables_chunk315.tsv": {
+ "bytes":    38620,
+"rows": 2600 
+},
+"geom7_path_variables_chunk316.tsv": {
+ "bytes":    93158,
+"rows": 2400 
+},
+"geom7_path_variables_chunk317.tsv": {
+ "bytes":    77147,
+"rows": 2000 
+},
+"geom7_path_variables_chunk318.tsv": {
+ "bytes":    61804,
+"rows": 1600 
+},
+"geom7_path_variables_chunk319.tsv": {
+ "bytes":    66754,
+"rows": 1800 
+},
+"geom7_path_variables_chunk320.tsv": {
+ "bytes":    39192,
+"rows": 1200 
+},
+"geom7_path_variables_chunk321.tsv": {
+ "bytes":    49963,
+"rows": 2000 
+},
+"geom7_path_variables_chunk322.tsv": {
+ "bytes":    41297,
+"rows": 2600 
+},
+"geom7_path_variables_chunk323.tsv": {
+ "bytes":   102161,
+"rows": 2600 
+},
+"geom7_path_variables_chunk324.tsv": {
+ "bytes":    85976,
+"rows": 2200 
+},
+"geom7_path_variables_chunk325.tsv": {
+ "bytes":    70325,
+"rows": 1800 
+},
+"geom7_path_variables_chunk326.tsv": {
+ "bytes":    46159,
+"rows": 1200 
+},
+"geom7_path_variables_chunk327.tsv": {
+ "bytes":    65525,
+"rows": 1800 
+},
+"geom7_path_variables_chunk328.tsv": {
+ "bytes":    72696,
+"rows": 2600 
+},
+"geom7_path_variables_chunk329.tsv": {
+ "bytes":    51628,
+"rows": 3000 
+},
+"geom7_path_variables_chunk330.tsv": {
+ "bytes":    92847,
+"rows": 2400 
+},
+"geom7_path_variables_chunk331.tsv": {
+ "bytes":    76846,
+"rows": 2000 
+},
+"geom7_path_variables_chunk332.tsv": {
+ "bytes":    62433,
+"rows": 1600 
+},
+"geom7_path_variables_chunk333.tsv": {
+ "bytes":    45657,
+"rows": 1200 
+},
+"geom7_path_variables_chunk334.tsv": {
+ "bytes":    43999,
+"rows": 1200 
+},
+"geom7_path_variables_chunk335.tsv": {
+ "bytes":    49844,
+"rows": 2000 
+},
+"geom7_path_variables_chunk336.tsv": {
+ "bytes":    41287,
+"rows": 2600 
+},
+"geom7_path_variables_chunk337.tsv": {
+ "bytes":   102518,
+"rows": 2600 
+},
+"geom7_path_variables_chunk338.tsv": {
+ "bytes":    86397,
+"rows": 2200 
+},
+"geom7_path_variables_chunk339.tsv": {
+ "bytes":    70489,
+"rows": 1800 
+},
+"geom7_path_variables_chunk340.tsv": {
+ "bytes":    69727,
+"rows": 1800 
+},
+"geom7_path_variables_chunk341.tsv": {
+ "bytes":    46913,
+"rows": 1400 
+},
+"geom7_path_variables_chunk342.tsv": {
+ "bytes":    49911,
+"rows": 2000 
+},
+"geom7_path_variables_chunk343.tsv": {
+ "bytes":    41311,
+"rows": 2600 
+},
+"geom7_path_variables_chunk344.tsv": {
+ "bytes":   102271,
+"rows": 2600 
+},
+"geom7_path_variables_chunk345.tsv": {
+ "bytes":    85590,
+"rows": 2200 
+},
+"geom7_path_variables_chunk346.tsv": {
+ "bytes":    69797,
+"rows": 1800 
+},
+"geom7_path_variables_chunk347.tsv": {
+ "bytes":    60843,
+"rows": 1600 
+},
+"geom7_path_variables_chunk348.tsv": {
+ "bytes":    52444,
+"rows": 1400 
+},
+"geom7_path_variables_chunk349.tsv": {
+ "bytes":    78393,
+"rows": 2800 
+},
+"geom7_path_variables_chunk350.tsv": {
+ "bytes":    78966,
+"rows": 3800 
+},
+"geom7_path_variables_chunk351.tsv": {
+ "bytes":    84520,
+"rows": 2200 
+},
+"geom7_path_variables_chunk352.tsv": {
+ "bytes":    76705,
+"rows": 2000 
+},
+"geom7_path_variables_chunk353.tsv": {
+ "bytes":    61476,
+"rows": 1600 
+},
+"geom7_path_variables_chunk354.tsv": {
+ "bytes":    53387,
+"rows": 1400 
+},
+"geom7_path_variables_chunk355.tsv": {
+ "bytes":    52689,
+"rows": 1400 
+},
+"geom7_path_variables_chunk356.tsv": {
+ "bytes":    49811,
+"rows": 2000 
+},
+"geom7_path_variables_chunk357.tsv": {
+ "bytes":    41233,
+"rows": 2600 
+},
+"geom7_path_variables_chunk358.tsv": {
+ "bytes":    91450,
+"rows": 2400 
+},
+"geom7_path_variables_chunk359.tsv": {
+ "bytes":    75910,
+"rows": 2000 
+},
+"geom7_path_variables_chunk360.tsv": {
+ "bytes":    61050,
+"rows": 1600 
+},
+"geom7_path_variables_chunk361.tsv": {
+ "bytes":    53160,
+"rows": 1400 
+},
+"geom7_path_variables_chunk362.tsv": {
+ "bytes":    59114,
+"rows": 1600 
+},
+"geom7_path_variables_chunk363.tsv": {
+ "bytes":    49515,
+"rows": 2000 
+},
+"geom7_path_variables_chunk364.tsv": {
+ "bytes":    79109,
+"rows": 3800 
+},
+"geom7_path_variables_chunk365.tsv": {
+ "bytes":    83973,
+"rows": 2200 
+},
+"geom7_path_variables_chunk366.tsv": {
+ "bytes":    68664,
+"rows": 1800 
+},
+"geom7_path_variables_chunk367.tsv": {
+ "bytes":    53400,
+"rows": 1400 
+},
+"geom7_path_variables_chunk368.tsv": {
+ "bytes":    53187,
+"rows": 1400 
+},
+"geom7_path_variables_chunk369.tsv": {
+ "bytes":    46728,
+"rows": 1400 
+},
+"geom7_path_variables_chunk370.tsv": {
+ "bytes":    44947,
+"rows": 1800 
+},
+"geom7_path_variables_chunk371.tsv": {
+ "bytes":    41649,
+"rows": 2600 
+},
+"geom7_path_variables_chunk372.tsv": {
+ "bytes":    99655,
+"rows": 2600 
+},
+"geom7_path_variables_chunk373.tsv": {
+ "bytes":    83988,
+"rows": 2200 
+},
+"geom7_path_variables_chunk374.tsv": {
+ "bytes":    68428,
+"rows": 1800 
+},
+"geom7_path_variables_chunk375.tsv": {
+ "bytes":    35269,
+"rows": 1000 
+},
+"geom7_path_variables_chunk376.tsv": {
+ "bytes":    51275,
+"rows": 1400 
+},
+"geom7_path_variables_chunk377.tsv": {
+ "bytes":    49859,
+"rows": 2000 
+},
+"geom7_path_variables_chunk378.tsv": {
+ "bytes":    41315,
+"rows": 2600 
+},
+"geom7_path_variables_chunk379.tsv": {
+ "bytes":    92550,
+"rows": 2400 
+},
+"geom7_path_variables_chunk380.tsv": {
+ "bytes":    76625,
+"rows": 2000 
+},
+"geom7_path_variables_chunk381.tsv": {
+ "bytes":    60828,
+"rows": 1600 
+},
+"geom7_path_variables_chunk382.tsv": {
+ "bytes":    41959,
+"rows": 1200 
+},
+"geom7_path_variables_chunk383.tsv": {
+ "bytes":    50113,
+"rows": 1400 
+},
+"geom7_path_variables_chunk384.tsv": {
+ "bytes":    49833,
+"rows": 2000 
+},
+"geom7_path_variables_chunk385.tsv": {
+ "bytes":    41252,
+"rows": 2600 
+},
+"geom7_path_variables_chunk386.tsv": {
+ "bytes":    84631,
+"rows": 2200 
+},
+"geom7_path_variables_chunk387.tsv": {
+ "bytes":    68922,
+"rows": 1800 
+},
+"geom7_path_variables_chunk388.tsv": {
+ "bytes":    53771,
+"rows": 1400 
+},
+"geom7_path_variables_chunk389.tsv": {
+ "bytes":    54563,
+"rows": 1400 
+},
+"geom7_path_variables_chunk390.tsv": {
+ "bytes":    45590,
+"rows": 1400 
+},
+"geom7_path_variables_chunk391.tsv": {
+ "bytes":    49767,
+"rows": 2000 
+},
+"geom7_path_variables_chunk392.tsv": {
+ "bytes":    41246,
+"rows": 2600 
+},
+"geom7_path_variables_chunk393.tsv": {
+ "bytes":    85699,
+"rows": 2200 
+},
+"geom7_path_variables_chunk394.tsv": {
+ "bytes":    69935,
+"rows": 1800 
+},
+"geom7_path_variables_chunk395.tsv": {
+ "bytes":    54397,
+"rows": 1400 
+},
+"geom7_path_variables_chunk396.tsv": {
+ "bytes":    45557,
+"rows": 1200 
+},
+"geom7_path_variables_chunk397.tsv": {
+ "bytes":    50267,
+"rows": 1400 
+},
+"geom7_path_variables_chunk398.tsv": {
+ "bytes":    49711,
+"rows": 2000 
+},
+"geom7_path_variables_chunk399.tsv": {
+ "bytes":    41228,
+"rows": 2600 
+},
+"geom7_path_variables_chunk400.tsv": {
+ "bytes":    86297,
+"rows": 2200 
+},
+"geom7_path_variables_chunk401.tsv": {
+ "bytes":    78159,
+"rows": 2000 
+},
+"geom7_path_variables_chunk402.tsv": {
+ "bytes":    62480,
+"rows": 1600 
+},
+"geom7_path_variables_chunk403.tsv": {
+ "bytes":    54500,
+"rows": 1400 
+},
+"geom7_path_variables_chunk404.tsv": {
+ "bytes":    45946,
+"rows": 1400 
+},
+"geom7_path_variables_chunk405.tsv": {
+ "bytes":    49764,
+"rows": 2000 
+},
+"geom7_path_variables_chunk406.tsv": {
+ "bytes":    41390,
+"rows": 2600 
+},
+"geom7_path_variables_chunk407.tsv": {
+ "bytes":   101983,
+"rows": 2600 
+},
+"geom7_path_variables_chunk408.tsv": {
+ "bytes":    85327,
+"rows": 2200 
+},
+"geom7_path_variables_chunk409.tsv": {
+ "bytes":    69579,
+"rows": 1800 
+},
+"geom7_path_variables_chunk410.tsv": {
+ "bytes":    46147,
+"rows": 1200 
+},
+"geom7_path_variables_chunk411.tsv": {
+ "bytes":    71648,
+"rows": 2000 
+},
+"geom7_path_variables_chunk412.tsv": {
+ "bytes":    49818,
+"rows": 2000 
+},
+"geom7_path_variables_chunk413.tsv": {
+ "bytes":    45232,
+"rows": 2800 
+},
+"geom7_path_variables_chunk414.tsv": {
+ "bytes":    91574,
+"rows": 2400 
+},
+"geom7_path_variables_chunk415.tsv": {
+ "bytes":    75950,
+"rows": 2000 
+},
+"geom7_path_variables_chunk416.tsv": {
+ "bytes":    53108,
+"rows": 1400 
+},
+"geom7_path_variables_chunk417.tsv": {
+ "bytes":    53162,
+"rows": 1400 
+},
+"geom7_path_variables_chunk418.tsv": {
+ "bytes":    51083,
+"rows": 1400 
+},
+"geom7_path_variables_chunk419.tsv": {
+ "bytes":    50253,
+"rows": 2000 
+},
+"geom7_path_variables_chunk420.tsv": {
+ "bytes":    45297,
+"rows": 2800 
+},
+"geom7_path_variables_chunk421.tsv": {
+ "bytes":    75494,
+"rows": 2000 
+},
+"geom7_path_variables_chunk422.tsv": {
+ "bytes":    60407,
+"rows": 1600 
+},
+"geom7_path_variables_chunk423.tsv": {
+ "bytes":    45279,
+"rows": 1200 
+},
+"geom7_path_variables_chunk424.tsv": {
+ "bytes":    37786,
+"rows": 1000 
+},
+"geom7_path_variables_chunk425.tsv": {
+ "bytes":    46308,
+"rows": 1400 
+},
+"geom7_path_variables_chunk426.tsv": {
+ "bytes":    46905,
+"rows": 1800 
+},
+"geom7_path_variables_chunk427.tsv": {
+ "bytes":    28367,
+"rows": 1800 
+},
+"geom7_path_variables_chunk428.tsv": {
+ "bytes":    75519,
+"rows": 2000 
+},
+"geom7_path_variables_chunk429.tsv": {
+ "bytes":    60452,
+"rows": 1600 
+},
+"geom7_path_variables_chunk430.tsv": {
+ "bytes":    52816,
+"rows": 1400 
+},
+"geom7_path_variables_chunk431.tsv": {
+ "bytes":    38181,
+"rows": 1000 
+},
+"geom7_path_variables_chunk432.tsv": {
+ "bytes":    44006,
+"rows": 1200 
+},
+"geom7_path_variables_chunk433.tsv": {
+ "bytes":    31055,
+"rows": 1200 
+},
+"geom7_path_variables_chunk434.tsv": {
+ "bytes":    18746,
+"rows": 1200 
+},
+"geom7_path_variables_chunk435.tsv": {
+ "bytes":    83712,
+"rows": 2200 
+},
+"geom7_path_variables_chunk436.tsv": {
+ "bytes":    68348,
+"rows": 1800 
+},
+"geom7_path_variables_chunk437.tsv": {
+ "bytes":    60821,
+"rows": 1600 
+},
+"geom7_path_variables_chunk438.tsv": {
+ "bytes":    52950,
+"rows": 1400 
+},
+"geom7_path_variables_chunk439.tsv": {
+ "bytes":    38941,
+"rows": 1200 
+},
+"geom7_path_variables_chunk440.tsv": {
+ "bytes":    22670,
+"rows": 1200 
+},
+"geom7_path_variables_chunk441.tsv": {
+ "bytes":    17322,
+"rows": 1200 
+},
+"geom7_path_variables_chunk442.tsv": {
+ "bytes":    93570,
+"rows": 2400 
+},
+"geom7_path_variables_chunk443.tsv": {
+ "bytes":    77615,
+"rows": 2000 
+},
+"geom7_path_variables_chunk444.tsv": {
+ "bytes":    60941,
+"rows": 1600 
+},
+"geom7_path_variables_chunk445.tsv": {
+ "bytes":    53152,
+"rows": 1400 
+},
+"geom7_path_variables_chunk446.tsv": {
+ "bytes":    38499,
+"rows": 1200 
+},
+"geom7_path_variables_chunk447.tsv": {
+ "bytes":    22833,
+"rows": 1200 
+},
+"geom7_path_variables_chunk448.tsv": {
+ "bytes":    17433,
+"rows": 1200 
+},
+"geom7_path_variables_chunk449.tsv": {
+ "bytes":    77664,
+"rows": 2000 
+},
+"geom7_path_variables_chunk450.tsv": {
+ "bytes":    69887,
+"rows": 1800 
+},
+"geom7_path_variables_chunk451.tsv": {
+ "bytes":    54405,
+"rows": 1400 
+},
+"geom7_path_variables_chunk452.tsv": {
+ "bytes":    37973,
+"rows": 1000 
+},
+"geom7_path_variables_chunk453.tsv": {
+ "bytes":    39071,
+"rows": 1200 
+},
+"geom7_path_variables_chunk454.tsv": {
+ "bytes":    22779,
+"rows": 1200 
+},
+"geom7_path_variables_chunk455.tsv": {
+ "bytes":    17450,
+"rows": 1200 
+},
+"geom7_path_variables_chunk456.tsv": {
+ "bytes":    62034,
+"rows": 1600 
+},
+"geom7_path_variables_chunk457.tsv": {
+ "bytes":    54265,
+"rows": 1400 
+},
+"geom7_path_variables_chunk458.tsv": {
+ "bytes":    38699,
+"rows": 1000 
+},
+"geom7_path_variables_chunk459.tsv": {
+ "bytes":    38864,
+"rows": 1000 
+},
+"geom7_path_variables_chunk460.tsv": {
+ "bytes":    32936,
+"rows": 1000 
+},
+"geom7_path_variables_chunk461.tsv": {
+ "bytes":    18971,
+"rows": 1000 
+},
+"geom7_path_variables_chunk462.tsv": {
+ "bytes":    14533,
+"rows": 1000 
+},
+"geom7_path_variables_chunk463.tsv": {
+ "bytes":    86215,
+"rows": 2200 
+},
+"geom7_path_variables_chunk464.tsv": {
+ "bytes":    70356,
+"rows": 1800 
+},
+"geom7_path_variables_chunk465.tsv": {
+ "bytes":    62284,
+"rows": 1600 
+},
+"geom7_path_variables_chunk466.tsv": {
+ "bytes":    39085,
+"rows": 1000 
+},
+"geom7_path_variables_chunk467.tsv": {
+ "bytes":    58174,
+"rows": 1600 
+},
+"geom7_path_variables_chunk468.tsv": {
+ "bytes":    56454,
+"rows": 2200 
+},
+"geom7_path_variables_chunk469.tsv": {
+ "bytes":    52275,
+"rows": 2800 
+},
+"geom7_path_variables_chunk470.tsv": {
+ "bytes":    95345,
+"rows": 2400 
+},
+"geom7_path_variables_chunk471.tsv": {
+ "bytes":    78689,
+"rows": 2000 
+},
+"geom7_path_variables_chunk472.tsv": {
+ "bytes":    70355,
+"rows": 1800 
+},
+"geom7_path_variables_chunk473.tsv": {
+ "bytes":    54213,
+"rows": 1400 
+},
+"geom7_path_variables_chunk474.tsv": {
+ "bytes":    51358,
+"rows": 1400 
+},
+"geom7_path_variables_chunk475.tsv": {
+ "bytes":    56610,
+"rows": 2200 
+},
+"geom7_path_variables_chunk476.tsv": {
+ "bytes":    55657,
+"rows": 3000 
+},
+"geom7_path_variables_chunk477.tsv": {
+ "bytes":    75981,
+"rows": 2000 
+},
+"geom7_path_variables_chunk478.tsv": {
+ "bytes":    60782,
+"rows": 1600 
+},
+"geom7_path_variables_chunk479.tsv": {
+ "bytes":    53050,
+"rows": 1400 
+},
+"geom7_path_variables_chunk480.tsv": {
+ "bytes":    37934,
+"rows": 1000 
+},
+"geom7_path_variables_chunk481.tsv": {
+ "bytes":    59134,
+"rows": 1600 
+},
+"geom7_path_variables_chunk482.tsv": {
+ "bytes":    38514,
+"rows": 2000 
+},
+"geom7_path_variables_chunk483.tsv": {
+ "bytes":    41254,
+"rows": 2600 
+},
+"geom7_path_variables_chunk484.tsv": {
+ "bytes":    75568,
+"rows": 2000 
+},
+"geom7_path_variables_chunk485.tsv": {
+ "bytes":    60449,
+"rows": 1600 
+},
+"geom7_path_variables_chunk486.tsv": {
+ "bytes":    45287,
+"rows": 1200 
+},
+"geom7_path_variables_chunk487.tsv": {
+ "bytes":    37755,
+"rows": 1000 
+},
+"geom7_path_variables_chunk488.tsv": {
+ "bytes":    32615,
+"rows": 1000 
+},
+"geom7_path_variables_chunk489.tsv": {
+ "bytes":    18884,
+"rows": 1000 
+},
+"geom7_path_variables_chunk490.tsv": {
+ "bytes":    14420,
+"rows": 1000 
+},
+"geom7_path_variables_chunk491.tsv": {
+ "bytes":    83311,
+"rows": 2200 
+},
+"geom7_path_variables_chunk492.tsv": {
+ "bytes":    75522,
+"rows": 2000 
+},
+"geom7_path_variables_chunk493.tsv": {
+ "bytes":    60390,
+"rows": 1600 
+},
+"geom7_path_variables_chunk494.tsv": {
+ "bytes":    45700,
+"rows": 1200 
+},
+"geom7_path_variables_chunk495.tsv": {
+ "bytes":    38704,
+"rows": 1200 
+},
+"geom7_path_variables_chunk496.tsv": {
+ "bytes":    22652,
+"rows": 1200 
+},
+"geom7_path_variables_chunk497.tsv": {
+ "bytes":    17289,
+"rows": 1200 
+},
+"geom7_path_variables_chunk498.tsv": {
+ "bytes":    93500,
+"rows": 2400 
+},
+"geom7_path_variables_chunk499.tsv": {
+ "bytes":    77610,
+"rows": 2000 
+},
+"geom7_path_variables_chunk500.tsv": {
+ "bytes":    62120,
+"rows": 1600 
+},
+"geom7_path_variables_chunk501.tsv": {
+ "bytes":    52795,
+"rows": 1400 
+},
+"geom7_path_variables_chunk502.tsv": {
+ "bytes":    38411,
+"rows": 1200 
+},
+"geom7_path_variables_chunk503.tsv": {
+ "bytes":    22790,
+"rows": 1200 
+},
+"geom7_path_variables_chunk504.tsv": {
+ "bytes":    17462,
+"rows": 1200 
+},
+"geom7_path_variables_chunk505.tsv": {
+ "bytes":    77636,
+"rows": 2000 
+},
+"geom7_path_variables_chunk506.tsv": {
+ "bytes":    62106,
+"rows": 1600 
+},
+"geom7_path_variables_chunk507.tsv": {
+ "bytes":    54359,
+"rows": 1400 
+},
+"geom7_path_variables_chunk508.tsv": {
+ "bytes":    46626,
+"rows": 1200 
+},
+"geom7_path_variables_chunk509.tsv": {
+ "bytes":    38837,
+"rows": 1200 
+},
+"geom7_path_variables_chunk510.tsv": {
+ "bytes":    22793,
+"rows": 1200 
+},
+"geom7_path_variables_chunk511.tsv": {
+ "bytes":    17462,
+"rows": 1200 
+},
+"geom7_path_variables_chunk512.tsv": {
+ "bytes":    62044,
+"rows": 1600 
+},
+"geom7_path_variables_chunk513.tsv": {
+ "bytes":    46492,
+"rows": 1200 
+},
+"geom7_path_variables_chunk514.tsv": {
+ "bytes":    38724,
+"rows": 1000 
+},
+"geom7_path_variables_chunk515.tsv": {
+ "bytes":    31110,
+"rows": 800 
+},
+"geom7_path_variables_chunk516.tsv": {
+ "bytes":    26143,
+"rows": 800 
+},
+"geom7_path_variables_chunk517.tsv": {
+ "bytes":    15169,
+"rows": 800 
+},
+"geom7_path_variables_chunk518.tsv": {
+ "bytes":    11630,
+"rows": 800 
+},
+"geom7_path_variables_chunk519.tsv": {
+ "bytes":    78174,
+"rows": 2000 
+},
+"geom7_path_variables_chunk520.tsv": {
+ "bytes":    62547,
+"rows": 1600 
+},
+"geom7_path_variables_chunk521.tsv": {
+ "bytes":    54609,
+"rows": 1400 
+},
+"geom7_path_variables_chunk522.tsv": {
+ "bytes":    38079,
+"rows": 1000 
+},
+"geom7_path_variables_chunk523.tsv": {
+ "bytes":    58020,
+"rows": 1600 
+},
+"geom7_path_variables_chunk524.tsv": {
+ "bytes":    52162,
+"rows": 2000 
+},
+"geom7_path_variables_chunk525.tsv": {
+ "bytes":    31621,
+"rows": 2000 
+},
+"geom7_path_variables_chunk526.tsv": {
+ "bytes":    95365,
+"rows": 2400 
+},
+"geom7_path_variables_chunk527.tsv": {
+ "bytes":    78722,
+"rows": 2000 
+},
+"geom7_path_variables_chunk528.tsv": {
+ "bytes":    70330,
+"rows": 1800 
+},
+"geom7_path_variables_chunk529.tsv": {
+ "bytes":    54254,
+"rows": 1400 
+},
+"geom7_path_variables_chunk530.tsv": {
+ "bytes":    51081,
+"rows": 1400 
+},
+"geom7_path_variables_chunk531.tsv": {
+ "bytes":    56739,
+"rows": 2200 
+},
+"geom7_path_variables_chunk532.tsv": {
+ "bytes":    38569,
+"rows": 2600 
+},
+"geom7_path_variables_chunk533.tsv": {
+ "bytes":    84007,
+"rows": 2200 
+},
+"geom7_path_variables_chunk534.tsv": {
+ "bytes":    68473,
+"rows": 1800 
+},
+"geom7_path_variables_chunk535.tsv": {
+ "bytes":    53147,
+"rows": 1400 
+},
+"geom7_path_variables_chunk536.tsv": {
+ "bytes":    38269,
+"rows": 1000 
+},
+"geom7_path_variables_chunk537.tsv": {
+ "bytes":    59136,
+"rows": 1600 
+},
+"geom7_path_variables_chunk538.tsv": {
+ "bytes":    51584,
+"rows": 2000 
+},
+"geom7_path_variables_chunk539.tsv": {
+ "bytes":    41310,
+"rows": 2600 
+},
+"geom7_path_variables_chunk540.tsv": {
+ "bytes":    68021,
+"rows": 1800 
+},
+"geom7_path_variables_chunk541.tsv": {
+ "bytes":    60432,
+"rows": 1600 
+},
+"geom7_path_variables_chunk542.tsv": {
+ "bytes":    45333,
+"rows": 1200 
+},
+"geom7_path_variables_chunk543.tsv": {
+ "bytes":    37812,
+"rows": 1000 
+},
+"geom7_path_variables_chunk544.tsv": {
+ "bytes":    32781,
+"rows": 1000 
+},
+"geom7_path_variables_chunk545.tsv": {
+ "bytes":    18854,
+"rows": 1000 
+},
+"geom7_path_variables_chunk546.tsv": {
+ "bytes":    14446,
+"rows": 1000 
+},
+"geom7_path_variables_chunk547.tsv": {
+ "bytes":    83307,
+"rows": 2200 
+},
+"geom7_path_variables_chunk548.tsv": {
+ "bytes":    67940,
+"rows": 1800 
+},
+"geom7_path_variables_chunk549.tsv": {
+ "bytes":    52803,
+"rows": 1400 
+},
+"geom7_path_variables_chunk550.tsv": {
+ "bytes":    38089,
+"rows": 1000 
+},
+"geom7_path_variables_chunk551.tsv": {
+ "bytes":    32290,
+"rows": 1000 
+},
+"geom7_path_variables_chunk552.tsv": {
+ "bytes":    18869,
+"rows": 1000 
+},
+"geom7_path_variables_chunk553.tsv": {
+ "bytes":    14438,
+"rows": 1000 
+},
+"geom7_path_variables_chunk554.tsv": {
+ "bytes":    91077,
+"rows": 2400 
+},
+"geom7_path_variables_chunk555.tsv": {
+ "bytes":    75528,
+"rows": 2000 
+},
+"geom7_path_variables_chunk556.tsv": {
+ "bytes":    60336,
+"rows": 1600 
+},
+"geom7_path_variables_chunk557.tsv": {
+ "bytes":    53243,
+"rows": 1400 
+},
+"geom7_path_variables_chunk558.tsv": {
+ "bytes":    38372,
+"rows": 1200 
+},
+"geom7_path_variables_chunk559.tsv": {
+ "bytes":    22658,
+"rows": 1200 
+},
+"geom7_path_variables_chunk560.tsv": {
+ "bytes":    17318,
+"rows": 1200 
+} 
+} 
+},
+"geom8_segment_variables": {
+ "geom": "segment",
+"classed": "geom8_segment_variables",
+"aes": {
+"x": "from.V1",
+"y": "from.V2",
+"xend": "to.V1",
+"yend": "to.V2",
+"key": "name",
+"colour": "name",
+"showSelected1": "x.start",
+"showSelected2": "Delta.start",
+"showSelected3": "step.num",
+"showSelected4": "name"
+},
+"params": {
+ "lineend": "butt",
+"na.rm": false,
+"na.rm": false,
+"showSelected": [ "x.start", "Delta.start", "step.num", "name" ],
+"help_showSelected": [ "x.start", "Delta.start", "step.num", "name" ] 
+},
+"types": {
+"colour": "rgb",
+"x": "numeric",
+"xend": "numeric",
+"y": "numeric",
+"yend": "numeric",
+"key": "character",
+"showSelected1": "character",
+"showSelected2": "numeric",
+"showSelected3": "numeric",
+"showSelected4": "character",
+"PANEL": "integer",
+"group": "character"
+},
+"chunk_order": [
+ "Delta.start" 
+],
+"nest_order": [
+ "showSelected1",
+"showSelected3",
+"showSelected4" 
+],
+"subset_order": [
+ "showSelected1",
+"showSelected3",
+"showSelected4" 
+],
+"chunks": {
+ "0.015625": 1,
+"0.0625": 2,
+"0.25": 3,
+"1": 4,
+"4": 5,
+"16": 6,
+"64": 7 
+},
+"total": 7,
+"chunk_info": {
+ "geom8_segment_variables_chunk1.tsv": {
+ "bytes":   184174,
+"rows": 1802 
+},
+"geom8_segment_variables_chunk2.tsv": {
+ "bytes":   152556,
+"rows": 1504 
+},
+"geom8_segment_variables_chunk3.tsv": {
+ "bytes":   122481,
+"rows": 1220 
+},
+"geom8_segment_variables_chunk4.tsv": {
+ "bytes":   101345,
+"rows": 1020 
+},
+"geom8_segment_variables_chunk5.tsv": {
+ "bytes":   102867,
+"rows": 1040 
+},
+"geom8_segment_variables_chunk6.tsv": {
+ "bytes":   125179,
+"rows": 1374 
+},
+"geom8_segment_variables_chunk7.tsv": {
+ "bytes":   137897,
+"rows": 1716 
+} 
+} 
+},
+"geom9_point_variables": {
+ "geom": "point",
+"classed": "geom9_point_variables",
+"aes": {
+"x": "to.V1",
+"y": "to.V2",
+"colour": "name",
+"key": "name",
+"showSelected1": "x.start",
+"showSelected2": "Delta.start",
+"showSelected3": "step.num",
+"showSelected4": "name"
+},
+"params": {
+ "na.rm": false,
+"na.rm": false,
+"size":        4,
+"showSelected": [ "x.start", "Delta.start", "step.num", "name" ],
+"help_showSelected": [ "x.start", "Delta.start", "step.num", "name" ] 
+},
+"types": {
+"colour": "rgb",
+"x": "numeric",
+"y": "numeric",
+"key": "character",
+"showSelected1": "character",
+"showSelected2": "numeric",
+"showSelected3": "numeric",
+"showSelected4": "character",
+"PANEL": "integer",
+"group": "character",
+"fill": "rgb"
+},
+"chunk_order": [
+ "Delta.start" 
+],
+"nest_order": [
+ "showSelected1",
+"showSelected3",
+"showSelected4" 
+],
+"subset_order": [
+ "showSelected1",
+"showSelected3",
+"showSelected4" 
+],
+"chunks": {
+ "0.015625": 1,
+"0.0625": 2,
+"0.25": 3,
+"1": 4,
+"4": 5,
+"16": 6,
+"64": 7 
+},
+"total": 7,
+"chunk_info": {
+ "geom9_point_variables_chunk1.tsv": {
+ "bytes":   140409,
+"rows": 1802 
+},
+"geom9_point_variables_chunk2.tsv": {
+ "bytes":   116943,
+"rows": 1504 
+},
+"geom9_point_variables_chunk3.tsv": {
+ "bytes":    94596,
+"rows": 1220 
+},
+"geom9_point_variables_chunk4.tsv": {
+ "bytes":    78960,
+"rows": 1020 
+},
+"geom9_point_variables_chunk5.tsv": {
+ "bytes":    80296,
+"rows": 1040 
+},
+"geom9_point_variables_chunk6.tsv": {
+ "bytes":    99206,
+"rows": 1374 
+},
+"geom9_point_variables_chunk7.tsv": {
+ "bytes":   111904,
+"rows": 1716 
+} 
+} 
+},
+"geom10_point_variables": {
+ "geom": "point",
+"classed": "geom10_point_variables",
+"aes": {
+"x": "V1",
+"y": "V2",
+"colour": "name",
+"key": "1",
+"showSelected1": "x.start",
+"showSelected2": "Delta.start",
+"showSelected3": "step.num",
+"showSelected4": "name"
+},
+"params": {
+ "na.rm": false,
+"na.rm": false,
+"size":        4,
+"showSelected": [ "x.start", "Delta.start", "step.num", "name" ],
+"help_showSelected": [ "x.start", "Delta.start", "step.num", "name" ] 
+},
+"types": {
+"colour": "rgb",
+"x": "numeric",
+"y": "numeric",
+"key": "numeric",
+"showSelected1": "character",
+"showSelected2": "numeric",
+"showSelected3": "numeric",
+"showSelected4": "character",
+"PANEL": "integer",
+"group": "character",
+"fill": "rgb"
+},
+"chunk_order": [
+ "Delta.start" 
+],
+"nest_order": [
+ "showSelected1",
+"showSelected3",
+"showSelected4" 
+],
+"subset_order": [
+ "showSelected1",
+"showSelected3",
+"showSelected4" 
+],
+"columns": {
+ "common": [
+ "group",
+"colour",
+"fill",
+"key",
+"showSelected4" 
+] 
+},
+"chunks": {
+ "0.015625": 1,
+"0.0625": 2,
+"0.25": 3,
+"1": 4,
+"4": 5,
+"16": 6,
+"64": 7 
+},
+"total": 7,
+"chunk_info": {
+ "geom10_point_variables_chunk_common.tsv": {
+ "bytes":       64,
+"rows": 1 
+},
+"geom10_point_variables_chunk1.tsv": {
+ "bytes":    45523,
+"rows": 982 
+},
+"geom10_point_variables_chunk2.tsv": {
+ "bytes":    38096,
+"rows": 833 
+},
+"geom10_point_variables_chunk3.tsv": {
+ "bytes":    30926,
+"rows": 691 
+},
+"geom10_point_variables_chunk4.tsv": {
+ "bytes":    26071,
+"rows": 591 
+},
+"geom10_point_variables_chunk5.tsv": {
+ "bytes":    26356,
+"rows": 601 
+},
+"geom10_point_variables_chunk6.tsv": {
+ "bytes":    31973,
+"rows": 768 
+},
+"geom10_point_variables_chunk7.tsv": {
+ "bytes":    35891,
+"rows": 939 
+} 
+} 
+},
+"geom11_text_variables": {
+ "geom": "text",
+"classed": "geom11_text_variables",
+"aes": {
+"x": "V1",
+"y": "V2",
+"label": "next.action",
+"key": "1",
+"showSelected1": "x.start",
+"showSelected2": "Delta.start",
+"showSelected3": "step.num"
+},
+"params": {
+ "parse": false,
+"check_overlap": false,
+"na.rm": false,
+"na.rm": false,
+"showSelected": [ "x.start", "Delta.start", "step.num" ],
+"help_showSelected": [ "x.start", "Delta.start", "step.num" ] 
+},
+"types": {
+"x": "numeric",
+"y": "numeric",
+"label": "character",
+"key": "numeric",
+"showSelected1": "character",
+"showSelected2": "numeric",
+"showSelected3": "numeric",
+"PANEL": "integer",
+"group": "character"
+},
+"chunk_order": [
+ "Delta.start" 
+],
+"nest_order": [
+ "showSelected1",
+"showSelected3" 
+],
+"subset_order": [
+ "showSelected1",
+"showSelected3" 
+],
+"chunks": {
+ "0.015625": 1,
+"0.0625": 2,
+"0.25": 3,
+"1": 4,
+"4": 5,
+"16": 6,
+"64": 7 
+},
+"total": 7,
+"chunk_info": {
+ "geom11_text_variables_chunk1.tsv": {
+ "bytes":    52699,
+"rows": 982 
+},
+"geom11_text_variables_chunk2.tsv": {
+ "bytes":    44071,
+"rows": 833 
+},
+"geom11_text_variables_chunk3.tsv": {
+ "bytes":    35762,
+"rows": 691 
+},
+"geom11_text_variables_chunk4.tsv": {
+ "bytes":    30095,
+"rows": 591 
+},
+"geom11_text_variables_chunk5.tsv": {
+ "bytes":    30397,
+"rows": 601 
+},
+"geom11_text_variables_chunk6.tsv": {
+ "bytes":    37172,
+"rows": 768 
+},
+"geom11_text_variables_chunk7.tsv": {
+ "bytes":    42288,
+"rows": 939 
+} 
+} 
+},
+"geom12_path_variables": {
+ "geom": "path",
+"classed": "geom12_path_variables",
+"aes": {
+"x": "V1",
+"y": "V2",
+"key": "1",
+"showSelected1": "x.start",
+"showSelected2": "Delta.start",
+"showSelected3": "step.num"
+},
+"params": {
+ "lineend": "butt",
+"linejoin": "round",
+"linemitre":        1,
+"na.rm": false,
+"na.rm": false,
+"showSelected": [ "x.start", "Delta.start", "step.num" ],
+"help_showSelected": [ "x.start", "Delta.start", "step.num" ] 
+},
+"types": {
+"x": "numeric",
+"y": "numeric",
+"key": "numeric",
+"showSelected1": "character",
+"showSelected2": "numeric",
+"showSelected3": "numeric",
+"PANEL": "integer",
+"group": "character"
+},
+"chunk_order": [
+ "Delta.start" 
+],
+"nest_order": [
+ "showSelected1",
+"showSelected3" 
+],
+"subset_order": [
+ "showSelected1",
+"showSelected3" 
+],
+"chunks": {
+ "0.015625": 1,
+"0.0625": 2,
+"0.25": 3,
+"1": 4,
+"4": 5,
+"16": 6,
+"64": 7 
+},
+"total": 7,
+"chunk_info": {
+ "geom12_path_variables_chunk1.tsv": {
+ "bytes":   295563,
+"rows": 6602 
+},
+"geom12_path_variables_chunk2.tsv": {
+ "bytes":   211201,
+"rows": 4828 
+},
+"geom12_path_variables_chunk3.tsv": {
+ "bytes":   144101,
+"rows": 3391 
+},
+"geom12_path_variables_chunk4.tsv": {
+ "bytes":   105198,
+"rows": 2539 
+},
+"geom12_path_variables_chunk5.tsv": {
+ "bytes":   106563,
+"rows": 2603 
+},
+"geom12_path_variables_chunk6.tsv": {
+ "bytes":   158265,
+"rows": 4267 
+},
+"geom12_path_variables_chunk7.tsv": {
+ "bytes":   211795,
+"rows": 6550 
+} 
+} 
+},
+"geom13_point_variables": {
+ "geom": "point",
+"classed": "geom13_point_variables",
+"aes": {
+"x": "V1",
+"y": "V2",
+"clickSelects": "x.start"
+},
+"params": {
+ "na.rm": false,
+"na.rm": false,
+"size":        7,
+"fill": "transparent",
+"clickSelects": "x.start",
+"help_clickSelects": "x.start" 
+},
+"types": {
+"x": "numeric",
+"y": "numeric",
+"clickSelects": "character",
+"PANEL": "integer",
+"group": "character"
+},
+"chunk_order": [],
+"nest_order": [],
+"subset_order": [],
+"chunks": 1,
+"total": 1,
+"chunk_info": {
+ "geom13_point_variables_chunk1.tsv": {
+ "bytes":     1214,
+"rows": 81 
+} 
+} 
+},
+"geom14_tile_initx": {
+ "geom": "rect",
+"classed": "geom14_tile_initx",
+"aes": {
+"x": "V1",
+"y": "V2",
+"fill": "log10.f"
+},
+"params": {
+ "na.rm": false,
+"na.rm": false,
+"colour": "transparent" 
+},
+"types": {
+"fill": "rgb",
+"x": "numeric",
+"y": "numeric",
+"PANEL": "integer",
+"group": "character",
+"xmin": "numeric",
+"xmax": "numeric",
+"ymin": "numeric",
+"ymax": "numeric"
+},
+"chunk_order": [],
+"nest_order": [],
+"subset_order": [],
+"chunks": 1,
+"total": 1,
+"chunk_info": {
+ "geom14_tile_initx_chunk1.tsv": {
+ "bytes":   456145,
+"rows": 10201 
+} 
+} 
+},
+"geom15_path_initx": {
+ "geom": "path",
+"classed": "geom15_path_initx",
+"aes": {
+"x": "V1",
+"y": "V2",
+"group": "paste(x.start, Delta.start)",
+"clickSelects": "x.start"
+},
+"params": {
+ "lineend": "butt",
+"linejoin": "round",
+"linemitre":        1,
+"na.rm": false,
+"na.rm": false,
+"alpha":      0.2,
+"size":        1,
+"alpha_off":      0.2,
+"clickSelects": "x.start",
+"help_clickSelects": "x.start" 
+},
+"types": {
+"x": "numeric",
+"y": "numeric",
+"group": "character",
+"clickSelects": "character",
+"PANEL": "integer"
+},
+"chunk_order": [],
+"nest_order": [
+ "group" 
+],
+"subset_order": [],
+"chunks": 1,
+"total": 1,
+"chunk_info": {
+ "geom15_path_initx_chunk1.tsv": {
+ "bytes":   232906,
+"rows": 5405 
+} 
+} 
+},
+"geom16_path_initx": {
+ "geom": "path",
+"classed": "geom16_path_initx",
+"aes": {
+"x": "V1",
+"y": "V2",
+"key": "Delta.start",
+"group": "Delta.start",
+"clickSelects": "Delta.start",
+"showSelected1": "x.start"
+},
+"params": {
+ "lineend": "butt",
+"linejoin": "round",
+"linemitre":        1,
+"na.rm": false,
+"na.rm": false,
+"size":        4,
+"alpha":        1,
+"alpha_off":      0.2,
+"showSelected": "x.start",
+"clickSelects": "Delta.start",
+"help_showSelected": "x.start",
+"help_clickSelects": "Delta.start" 
+},
+"types": {
+"x": "numeric",
+"y": "numeric",
+"key": "numeric",
+"group": "character",
+"clickSelects": "numeric",
+"showSelected1": "character",
+"PANEL": "integer"
+},
+"chunk_order": [],
+"nest_order": [
+ "showSelected1",
+"group" 
+],
+"subset_order": [
+ "showSelected1" 
+],
+"chunks": 1,
+"total": 1,
+"chunk_info": {
+ "geom16_path_initx_chunk1.tsv": {
+ "bytes":   274522,
+"rows": 5405 
+} 
+} 
+},
+"geom17_point_initx": {
+ "geom": "point",
+"classed": "geom17_point_initx",
+"aes": {
+"x": "V1",
+"y": "V2",
+"key": "Delta.start",
+"group": "Delta.start",
+"clickSelects": "Delta.start",
+"showSelected1": "x.start"
+},
+"params": {
+ "na.rm": false,
+"na.rm": false,
+"size":        4,
+"alpha":        1,
+"fill": "#EE82EE",
+"alpha_off":      0.5,
+"showSelected": "x.start",
+"clickSelects": "Delta.start",
+"help_showSelected": "x.start",
+"help_clickSelects": "Delta.start" 
+},
+"types": {
+"x": "numeric",
+"y": "numeric",
+"key": "numeric",
+"group": "character",
+"clickSelects": "numeric",
+"showSelected1": "character",
+"PANEL": "integer"
+},
+"chunk_order": [],
+"nest_order": [
+ "showSelected1" 
+],
+"subset_order": [
+ "showSelected1" 
+],
+"chunks": 1,
+"total": 1,
+"chunk_info": {
+ "geom17_point_initx_chunk1.tsv": {
+ "bytes":    30004,
+"rows": 567 
+} 
+} 
+},
+"geom18_point_initx": {
+ "geom": "point",
+"classed": "geom18_point_initx",
+"aes": {
+"x": "V1",
+"y": "V2",
+"clickSelects": "x.start"
+},
+"params": {
+ "na.rm": false,
+"na.rm": false,
+"size":        7,
+"fill": "transparent",
+"clickSelects": "x.start",
+"help_clickSelects": "x.start" 
+},
+"types": {
+"x": "numeric",
+"y": "numeric",
+"clickSelects": "character",
+"PANEL": "integer",
+"group": "character"
+},
+"chunk_order": [],
+"nest_order": [],
+"subset_order": [],
+"chunks": 1,
+"total": 1,
+"chunk_info": {
+ "geom18_point_initx_chunk1.tsv": {
+ "bytes":     1214,
+"rows": 81 
+} 
+} 
+},
+"geom19_text_initx": {
+ "geom": "text",
+"classed": "geom19_text_initx",
+"aes": {
+"x": "V1",
+"y": "V2",
+"label": "step.range",
+"clickSelects": "x.start"
+},
+"params": {
+ "parse": false,
+"check_overlap": false,
+"na.rm": false,
+"na.rm": false,
+"colour": "#FF0000",
+"clickSelects": "x.start",
+"help_clickSelects": "x.start" 
+},
+"types": {
+"x": "numeric",
+"y": "numeric",
+"label": "character",
+"clickSelects": "character",
+"PANEL": "integer",
+"group": "character"
+},
+"chunk_order": [],
+"nest_order": [],
+"subset_order": [],
+"chunks": 1,
+"total": 1,
+"chunk_info": {
+ "geom19_text_initx_chunk1.tsv": {
+ "bytes":     1776,
+"rows": 81 
+} 
+} 
+},
+"geom20_tile_q": {
+ "geom": "rect",
+"classed": "geom20_tile_q",
+"aes": {
+"x": "V1rel",
+"y": "V2rel",
+"fill": "qrel",
+"key": "paste(V1rel, V2rel)",
+"showSelected1": "x.start",
+"showSelected2": "Delta.start",
+"showSelected3": "step.num"
+},
+"params": {
+ "na.rm": false,
+"na.rm": false,
+"colour": "transparent",
+"showSelected": [ "x.start", "Delta.start", "step.num" ],
+"help_showSelected": [ "x.start", "Delta.start", "step.num" ] 
+},
+"types": {
+"fill": "rgb",
+"x": "numeric",
+"y": "numeric",
+"key": "character",
+"showSelected1": "character",
+"showSelected2": "numeric",
+"showSelected3": "numeric",
+"PANEL": "integer",
+"group": "character",
+"xmin": "numeric",
+"xmax": "numeric",
+"ymin": "numeric",
+"ymax": "numeric"
+},
+"chunk_order": [
+ "x.start",
+"Delta.start" 
+],
+"nest_order": [
+ "showSelected3" 
+],
+"subset_order": [
+ "showSelected3" 
+],
+"chunks": {
+ "-4.0, -4.0": {
+ "0.015625": 1,
+"0.0625": 2,
+"0.25": 3,
+"1": 4,
+"4": 5,
+"16": 6,
+"64": 7 
+},
+"-4.0, -3.0": {
+ "0.015625": 8,
+"0.0625": 9,
+"0.25": 10,
+"1": 11,
+"4": 12,
+"16": 13,
+"64": 14 
+},
+"-4.0, -2.0": {
+ "0.015625": 15,
+"0.0625": 16,
+"0.25": 17,
+"1": 18,
+"4": 19,
+"16": 20,
+"64": 21 
+},
+"-4.0, -1.0": {
+ "0.015625": 22,
+"0.0625": 23,
+"0.25": 24,
+"1": 25,
+"4": 26,
+"16": 27,
+"64": 28 
+},
+"-4.0, 0.0": {
+ "0.015625": 29,
+"0.0625": 30,
+"0.25": 31,
+"1": 32,
+"4": 33,
+"16": 34,
+"64": 35 
+},
+"-4.0, 1.0": {
+ "0.015625": 36,
+"0.0625": 37,
+"0.25": 38,
+"1": 39,
+"4": 40,
+"16": 41,
+"64": 42 
+},
+"-4.0, 2.0": {
+ "0.015625": 43,
+"0.0625": 44,
+"0.25": 45,
+"1": 46,
+"4": 47,
+"16": 48,
+"64": 49 
+},
+"-4.0, 3.0": {
+ "0.015625": 50,
+"0.0625": 51,
+"0.25": 52,
+"1": 53,
+"4": 54,
+"16": 55,
+"64": 56 
+},
+"-4.0, 4.0": {
+ "0.015625": 57,
+"0.0625": 58,
+"0.25": 59,
+"1": 60,
+"4": 61,
+"16": 62,
+"64": 63 
+},
+"-3.0, -4.0": {
+ "0.015625": 64,
+"0.0625": 65,
+"0.25": 66,
+"1": 67,
+"4": 68,
+"16": 69,
+"64": 70 
+},
+"-3.0, -3.0": {
+ "0.015625": 71,
+"0.0625": 72,
+"0.25": 73,
+"1": 74,
+"4": 75,
+"16": 76,
+"64": 77 
+},
+"-3.0, -2.0": {
+ "0.015625": 78,
+"0.0625": 79,
+"0.25": 80,
+"1": 81,
+"4": 82,
+"16": 83,
+"64": 84 
+},
+"-3.0, -1.0": {
+ "0.015625": 85,
+"0.0625": 86,
+"0.25": 87,
+"1": 88,
+"4": 89,
+"16": 90,
+"64": 91 
+},
+"-3.0, 0.0": {
+ "0.015625": 92,
+"0.0625": 93,
+"0.25": 94,
+"1": 95,
+"4": 96,
+"16": 97,
+"64": 98 
+},
+"-3.0, 1.0": {
+ "0.015625": 99,
+"0.0625": 100,
+"0.25": 101,
+"1": 102,
+"4": 103,
+"16": 104,
+"64": 105 
+},
+"-3.0, 2.0": {
+ "0.015625": 106,
+"0.0625": 107,
+"0.25": 108,
+"1": 109,
+"4": 110,
+"16": 111,
+"64": 112 
+},
+"-3.0, 3.0": {
+ "0.015625": 113,
+"0.0625": 114,
+"0.25": 115,
+"1": 116,
+"4": 117,
+"16": 118,
+"64": 119 
+},
+"-3.0, 4.0": {
+ "0.015625": 120,
+"0.0625": 121,
+"0.25": 122,
+"1": 123,
+"4": 124,
+"16": 125,
+"64": 126 
+},
+"-2.0, -4.0": {
+ "0.015625": 127,
+"0.0625": 128,
+"0.25": 129,
+"1": 130,
+"4": 131,
+"16": 132,
+"64": 133 
+},
+"-2.0, -3.0": {
+ "0.015625": 134,
+"0.0625": 135,
+"0.25": 136,
+"1": 137,
+"4": 138,
+"16": 139,
+"64": 140 
+},
+"-2.0, -2.0": {
+ "0.015625": 141,
+"0.0625": 142,
+"0.25": 143,
+"1": 144,
+"4": 145,
+"16": 146,
+"64": 147 
+},
+"-2.0, -1.0": {
+ "0.015625": 148,
+"0.0625": 149,
+"0.25": 150,
+"1": 151,
+"4": 152,
+"16": 153,
+"64": 154 
+},
+"-2.0, 0.0": {
+ "0.015625": 155,
+"0.0625": 156,
+"0.25": 157,
+"1": 158,
+"4": 159,
+"16": 160,
+"64": 161 
+},
+"-2.0, 1.0": {
+ "0.015625": 162,
+"0.0625": 163,
+"0.25": 164,
+"1": 165,
+"4": 166,
+"16": 167,
+"64": 168 
+},
+"-2.0, 2.0": {
+ "0.015625": 169,
+"0.0625": 170,
+"0.25": 171,
+"1": 172,
+"4": 173,
+"16": 174,
+"64": 175 
+},
+"-2.0, 3.0": {
+ "0.015625": 176,
+"0.0625": 177,
+"0.25": 178,
+"1": 179,
+"4": 180,
+"16": 181,
+"64": 182 
+},
+"-2.0, 4.0": {
+ "0.015625": 183,
+"0.0625": 184,
+"0.25": 185,
+"1": 186,
+"4": 187,
+"16": 188,
+"64": 189 
+},
+"-1.0, -4.0": {
+ "0.015625": 190,
+"0.0625": 191,
+"0.25": 192,
+"1": 193,
+"4": 194,
+"16": 195,
+"64": 196 
+},
+"-1.0, -3.0": {
+ "0.015625": 197,
+"0.0625": 198,
+"0.25": 199,
+"1": 200,
+"4": 201,
+"16": 202,
+"64": 203 
+},
+"-1.0, -2.0": {
+ "0.015625": 204,
+"0.0625": 205,
+"0.25": 206,
+"1": 207,
+"4": 208,
+"16": 209,
+"64": 210 
+},
+"-1.0, -1.0": {
+ "0.015625": 211,
+"0.0625": 212,
+"0.25": 213,
+"1": 214,
+"4": 215,
+"16": 216,
+"64": 217 
+},
+"-1.0, 0.0": {
+ "0.015625": 218,
+"0.0625": 219,
+"0.25": 220,
+"1": 221,
+"4": 222,
+"16": 223,
+"64": 224 
+},
+"-1.0, 1.0": {
+ "0.015625": 225,
+"0.0625": 226,
+"0.25": 227,
+"1": 228,
+"4": 229,
+"16": 230,
+"64": 231 
+},
+"-1.0, 2.0": {
+ "0.015625": 232,
+"0.0625": 233,
+"0.25": 234,
+"1": 235,
+"4": 236,
+"16": 237,
+"64": 238 
+},
+"-1.0, 3.0": {
+ "0.015625": 239,
+"0.0625": 240,
+"0.25": 241,
+"1": 242,
+"4": 243,
+"16": 244,
+"64": 245 
+},
+"-1.0, 4.0": {
+ "0.015625": 246,
+"0.0625": 247,
+"0.25": 248,
+"1": 249,
+"4": 250,
+"16": 251,
+"64": 252 
+},
+"0.0, -4.0": {
+ "0.015625": 253,
+"0.0625": 254,
+"0.25": 255,
+"1": 256,
+"4": 257,
+"16": 258,
+"64": 259 
+},
+"0.0, -3.0": {
+ "0.015625": 260,
+"0.0625": 261,
+"0.25": 262,
+"1": 263,
+"4": 264,
+"16": 265,
+"64": 266 
+},
+"0.0, -2.0": {
+ "0.015625": 267,
+"0.0625": 268,
+"0.25": 269,
+"1": 270,
+"4": 271,
+"16": 272,
+"64": 273 
+},
+"0.0, -1.0": {
+ "0.015625": 274,
+"0.0625": 275,
+"0.25": 276,
+"1": 277,
+"4": 278,
+"16": 279,
+"64": 280 
+},
+"0.0, 0.0": {
+ "0.015625": 281,
+"0.0625": 282,
+"0.25": 283,
+"1": 284,
+"4": 285,
+"16": 286,
+"64": 287 
+},
+"0.0, 1.0": {
+ "0.015625": 288,
+"0.0625": 289,
+"0.25": 290,
+"1": 291,
+"4": 292,
+"16": 293,
+"64": 294 
+},
+"0.0, 2.0": {
+ "0.015625": 295,
+"0.0625": 296,
+"0.25": 297,
+"1": 298,
+"4": 299,
+"16": 300,
+"64": 301 
+},
+"0.0, 3.0": {
+ "0.015625": 302,
+"0.0625": 303,
+"0.25": 304,
+"1": 305,
+"4": 306,
+"16": 307,
+"64": 308 
+},
+"0.0, 4.0": {
+ "0.015625": 309,
+"0.0625": 310,
+"0.25": 311,
+"1": 312,
+"4": 313,
+"16": 314,
+"64": 315 
+},
+"1.0, -4.0": {
+ "0.015625": 316,
+"0.0625": 317,
+"0.25": 318,
+"1": 319,
+"4": 320,
+"16": 321,
+"64": 322 
+},
+"1.0, -3.0": {
+ "0.015625": 323,
+"0.0625": 324,
+"0.25": 325,
+"1": 326,
+"4": 327,
+"16": 328,
+"64": 329 
+},
+"1.0, -2.0": {
+ "0.015625": 330,
+"0.0625": 331,
+"0.25": 332,
+"1": 333,
+"4": 334,
+"16": 335,
+"64": 336 
+},
+"1.0, -1.0": {
+ "0.015625": 337,
+"0.0625": 338,
+"0.25": 339,
+"1": 340,
+"4": 341,
+"16": 342,
+"64": 343 
+},
+"1.0, 0.0": {
+ "0.015625": 344,
+"0.0625": 345,
+"0.25": 346,
+"1": 347,
+"4": 348,
+"16": 349,
+"64": 350 
+},
+"1.0, 1.0": {
+ "0.015625": 351,
+"0.0625": 352,
+"0.25": 353,
+"1": 354,
+"4": 355,
+"16": 356,
+"64": 357 
+},
+"1.0, 2.0": {
+ "0.015625": 358,
+"0.0625": 359,
+"0.25": 360,
+"1": 361,
+"4": 362,
+"16": 363,
+"64": 364 
+},
+"1.0, 3.0": {
+ "0.015625": 365,
+"0.0625": 366,
+"0.25": 367,
+"1": 368,
+"4": 369,
+"16": 370,
+"64": 371 
+},
+"1.0, 4.0": {
+ "0.015625": 372,
+"0.0625": 373,
+"0.25": 374,
+"1": 375,
+"4": 376,
+"16": 377,
+"64": 378 
+},
+"2.0, -4.0": {
+ "0.015625": 379,
+"0.0625": 380,
+"0.25": 381,
+"1": 382,
+"4": 383,
+"16": 384,
+"64": 385 
+},
+"2.0, -3.0": {
+ "0.015625": 386,
+"0.0625": 387,
+"0.25": 388,
+"1": 389,
+"4": 390,
+"16": 391,
+"64": 392 
+},
+"2.0, -2.0": {
+ "0.015625": 393,
+"0.0625": 394,
+"0.25": 395,
+"1": 396,
+"4": 397,
+"16": 398,
+"64": 399 
+},
+"2.0, -1.0": {
+ "0.015625": 400,
+"0.0625": 401,
+"0.25": 402,
+"1": 403,
+"4": 404,
+"16": 405,
+"64": 406 
+},
+"2.0, 0.0": {
+ "0.015625": 407,
+"0.0625": 408,
+"0.25": 409,
+"1": 410,
+"4": 411,
+"16": 412,
+"64": 413 
+},
+"2.0, 1.0": {
+ "0.015625": 414,
+"0.0625": 415,
+"0.25": 416,
+"1": 417,
+"4": 418,
+"16": 419,
+"64": 420 
+},
+"2.0, 2.0": {
+ "0.015625": 421,
+"0.0625": 422,
+"0.25": 423,
+"1": 424,
+"4": 425,
+"16": 426,
+"64": 427 
+},
+"2.0, 3.0": {
+ "0.015625": 428,
+"0.0625": 429,
+"0.25": 430,
+"1": 431,
+"4": 432,
+"16": 433,
+"64": 434 
+},
+"2.0, 4.0": {
+ "0.015625": 435,
+"0.0625": 436,
+"0.25": 437,
+"1": 438,
+"4": 439,
+"16": 440,
+"64": 441 
+},
+"3.0, -4.0": {
+ "0.015625": 442,
+"0.0625": 443,
+"0.25": 444,
+"1": 445,
+"4": 446,
+"16": 447,
+"64": 448 
+},
+"3.0, -3.0": {
+ "0.015625": 449,
+"0.0625": 450,
+"0.25": 451,
+"1": 452,
+"4": 453,
+"16": 454,
+"64": 455 
+},
+"3.0, -2.0": {
+ "0.015625": 456,
+"0.0625": 457,
+"0.25": 458,
+"1": 459,
+"4": 460,
+"16": 461,
+"64": 462 
+},
+"3.0, -1.0": {
+ "0.015625": 463,
+"0.0625": 464,
+"0.25": 465,
+"1": 466,
+"4": 467,
+"16": 468,
+"64": 469 
+},
+"3.0, 0.0": {
+ "0.015625": 470,
+"0.0625": 471,
+"0.25": 472,
+"1": 473,
+"4": 474,
+"16": 475,
+"64": 476 
+},
+"3.0, 1.0": {
+ "0.015625": 477,
+"0.0625": 478,
+"0.25": 479,
+"1": 480,
+"4": 481,
+"16": 482,
+"64": 483 
+},
+"3.0, 3.0": {
+ "0.015625": 484,
+"0.0625": 485,
+"0.25": 486,
+"1": 487,
+"4": 488,
+"16": 489,
+"64": 490 
+},
+"3.0, 4.0": {
+ "0.015625": 491,
+"0.0625": 492,
+"0.25": 493,
+"1": 494,
+"4": 495,
+"16": 496,
+"64": 497 
+},
+"4.0, -4.0": {
+ "0.015625": 498,
+"0.0625": 499,
+"0.25": 500,
+"1": 501,
+"4": 502,
+"16": 503,
+"64": 504 
+},
+"4.0, -3.0": {
+ "0.015625": 505,
+"0.0625": 506,
+"0.25": 507,
+"1": 508,
+"4": 509,
+"16": 510,
+"64": 511 
+},
+"4.0, -2.0": {
+ "0.015625": 512,
+"0.0625": 513,
+"0.25": 514,
+"1": 515,
+"4": 516,
+"16": 517,
+"64": 518 
+},
+"4.0, -1.0": {
+ "0.015625": 519,
+"0.0625": 520,
+"0.25": 521,
+"1": 522,
+"4": 523,
+"16": 524,
+"64": 525 
+},
+"4.0, 0.0": {
+ "0.015625": 526,
+"0.0625": 527,
+"0.25": 528,
+"1": 529,
+"4": 530,
+"16": 531,
+"64": 532 
+},
+"4.0, 1.0": {
+ "0.015625": 533,
+"0.0625": 534,
+"0.25": 535,
+"1": 536,
+"4": 537,
+"16": 538,
+"64": 539 
+},
+"4.0, 2.0": {
+ "0.015625": 540,
+"0.0625": 541,
+"0.25": 542,
+"1": 543,
+"4": 544,
+"16": 545,
+"64": 546 
+},
+"4.0, 3.0": {
+ "0.015625": 547,
+"0.0625": 548,
+"0.25": 549,
+"1": 550,
+"4": 551,
+"16": 552,
+"64": 553 
+},
+"4.0, 4.0": {
+ "0.015625": 554,
+"0.0625": 555,
+"0.25": 556,
+"1": 557,
+"4": 558,
+"16": 559,
+"64": 560 
+} 
+},
+"total": 560,
+"chunk_info": {
+ "geom20_tile_q_chunk1.tsv": {
+ "bytes":   209459,
+"rows": 3969 
+},
+"geom20_tile_q_chunk2.tsv": {
+ "bytes":   162923,
+"rows": 3087 
+},
+"geom20_tile_q_chunk3.tsv": {
+ "bytes":   116387,
+"rows": 2205 
+},
+"geom20_tile_q_chunk4.tsv": {
+ "bytes":   116387,
+"rows": 2205 
+},
+"geom20_tile_q_chunk5.tsv": {
+ "bytes":   116387,
+"rows": 2205 
+},
+"geom20_tile_q_chunk6.tsv": {
+ "bytes":   116387,
+"rows": 2205 
+},
+"geom20_tile_q_chunk7.tsv": {
+ "bytes":   116387,
+"rows": 2205 
+},
+"geom20_tile_q_chunk8.tsv": {
+ "bytes":   186191,
+"rows": 3528 
+},
+"geom20_tile_q_chunk9.tsv": {
+ "bytes":   139655,
+"rows": 2646 
+},
+"geom20_tile_q_chunk10.tsv": {
+ "bytes":   116387,
+"rows": 2205 
+},
+"geom20_tile_q_chunk11.tsv": {
+ "bytes":    93119,
+"rows": 1764 
+},
+"geom20_tile_q_chunk12.tsv": {
+ "bytes":    93119,
+"rows": 1764 
+},
+"geom20_tile_q_chunk13.tsv": {
+ "bytes":    93119,
+"rows": 1764 
+},
+"geom20_tile_q_chunk14.tsv": {
+ "bytes":    93119,
+"rows": 1764 
+},
+"geom20_tile_q_chunk15.tsv": {
+ "bytes":   256436,
+"rows": 4851 
+},
+"geom20_tile_q_chunk16.tsv": {
+ "bytes":   209459,
+"rows": 3969 
+},
+"geom20_tile_q_chunk17.tsv": {
+ "bytes":   162923,
+"rows": 3087 
+},
+"geom20_tile_q_chunk18.tsv": {
+ "bytes":   139655,
+"rows": 2646 
+},
+"geom20_tile_q_chunk19.tsv": {
+ "bytes":   162923,
+"rows": 3087 
+},
+"geom20_tile_q_chunk20.tsv": {
+ "bytes":   232727,
+"rows": 4410 
+},
+"geom20_tile_q_chunk21.tsv": {
+ "bytes":   256436,
+"rows": 4851 
+},
+"geom20_tile_q_chunk22.tsv": {
+ "bytes":   280145,
+"rows": 5292 
+},
+"geom20_tile_q_chunk23.tsv": {
+ "bytes":   232727,
+"rows": 4410 
+},
+"geom20_tile_q_chunk24.tsv": {
+ "bytes":   209459,
+"rows": 3969 
+},
+"geom20_tile_q_chunk25.tsv": {
+ "bytes":   139655,
+"rows": 2646 
+},
+"geom20_tile_q_chunk26.tsv": {
+ "bytes":   162923,
+"rows": 3087 
+},
+"geom20_tile_q_chunk27.tsv": {
+ "bytes":   232727,
+"rows": 4410 
+},
+"geom20_tile_q_chunk28.tsv": {
+ "bytes":   303854,
+"rows": 5733 
+},
+"geom20_tile_q_chunk29.tsv": {
+ "bytes":   280145,
+"rows": 5292 
+},
+"geom20_tile_q_chunk30.tsv": {
+ "bytes":   256436,
+"rows": 4851 
+},
+"geom20_tile_q_chunk31.tsv": {
+ "bytes":   186191,
+"rows": 3528 
+},
+"geom20_tile_q_chunk32.tsv": {
+ "bytes":   186191,
+"rows": 3528 
+},
+"geom20_tile_q_chunk33.tsv": {
+ "bytes":   139655,
+"rows": 2646 
+},
+"geom20_tile_q_chunk34.tsv": {
+ "bytes":   232727,
+"rows": 4410 
+},
+"geom20_tile_q_chunk35.tsv": {
+ "bytes":   303854,
+"rows": 5733 
+},
+"geom20_tile_q_chunk36.tsv": {
+ "bytes":   303854,
+"rows": 5733 
+},
+"geom20_tile_q_chunk37.tsv": {
+ "bytes":   256436,
+"rows": 4851 
+},
+"geom20_tile_q_chunk38.tsv": {
+ "bytes":   209459,
+"rows": 3969 
+},
+"geom20_tile_q_chunk39.tsv": {
+ "bytes":   162923,
+"rows": 3087 
+},
+"geom20_tile_q_chunk40.tsv": {
+ "bytes":   139655,
+"rows": 2646 
+},
+"geom20_tile_q_chunk41.tsv": {
+ "bytes":   232727,
+"rows": 4410 
+},
+"geom20_tile_q_chunk42.tsv": {
+ "bytes":   303854,
+"rows": 5733 
+},
+"geom20_tile_q_chunk43.tsv": {
+ "bytes":   256436,
+"rows": 4851 
+},
+"geom20_tile_q_chunk44.tsv": {
+ "bytes":   209459,
+"rows": 3969 
+},
+"geom20_tile_q_chunk45.tsv": {
+ "bytes":   162923,
+"rows": 3087 
+},
+"geom20_tile_q_chunk46.tsv": {
+ "bytes":   139655,
+"rows": 2646 
+},
+"geom20_tile_q_chunk47.tsv": {
+ "bytes":   162923,
+"rows": 3087 
+},
+"geom20_tile_q_chunk48.tsv": {
+ "bytes":   209459,
+"rows": 3969 
+},
+"geom20_tile_q_chunk49.tsv": {
+ "bytes":   209459,
+"rows": 3969 
+},
+"geom20_tile_q_chunk50.tsv": {
+ "bytes":   232727,
+"rows": 4410 
+},
+"geom20_tile_q_chunk51.tsv": {
+ "bytes":   186191,
+"rows": 3528 
+},
+"geom20_tile_q_chunk52.tsv": {
+ "bytes":   139655,
+"rows": 2646 
+},
+"geom20_tile_q_chunk53.tsv": {
+ "bytes":   116387,
+"rows": 2205 
+},
+"geom20_tile_q_chunk54.tsv": {
+ "bytes":   116387,
+"rows": 2205 
+},
+"geom20_tile_q_chunk55.tsv": {
+ "bytes":   116387,
+"rows": 2205 
+},
+"geom20_tile_q_chunk56.tsv": {
+ "bytes":   116387,
+"rows": 2205 
+},
+"geom20_tile_q_chunk57.tsv": {
+ "bytes":   232727,
+"rows": 4410 
+},
+"geom20_tile_q_chunk58.tsv": {
+ "bytes":   186191,
+"rows": 3528 
+},
+"geom20_tile_q_chunk59.tsv": {
+ "bytes":   162923,
+"rows": 3087 
+},
+"geom20_tile_q_chunk60.tsv": {
+ "bytes":   116387,
+"rows": 2205 
+},
+"geom20_tile_q_chunk61.tsv": {
+ "bytes":   116387,
+"rows": 2205 
+},
+"geom20_tile_q_chunk62.tsv": {
+ "bytes":   116387,
+"rows": 2205 
+},
+"geom20_tile_q_chunk63.tsv": {
+ "bytes":   116387,
+"rows": 2205 
+},
+"geom20_tile_q_chunk64.tsv": {
+ "bytes":   209459,
+"rows": 3969 
+},
+"geom20_tile_q_chunk65.tsv": {
+ "bytes":   186191,
+"rows": 3528 
+},
+"geom20_tile_q_chunk66.tsv": {
+ "bytes":   139655,
+"rows": 2646 
+},
+"geom20_tile_q_chunk67.tsv": {
+ "bytes":    93119,
+"rows": 1764 
+},
+"geom20_tile_q_chunk68.tsv": {
+ "bytes":   116387,
+"rows": 2205 
+},
+"geom20_tile_q_chunk69.tsv": {
+ "bytes":   116387,
+"rows": 2205 
+},
+"geom20_tile_q_chunk70.tsv": {
+ "bytes":   116387,
+"rows": 2205 
+},
+"geom20_tile_q_chunk71.tsv": {
+ "bytes":   209459,
+"rows": 3969 
+},
+"geom20_tile_q_chunk72.tsv": {
+ "bytes":   162923,
+"rows": 3087 
+},
+"geom20_tile_q_chunk73.tsv": {
+ "bytes":   139655,
+"rows": 2646 
+},
+"geom20_tile_q_chunk74.tsv": {
+ "bytes":   116387,
+"rows": 2205 
+},
+"geom20_tile_q_chunk75.tsv": {
+ "bytes":   116387,
+"rows": 2205 
+},
+"geom20_tile_q_chunk76.tsv": {
+ "bytes":   116387,
+"rows": 2205 
+},
+"geom20_tile_q_chunk77.tsv": {
+ "bytes":   116387,
+"rows": 2205 
+},
+"geom20_tile_q_chunk78.tsv": {
+ "bytes":   256436,
+"rows": 4851 
+},
+"geom20_tile_q_chunk79.tsv": {
+ "bytes":   209459,
+"rows": 3969 
+},
+"geom20_tile_q_chunk80.tsv": {
+ "bytes":   162923,
+"rows": 3087 
+},
+"geom20_tile_q_chunk81.tsv": {
+ "bytes":   139655,
+"rows": 2646 
+},
+"geom20_tile_q_chunk82.tsv": {
+ "bytes":   162923,
+"rows": 3087 
+},
+"geom20_tile_q_chunk83.tsv": {
+ "bytes":   232727,
+"rows": 4410 
+},
+"geom20_tile_q_chunk84.tsv": {
+ "bytes":   232727,
+"rows": 4410 
+},
+"geom20_tile_q_chunk85.tsv": {
+ "bytes":   256436,
+"rows": 4851 
+},
+"geom20_tile_q_chunk86.tsv": {
+ "bytes":   232727,
+"rows": 4410 
+},
+"geom20_tile_q_chunk87.tsv": {
+ "bytes":   186191,
+"rows": 3528 
+},
+"geom20_tile_q_chunk88.tsv": {
+ "bytes":   162923,
+"rows": 3087 
+},
+"geom20_tile_q_chunk89.tsv": {
+ "bytes":   139655,
+"rows": 2646 
+},
+"geom20_tile_q_chunk90.tsv": {
+ "bytes":   232727,
+"rows": 4410 
+},
+"geom20_tile_q_chunk91.tsv": {
+ "bytes":   303854,
+"rows": 5733 
+},
+"geom20_tile_q_chunk92.tsv": {
+ "bytes":   303854,
+"rows": 5733 
+},
+"geom20_tile_q_chunk93.tsv": {
+ "bytes":   256436,
+"rows": 4851 
+},
+"geom20_tile_q_chunk94.tsv": {
+ "bytes":   209459,
+"rows": 3969 
+},
+"geom20_tile_q_chunk95.tsv": {
+ "bytes":   186191,
+"rows": 3528 
+},
+"geom20_tile_q_chunk96.tsv": {
+ "bytes":   162923,
+"rows": 3087 
+},
+"geom20_tile_q_chunk97.tsv": {
+ "bytes":   232727,
+"rows": 4410 
+},
+"geom20_tile_q_chunk98.tsv": {
+ "bytes":   303854,
+"rows": 5733 
+},
+"geom20_tile_q_chunk99.tsv": {
+ "bytes":   256436,
+"rows": 4851 
+},
+"geom20_tile_q_chunk100.tsv": {
+ "bytes":   209459,
+"rows": 3969 
+},
+"geom20_tile_q_chunk101.tsv": {
+ "bytes":   162923,
+"rows": 3087 
+},
+"geom20_tile_q_chunk102.tsv": {
+ "bytes":   162923,
+"rows": 3087 
+},
+"geom20_tile_q_chunk103.tsv": {
+ "bytes":   162923,
+"rows": 3087 
+},
+"geom20_tile_q_chunk104.tsv": {
+ "bytes":   232727,
+"rows": 4410 
+},
+"geom20_tile_q_chunk105.tsv": {
+ "bytes":   303854,
+"rows": 5733 
+},
+"geom20_tile_q_chunk106.tsv": {
+ "bytes":   232727,
+"rows": 4410 
+},
+"geom20_tile_q_chunk107.tsv": {
+ "bytes":   186191,
+"rows": 3528 
+},
+"geom20_tile_q_chunk108.tsv": {
+ "bytes":   139655,
+"rows": 2646 
+},
+"geom20_tile_q_chunk109.tsv": {
+ "bytes":   116387,
+"rows": 2205 
+},
+"geom20_tile_q_chunk110.tsv": {
+ "bytes":   162923,
+"rows": 3087 
+},
+"geom20_tile_q_chunk111.tsv": {
+ "bytes":   186191,
+"rows": 3528 
+},
+"geom20_tile_q_chunk112.tsv": {
+ "bytes":   186191,
+"rows": 3528 
+},
+"geom20_tile_q_chunk113.tsv": {
+ "bytes":   139655,
+"rows": 2646 
+},
+"geom20_tile_q_chunk114.tsv": {
+ "bytes":   116387,
+"rows": 2205 
+},
+"geom20_tile_q_chunk115.tsv": {
+ "bytes":    93119,
+"rows": 1764 
+},
+"geom20_tile_q_chunk116.tsv": {
+ "bytes":    93119,
+"rows": 1764 
+},
+"geom20_tile_q_chunk117.tsv": {
+ "bytes":    93119,
+"rows": 1764 
+},
+"geom20_tile_q_chunk118.tsv": {
+ "bytes":    93119,
+"rows": 1764 
+},
+"geom20_tile_q_chunk119.tsv": {
+ "bytes":    93119,
+"rows": 1764 
+},
+"geom20_tile_q_chunk120.tsv": {
+ "bytes":   209459,
+"rows": 3969 
+},
+"geom20_tile_q_chunk121.tsv": {
+ "bytes":   162923,
+"rows": 3087 
+},
+"geom20_tile_q_chunk122.tsv": {
+ "bytes":   139655,
+"rows": 2646 
+},
+"geom20_tile_q_chunk123.tsv": {
+ "bytes":   116387,
+"rows": 2205 
+},
+"geom20_tile_q_chunk124.tsv": {
+ "bytes":   116387,
+"rows": 2205 
+},
+"geom20_tile_q_chunk125.tsv": {
+ "bytes":   116387,
+"rows": 2205 
+},
+"geom20_tile_q_chunk126.tsv": {
+ "bytes":   116387,
+"rows": 2205 
+},
+"geom20_tile_q_chunk127.tsv": {
+ "bytes":   256436,
+"rows": 4851 
+},
+"geom20_tile_q_chunk128.tsv": {
+ "bytes":   209459,
+"rows": 3969 
+},
+"geom20_tile_q_chunk129.tsv": {
+ "bytes":   162923,
+"rows": 3087 
+},
+"geom20_tile_q_chunk130.tsv": {
+ "bytes":   162923,
+"rows": 3087 
+},
+"geom20_tile_q_chunk131.tsv": {
+ "bytes":   162923,
+"rows": 3087 
+},
+"geom20_tile_q_chunk132.tsv": {
+ "bytes":   232727,
+"rows": 4410 
+},
+"geom20_tile_q_chunk133.tsv": {
+ "bytes":   303854,
+"rows": 5733 
+},
+"geom20_tile_q_chunk134.tsv": {
+ "bytes":   256436,
+"rows": 4851 
+},
+"geom20_tile_q_chunk135.tsv": {
+ "bytes":   209459,
+"rows": 3969 
+},
+"geom20_tile_q_chunk136.tsv": {
+ "bytes":   162923,
+"rows": 3087 
+},
+"geom20_tile_q_chunk137.tsv": {
+ "bytes":   139655,
+"rows": 2646 
+},
+"geom20_tile_q_chunk138.tsv": {
+ "bytes":   162923,
+"rows": 3087 
+},
+"geom20_tile_q_chunk139.tsv": {
+ "bytes":   232727,
+"rows": 4410 
+},
+"geom20_tile_q_chunk140.tsv": {
+ "bytes":   303854,
+"rows": 5733 
+},
+"geom20_tile_q_chunk141.tsv": {
+ "bytes":   256436,
+"rows": 4851 
+},
+"geom20_tile_q_chunk142.tsv": {
+ "bytes":   209459,
+"rows": 3969 
+},
+"geom20_tile_q_chunk143.tsv": {
+ "bytes":   186191,
+"rows": 3528 
+},
+"geom20_tile_q_chunk144.tsv": {
+ "bytes":   162923,
+"rows": 3087 
+},
+"geom20_tile_q_chunk145.tsv": {
+ "bytes":   162923,
+"rows": 3087 
+},
+"geom20_tile_q_chunk146.tsv": {
+ "bytes":   232727,
+"rows": 4410 
+},
+"geom20_tile_q_chunk147.tsv": {
+ "bytes":   303854,
+"rows": 5733 
+},
+"geom20_tile_q_chunk148.tsv": {
+ "bytes":   303854,
+"rows": 5733 
+},
+"geom20_tile_q_chunk149.tsv": {
+ "bytes":   256436,
+"rows": 4851 
+},
+"geom20_tile_q_chunk150.tsv": {
+ "bytes":   209459,
+"rows": 3969 
+},
+"geom20_tile_q_chunk151.tsv": {
+ "bytes":   139655,
+"rows": 2646 
+},
+"geom20_tile_q_chunk152.tsv": {
+ "bytes":   162923,
+"rows": 3087 
+},
+"geom20_tile_q_chunk153.tsv": {
+ "bytes":   232727,
+"rows": 4410 
+},
+"geom20_tile_q_chunk154.tsv": {
+ "bytes":   303854,
+"rows": 5733 
+},
+"geom20_tile_q_chunk155.tsv": {
+ "bytes":   303854,
+"rows": 5733 
+},
+"geom20_tile_q_chunk156.tsv": {
+ "bytes":   256436,
+"rows": 4851 
+},
+"geom20_tile_q_chunk157.tsv": {
+ "bytes":   209459,
+"rows": 3969 
+},
+"geom20_tile_q_chunk158.tsv": {
+ "bytes":   186191,
+"rows": 3528 
+},
+"geom20_tile_q_chunk159.tsv": {
+ "bytes":   162923,
+"rows": 3087 
+},
+"geom20_tile_q_chunk160.tsv": {
+ "bytes":   209459,
+"rows": 3969 
+},
+"geom20_tile_q_chunk161.tsv": {
+ "bytes":   303854,
+"rows": 5733 
+},
+"geom20_tile_q_chunk162.tsv": {
+ "bytes":   256436,
+"rows": 4851 
+},
+"geom20_tile_q_chunk163.tsv": {
+ "bytes":   209459,
+"rows": 3969 
+},
+"geom20_tile_q_chunk164.tsv": {
+ "bytes":   186191,
+"rows": 3528 
+},
+"geom20_tile_q_chunk165.tsv": {
+ "bytes":   162923,
+"rows": 3087 
+},
+"geom20_tile_q_chunk166.tsv": {
+ "bytes":   162923,
+"rows": 3087 
+},
+"geom20_tile_q_chunk167.tsv": {
+ "bytes":   209459,
+"rows": 3969 
+},
+"geom20_tile_q_chunk168.tsv": {
+ "bytes":   303854,
+"rows": 5733 
+},
+"geom20_tile_q_chunk169.tsv": {
+ "bytes":   232727,
+"rows": 4410 
+},
+"geom20_tile_q_chunk170.tsv": {
+ "bytes":   186191,
+"rows": 3528 
+},
+"geom20_tile_q_chunk171.tsv": {
+ "bytes":   162923,
+"rows": 3087 
+},
+"geom20_tile_q_chunk172.tsv": {
+ "bytes":   116387,
+"rows": 2205 
+},
+"geom20_tile_q_chunk173.tsv": {
+ "bytes":   162923,
+"rows": 3087 
+},
+"geom20_tile_q_chunk174.tsv": {
+ "bytes":   162923,
+"rows": 3087 
+},
+"geom20_tile_q_chunk175.tsv": {
+ "bytes":   162923,
+"rows": 3087 
+},
+"geom20_tile_q_chunk176.tsv": {
+ "bytes":   209459,
+"rows": 3969 
+},
+"geom20_tile_q_chunk177.tsv": {
+ "bytes":   162923,
+"rows": 3087 
+},
+"geom20_tile_q_chunk178.tsv": {
+ "bytes":   116387,
+"rows": 2205 
+},
+"geom20_tile_q_chunk179.tsv": {
+ "bytes":   116387,
+"rows": 2205 
+},
+"geom20_tile_q_chunk180.tsv": {
+ "bytes":   139655,
+"rows": 2646 
+},
+"geom20_tile_q_chunk181.tsv": {
+ "bytes":   139655,
+"rows": 2646 
+},
+"geom20_tile_q_chunk182.tsv": {
+ "bytes":   139655,
+"rows": 2646 
+},
+"geom20_tile_q_chunk183.tsv": {
+ "bytes":   232727,
+"rows": 4410 
+},
+"geom20_tile_q_chunk184.tsv": {
+ "bytes":   186191,
+"rows": 3528 
+},
+"geom20_tile_q_chunk185.tsv": {
+ "bytes":   162923,
+"rows": 3087 
+},
+"geom20_tile_q_chunk186.tsv": {
+ "bytes":   116387,
+"rows": 2205 
+},
+"geom20_tile_q_chunk187.tsv": {
+ "bytes":   139655,
+"rows": 2646 
+},
+"geom20_tile_q_chunk188.tsv": {
+ "bytes":   139655,
+"rows": 2646 
+},
+"geom20_tile_q_chunk189.tsv": {
+ "bytes":   139655,
+"rows": 2646 
+},
+"geom20_tile_q_chunk190.tsv": {
+ "bytes":   303854,
+"rows": 5733 
+},
+"geom20_tile_q_chunk191.tsv": {
+ "bytes":   256436,
+"rows": 4851 
+},
+"geom20_tile_q_chunk192.tsv": {
+ "bytes":   209459,
+"rows": 3969 
+},
+"geom20_tile_q_chunk193.tsv": {
+ "bytes":   209459,
+"rows": 3969 
+},
+"geom20_tile_q_chunk194.tsv": {
+ "bytes":   139655,
+"rows": 2646 
+},
+"geom20_tile_q_chunk195.tsv": {
+ "bytes":   232727,
+"rows": 4410 
+},
+"geom20_tile_q_chunk196.tsv": {
+ "bytes":   303854,
+"rows": 5733 
+},
+"geom20_tile_q_chunk197.tsv": {
+ "bytes":   303854,
+"rows": 5733 
+},
+"geom20_tile_q_chunk198.tsv": {
+ "bytes":   256436,
+"rows": 4851 
+},
+"geom20_tile_q_chunk199.tsv": {
+ "bytes":   209459,
+"rows": 3969 
+},
+"geom20_tile_q_chunk200.tsv": {
+ "bytes":   162923,
+"rows": 3087 
+},
+"geom20_tile_q_chunk201.tsv": {
+ "bytes":   162923,
+"rows": 3087 
+},
+"geom20_tile_q_chunk202.tsv": {
+ "bytes":   232727,
+"rows": 4410 
+},
+"geom20_tile_q_chunk203.tsv": {
+ "bytes":   303854,
+"rows": 5733 
+},
+"geom20_tile_q_chunk204.tsv": {
+ "bytes":   303854,
+"rows": 5733 
+},
+"geom20_tile_q_chunk205.tsv": {
+ "bytes":   256436,
+"rows": 4851 
+},
+"geom20_tile_q_chunk206.tsv": {
+ "bytes":   209459,
+"rows": 3969 
+},
+"geom20_tile_q_chunk207.tsv": {
+ "bytes":   162923,
+"rows": 3087 
+},
+"geom20_tile_q_chunk208.tsv": {
+ "bytes":   139655,
+"rows": 2646 
+},
+"geom20_tile_q_chunk209.tsv": {
+ "bytes":   232727,
+"rows": 4410 
+},
+"geom20_tile_q_chunk210.tsv": {
+ "bytes":   303854,
+"rows": 5733 
+},
+"geom20_tile_q_chunk211.tsv": {
+ "bytes":   280145,
+"rows": 5292 
+},
+"geom20_tile_q_chunk212.tsv": {
+ "bytes":   232727,
+"rows": 4410 
+},
+"geom20_tile_q_chunk213.tsv": {
+ "bytes":   209459,
+"rows": 3969 
+},
+"geom20_tile_q_chunk214.tsv": {
+ "bytes":   186191,
+"rows": 3528 
+},
+"geom20_tile_q_chunk215.tsv": {
+ "bytes":   139655,
+"rows": 2646 
+},
+"geom20_tile_q_chunk216.tsv": {
+ "bytes":   232727,
+"rows": 4410 
+},
+"geom20_tile_q_chunk217.tsv": {
+ "bytes":   303854,
+"rows": 5733 
+},
+"geom20_tile_q_chunk218.tsv": {
+ "bytes":   280145,
+"rows": 5292 
+},
+"geom20_tile_q_chunk219.tsv": {
+ "bytes":   232727,
+"rows": 4410 
+},
+"geom20_tile_q_chunk220.tsv": {
+ "bytes":   186191,
+"rows": 3528 
+},
+"geom20_tile_q_chunk221.tsv": {
+ "bytes":   186191,
+"rows": 3528 
+},
+"geom20_tile_q_chunk222.tsv": {
+ "bytes":   139655,
+"rows": 2646 
+},
+"geom20_tile_q_chunk223.tsv": {
+ "bytes":   232727,
+"rows": 4410 
+},
+"geom20_tile_q_chunk224.tsv": {
+ "bytes":   303854,
+"rows": 5733 
+},
+"geom20_tile_q_chunk225.tsv": {
+ "bytes":   303854,
+"rows": 5733 
+},
+"geom20_tile_q_chunk226.tsv": {
+ "bytes":   256436,
+"rows": 4851 
+},
+"geom20_tile_q_chunk227.tsv": {
+ "bytes":   209459,
+"rows": 3969 
+},
+"geom20_tile_q_chunk228.tsv": {
+ "bytes":   139655,
+"rows": 2646 
+},
+"geom20_tile_q_chunk229.tsv": {
+ "bytes":   139655,
+"rows": 2646 
+},
+"geom20_tile_q_chunk230.tsv": {
+ "bytes":   232727,
+"rows": 4410 
+},
+"geom20_tile_q_chunk231.tsv": {
+ "bytes":   303854,
+"rows": 5733 
+},
+"geom20_tile_q_chunk232.tsv": {
+ "bytes":   256436,
+"rows": 4851 
+},
+"geom20_tile_q_chunk233.tsv": {
+ "bytes":   232727,
+"rows": 4410 
+},
+"geom20_tile_q_chunk234.tsv": {
+ "bytes":   186191,
+"rows": 3528 
+},
+"geom20_tile_q_chunk235.tsv": {
+ "bytes":   139655,
+"rows": 2646 
+},
+"geom20_tile_q_chunk236.tsv": {
+ "bytes":   162923,
+"rows": 3087 
+},
+"geom20_tile_q_chunk237.tsv": {
+ "bytes":   232727,
+"rows": 4410 
+},
+"geom20_tile_q_chunk238.tsv": {
+ "bytes":   303854,
+"rows": 5733 
+},
+"geom20_tile_q_chunk239.tsv": {
+ "bytes":   256436,
+"rows": 4851 
+},
+"geom20_tile_q_chunk240.tsv": {
+ "bytes":   209459,
+"rows": 3969 
+},
+"geom20_tile_q_chunk241.tsv": {
+ "bytes":   139655,
+"rows": 2646 
+},
+"geom20_tile_q_chunk242.tsv": {
+ "bytes":   162923,
+"rows": 3087 
+},
+"geom20_tile_q_chunk243.tsv": {
+ "bytes":   162923,
+"rows": 3087 
+},
+"geom20_tile_q_chunk244.tsv": {
+ "bytes":   232727,
+"rows": 4410 
+},
+"geom20_tile_q_chunk245.tsv": {
+ "bytes":   303854,
+"rows": 5733 
+},
+"geom20_tile_q_chunk246.tsv": {
+ "bytes":   256436,
+"rows": 4851 
+},
+"geom20_tile_q_chunk247.tsv": {
+ "bytes":   232727,
+"rows": 4410 
+},
+"geom20_tile_q_chunk248.tsv": {
+ "bytes":   209459,
+"rows": 3969 
+},
+"geom20_tile_q_chunk249.tsv": {
+ "bytes":   162923,
+"rows": 3087 
+},
+"geom20_tile_q_chunk250.tsv": {
+ "bytes":   162923,
+"rows": 3087 
+},
+"geom20_tile_q_chunk251.tsv": {
+ "bytes":   232727,
+"rows": 4410 
+},
+"geom20_tile_q_chunk252.tsv": {
+ "bytes":   303854,
+"rows": 5733 
+},
+"geom20_tile_q_chunk253.tsv": {
+ "bytes":   327563,
+"rows": 6174 
+},
+"geom20_tile_q_chunk254.tsv": {
+ "bytes":   280145,
+"rows": 5292 
+},
+"geom20_tile_q_chunk255.tsv": {
+ "bytes":   209459,
+"rows": 3969 
+},
+"geom20_tile_q_chunk256.tsv": {
+ "bytes":   209459,
+"rows": 3969 
+},
+"geom20_tile_q_chunk257.tsv": {
+ "bytes":   116387,
+"rows": 2205 
+},
+"geom20_tile_q_chunk258.tsv": {
+ "bytes":   209459,
+"rows": 3969 
+},
+"geom20_tile_q_chunk259.tsv": {
+ "bytes":   303854,
+"rows": 5733 
+},
+"geom20_tile_q_chunk260.tsv": {
+ "bytes":   303854,
+"rows": 5733 
+},
+"geom20_tile_q_chunk261.tsv": {
+ "bytes":   256436,
+"rows": 4851 
+},
+"geom20_tile_q_chunk262.tsv": {
+ "bytes":   232727,
+"rows": 4410 
+},
+"geom20_tile_q_chunk263.tsv": {
+ "bytes":   186191,
+"rows": 3528 
+},
+"geom20_tile_q_chunk264.tsv": {
+ "bytes":   116387,
+"rows": 2205 
+},
+"geom20_tile_q_chunk265.tsv": {
+ "bytes":   209459,
+"rows": 3969 
+},
+"geom20_tile_q_chunk266.tsv": {
+ "bytes":   303854,
+"rows": 5733 
+},
+"geom20_tile_q_chunk267.tsv": {
+ "bytes":   280145,
+"rows": 5292 
+},
+"geom20_tile_q_chunk268.tsv": {
+ "bytes":   232727,
+"rows": 4410 
+},
+"geom20_tile_q_chunk269.tsv": {
+ "bytes":   186191,
+"rows": 3528 
+},
+"geom20_tile_q_chunk270.tsv": {
+ "bytes":   162923,
+"rows": 3087 
+},
+"geom20_tile_q_chunk271.tsv": {
+ "bytes":   209459,
+"rows": 3969 
+},
+"geom20_tile_q_chunk272.tsv": {
+ "bytes":   209459,
+"rows": 3969 
+},
+"geom20_tile_q_chunk273.tsv": {
+ "bytes":   303854,
+"rows": 5733 
+},
+"geom20_tile_q_chunk274.tsv": {
+ "bytes":   327563,
+"rows": 6174 
+},
+"geom20_tile_q_chunk275.tsv": {
+ "bytes":   280145,
+"rows": 5292 
+},
+"geom20_tile_q_chunk276.tsv": {
+ "bytes":   232727,
+"rows": 4410 
+},
+"geom20_tile_q_chunk277.tsv": {
+ "bytes":   186191,
+"rows": 3528 
+},
+"geom20_tile_q_chunk278.tsv": {
+ "bytes":   209459,
+"rows": 3969 
+},
+"geom20_tile_q_chunk279.tsv": {
+ "bytes":   209459,
+"rows": 3969 
+},
+"geom20_tile_q_chunk280.tsv": {
+ "bytes":   303854,
+"rows": 5733 
+},
+"geom20_tile_q_chunk281.tsv": {
+ "bytes":   303854,
+"rows": 5733 
+},
+"geom20_tile_q_chunk282.tsv": {
+ "bytes":   256436,
+"rows": 4851 
+},
+"geom20_tile_q_chunk283.tsv": {
+ "bytes":   209459,
+"rows": 3969 
+},
+"geom20_tile_q_chunk284.tsv": {
+ "bytes":   186191,
+"rows": 3528 
+},
+"geom20_tile_q_chunk285.tsv": {
+ "bytes":   162923,
+"rows": 3087 
+},
+"geom20_tile_q_chunk286.tsv": {
+ "bytes":   232727,
+"rows": 4410 
+},
+"geom20_tile_q_chunk287.tsv": {
+ "bytes":   327563,
+"rows": 6174 
+},
+"geom20_tile_q_chunk288.tsv": {
+ "bytes":   303854,
+"rows": 5733 
+},
+"geom20_tile_q_chunk289.tsv": {
+ "bytes":   232727,
+"rows": 4410 
+},
+"geom20_tile_q_chunk290.tsv": {
+ "bytes":   232727,
+"rows": 4410 
+},
+"geom20_tile_q_chunk291.tsv": {
+ "bytes":   209459,
+"rows": 3969 
+},
+"geom20_tile_q_chunk292.tsv": {
+ "bytes":   186191,
+"rows": 3528 
+},
+"geom20_tile_q_chunk293.tsv": {
+ "bytes":   256436,
+"rows": 4851 
+},
+"geom20_tile_q_chunk294.tsv": {
+ "bytes":   351272,
+"rows": 6615 
+},
+"geom20_tile_q_chunk295.tsv": {
+ "bytes":   303854,
+"rows": 5733 
+},
+"geom20_tile_q_chunk296.tsv": {
+ "bytes":   256436,
+"rows": 4851 
+},
+"geom20_tile_q_chunk297.tsv": {
+ "bytes":   186191,
+"rows": 3528 
+},
+"geom20_tile_q_chunk298.tsv": {
+ "bytes":   186191,
+"rows": 3528 
+},
+"geom20_tile_q_chunk299.tsv": {
+ "bytes":   162923,
+"rows": 3087 
+},
+"geom20_tile_q_chunk300.tsv": {
+ "bytes":   209459,
+"rows": 3969 
+},
+"geom20_tile_q_chunk301.tsv": {
+ "bytes":   303854,
+"rows": 5733 
+},
+"geom20_tile_q_chunk302.tsv": {
+ "bytes":   303854,
+"rows": 5733 
+},
+"geom20_tile_q_chunk303.tsv": {
+ "bytes":   256436,
+"rows": 4851 
+},
+"geom20_tile_q_chunk304.tsv": {
+ "bytes":   209459,
+"rows": 3969 
+},
+"geom20_tile_q_chunk305.tsv": {
+ "bytes":   139655,
+"rows": 2646 
+},
+"geom20_tile_q_chunk306.tsv": {
+ "bytes":   139655,
+"rows": 2646 
+},
+"geom20_tile_q_chunk307.tsv": {
+ "bytes":   209459,
+"rows": 3969 
+},
+"geom20_tile_q_chunk308.tsv": {
+ "bytes":   303854,
+"rows": 5733 
+},
+"geom20_tile_q_chunk309.tsv": {
+ "bytes":   303854,
+"rows": 5733 
+},
+"geom20_tile_q_chunk310.tsv": {
+ "bytes":   256436,
+"rows": 4851 
+},
+"geom20_tile_q_chunk311.tsv": {
+ "bytes":   186191,
+"rows": 3528 
+},
+"geom20_tile_q_chunk312.tsv": {
+ "bytes":   162923,
+"rows": 3087 
+},
+"geom20_tile_q_chunk313.tsv": {
+ "bytes":   139655,
+"rows": 2646 
+},
+"geom20_tile_q_chunk314.tsv": {
+ "bytes":   232727,
+"rows": 4410 
+},
+"geom20_tile_q_chunk315.tsv": {
+ "bytes":   303854,
+"rows": 5733 
+},
+"geom20_tile_q_chunk316.tsv": {
+ "bytes":   280145,
+"rows": 5292 
+},
+"geom20_tile_q_chunk317.tsv": {
+ "bytes":   232727,
+"rows": 4410 
+},
+"geom20_tile_q_chunk318.tsv": {
+ "bytes":   186191,
+"rows": 3528 
+},
+"geom20_tile_q_chunk319.tsv": {
+ "bytes":   209459,
+"rows": 3969 
+},
+"geom20_tile_q_chunk320.tsv": {
+ "bytes":   139655,
+"rows": 2646 
+},
+"geom20_tile_q_chunk321.tsv": {
+ "bytes":   232727,
+"rows": 4410 
+},
+"geom20_tile_q_chunk322.tsv": {
+ "bytes":   303854,
+"rows": 5733 
+},
+"geom20_tile_q_chunk323.tsv": {
+ "bytes":   303854,
+"rows": 5733 
+},
+"geom20_tile_q_chunk324.tsv": {
+ "bytes":   256436,
+"rows": 4851 
+},
+"geom20_tile_q_chunk325.tsv": {
+ "bytes":   209459,
+"rows": 3969 
+},
+"geom20_tile_q_chunk326.tsv": {
+ "bytes":   139655,
+"rows": 2646 
+},
+"geom20_tile_q_chunk327.tsv": {
+ "bytes":   209459,
+"rows": 3969 
+},
+"geom20_tile_q_chunk328.tsv": {
+ "bytes":   303854,
+"rows": 5733 
+},
+"geom20_tile_q_chunk329.tsv": {
+ "bytes":   351272,
+"rows": 6615 
+},
+"geom20_tile_q_chunk330.tsv": {
+ "bytes":   280145,
+"rows": 5292 
+},
+"geom20_tile_q_chunk331.tsv": {
+ "bytes":   232727,
+"rows": 4410 
+},
+"geom20_tile_q_chunk332.tsv": {
+ "bytes":   186191,
+"rows": 3528 
+},
+"geom20_tile_q_chunk333.tsv": {
+ "bytes":   139655,
+"rows": 2646 
+},
+"geom20_tile_q_chunk334.tsv": {
+ "bytes":   139655,
+"rows": 2646 
+},
+"geom20_tile_q_chunk335.tsv": {
+ "bytes":   232727,
+"rows": 4410 
+},
+"geom20_tile_q_chunk336.tsv": {
+ "bytes":   303854,
+"rows": 5733 
+},
+"geom20_tile_q_chunk337.tsv": {
+ "bytes":   303854,
+"rows": 5733 
+},
+"geom20_tile_q_chunk338.tsv": {
+ "bytes":   256436,
+"rows": 4851 
+},
+"geom20_tile_q_chunk339.tsv": {
+ "bytes":   209459,
+"rows": 3969 
+},
+"geom20_tile_q_chunk340.tsv": {
+ "bytes":   209459,
+"rows": 3969 
+},
+"geom20_tile_q_chunk341.tsv": {
+ "bytes":   162923,
+"rows": 3087 
+},
+"geom20_tile_q_chunk342.tsv": {
+ "bytes":   232727,
+"rows": 4410 
+},
+"geom20_tile_q_chunk343.tsv": {
+ "bytes":   303854,
+"rows": 5733 
+},
+"geom20_tile_q_chunk344.tsv": {
+ "bytes":   303854,
+"rows": 5733 
+},
+"geom20_tile_q_chunk345.tsv": {
+ "bytes":   256436,
+"rows": 4851 
+},
+"geom20_tile_q_chunk346.tsv": {
+ "bytes":   209459,
+"rows": 3969 
+},
+"geom20_tile_q_chunk347.tsv": {
+ "bytes":   186191,
+"rows": 3528 
+},
+"geom20_tile_q_chunk348.tsv": {
+ "bytes":   162923,
+"rows": 3087 
+},
+"geom20_tile_q_chunk349.tsv": {
+ "bytes":   327563,
+"rows": 6174 
+},
+"geom20_tile_q_chunk350.tsv": {
+ "bytes":   446108,
+"rows": 8379 
+},
+"geom20_tile_q_chunk351.tsv": {
+ "bytes":   256436,
+"rows": 4851 
+},
+"geom20_tile_q_chunk352.tsv": {
+ "bytes":   232727,
+"rows": 4410 
+},
+"geom20_tile_q_chunk353.tsv": {
+ "bytes":   186191,
+"rows": 3528 
+},
+"geom20_tile_q_chunk354.tsv": {
+ "bytes":   162923,
+"rows": 3087 
+},
+"geom20_tile_q_chunk355.tsv": {
+ "bytes":   162923,
+"rows": 3087 
+},
+"geom20_tile_q_chunk356.tsv": {
+ "bytes":   232727,
+"rows": 4410 
+},
+"geom20_tile_q_chunk357.tsv": {
+ "bytes":   303854,
+"rows": 5733 
+},
+"geom20_tile_q_chunk358.tsv": {
+ "bytes":   280145,
+"rows": 5292 
+},
+"geom20_tile_q_chunk359.tsv": {
+ "bytes":   232727,
+"rows": 4410 
+},
+"geom20_tile_q_chunk360.tsv": {
+ "bytes":   186191,
+"rows": 3528 
+},
+"geom20_tile_q_chunk361.tsv": {
+ "bytes":   162923,
+"rows": 3087 
+},
+"geom20_tile_q_chunk362.tsv": {
+ "bytes":   186191,
+"rows": 3528 
+},
+"geom20_tile_q_chunk363.tsv": {
+ "bytes":   232727,
+"rows": 4410 
+},
+"geom20_tile_q_chunk364.tsv": {
+ "bytes":   446108,
+"rows": 8379 
+},
+"geom20_tile_q_chunk365.tsv": {
+ "bytes":   256436,
+"rows": 4851 
+},
+"geom20_tile_q_chunk366.tsv": {
+ "bytes":   209459,
+"rows": 3969 
+},
+"geom20_tile_q_chunk367.tsv": {
+ "bytes":   162923,
+"rows": 3087 
+},
+"geom20_tile_q_chunk368.tsv": {
+ "bytes":   162923,
+"rows": 3087 
+},
+"geom20_tile_q_chunk369.tsv": {
+ "bytes":   162923,
+"rows": 3087 
+},
+"geom20_tile_q_chunk370.tsv": {
+ "bytes":   209459,
+"rows": 3969 
+},
+"geom20_tile_q_chunk371.tsv": {
+ "bytes":   303854,
+"rows": 5733 
+},
+"geom20_tile_q_chunk372.tsv": {
+ "bytes":   303854,
+"rows": 5733 
+},
+"geom20_tile_q_chunk373.tsv": {
+ "bytes":   256436,
+"rows": 4851 
+},
+"geom20_tile_q_chunk374.tsv": {
+ "bytes":   209459,
+"rows": 3969 
+},
+"geom20_tile_q_chunk375.tsv": {
+ "bytes":   116387,
+"rows": 2205 
+},
+"geom20_tile_q_chunk376.tsv": {
+ "bytes":   162923,
+"rows": 3087 
+},
+"geom20_tile_q_chunk377.tsv": {
+ "bytes":   232727,
+"rows": 4410 
+},
+"geom20_tile_q_chunk378.tsv": {
+ "bytes":   303854,
+"rows": 5733 
+},
+"geom20_tile_q_chunk379.tsv": {
+ "bytes":   280145,
+"rows": 5292 
+},
+"geom20_tile_q_chunk380.tsv": {
+ "bytes":   232727,
+"rows": 4410 
+},
+"geom20_tile_q_chunk381.tsv": {
+ "bytes":   186191,
+"rows": 3528 
+},
+"geom20_tile_q_chunk382.tsv": {
+ "bytes":   139655,
+"rows": 2646 
+},
+"geom20_tile_q_chunk383.tsv": {
+ "bytes":   162923,
+"rows": 3087 
+},
+"geom20_tile_q_chunk384.tsv": {
+ "bytes":   232727,
+"rows": 4410 
+},
+"geom20_tile_q_chunk385.tsv": {
+ "bytes":   303854,
+"rows": 5733 
+},
+"geom20_tile_q_chunk386.tsv": {
+ "bytes":   256436,
+"rows": 4851 
+},
+"geom20_tile_q_chunk387.tsv": {
+ "bytes":   209459,
+"rows": 3969 
+},
+"geom20_tile_q_chunk388.tsv": {
+ "bytes":   162923,
+"rows": 3087 
+},
+"geom20_tile_q_chunk389.tsv": {
+ "bytes":   162923,
+"rows": 3087 
+},
+"geom20_tile_q_chunk390.tsv": {
+ "bytes":   162923,
+"rows": 3087 
+},
+"geom20_tile_q_chunk391.tsv": {
+ "bytes":   232727,
+"rows": 4410 
+},
+"geom20_tile_q_chunk392.tsv": {
+ "bytes":   303854,
+"rows": 5733 
+},
+"geom20_tile_q_chunk393.tsv": {
+ "bytes":   256436,
+"rows": 4851 
+},
+"geom20_tile_q_chunk394.tsv": {
+ "bytes":   209459,
+"rows": 3969 
+},
+"geom20_tile_q_chunk395.tsv": {
+ "bytes":   162923,
+"rows": 3087 
+},
+"geom20_tile_q_chunk396.tsv": {
+ "bytes":   139655,
+"rows": 2646 
+},
+"geom20_tile_q_chunk397.tsv": {
+ "bytes":   162923,
+"rows": 3087 
+},
+"geom20_tile_q_chunk398.tsv": {
+ "bytes":   232727,
+"rows": 4410 
+},
+"geom20_tile_q_chunk399.tsv": {
+ "bytes":   303854,
+"rows": 5733 
+},
+"geom20_tile_q_chunk400.tsv": {
+ "bytes":   256436,
+"rows": 4851 
+},
+"geom20_tile_q_chunk401.tsv": {
+ "bytes":   232727,
+"rows": 4410 
+},
+"geom20_tile_q_chunk402.tsv": {
+ "bytes":   186191,
+"rows": 3528 
+},
+"geom20_tile_q_chunk403.tsv": {
+ "bytes":   162923,
+"rows": 3087 
+},
+"geom20_tile_q_chunk404.tsv": {
+ "bytes":   162923,
+"rows": 3087 
+},
+"geom20_tile_q_chunk405.tsv": {
+ "bytes":   232727,
+"rows": 4410 
+},
+"geom20_tile_q_chunk406.tsv": {
+ "bytes":   303854,
+"rows": 5733 
+},
+"geom20_tile_q_chunk407.tsv": {
+ "bytes":   303854,
+"rows": 5733 
+},
+"geom20_tile_q_chunk408.tsv": {
+ "bytes":   256436,
+"rows": 4851 
+},
+"geom20_tile_q_chunk409.tsv": {
+ "bytes":   209459,
+"rows": 3969 
+},
+"geom20_tile_q_chunk410.tsv": {
+ "bytes":   139655,
+"rows": 2646 
+},
+"geom20_tile_q_chunk411.tsv": {
+ "bytes":   232727,
+"rows": 4410 
+},
+"geom20_tile_q_chunk412.tsv": {
+ "bytes":   232727,
+"rows": 4410 
+},
+"geom20_tile_q_chunk413.tsv": {
+ "bytes":   327563,
+"rows": 6174 
+},
+"geom20_tile_q_chunk414.tsv": {
+ "bytes":   280145,
+"rows": 5292 
+},
+"geom20_tile_q_chunk415.tsv": {
+ "bytes":   232727,
+"rows": 4410 
+},
+"geom20_tile_q_chunk416.tsv": {
+ "bytes":   162923,
+"rows": 3087 
+},
+"geom20_tile_q_chunk417.tsv": {
+ "bytes":   162923,
+"rows": 3087 
+},
+"geom20_tile_q_chunk418.tsv": {
+ "bytes":   162923,
+"rows": 3087 
+},
+"geom20_tile_q_chunk419.tsv": {
+ "bytes":   232727,
+"rows": 4410 
+},
+"geom20_tile_q_chunk420.tsv": {
+ "bytes":   327563,
+"rows": 6174 
+},
+"geom20_tile_q_chunk421.tsv": {
+ "bytes":   232727,
+"rows": 4410 
+},
+"geom20_tile_q_chunk422.tsv": {
+ "bytes":   186191,
+"rows": 3528 
+},
+"geom20_tile_q_chunk423.tsv": {
+ "bytes":   139655,
+"rows": 2646 
+},
+"geom20_tile_q_chunk424.tsv": {
+ "bytes":   116387,
+"rows": 2205 
+},
+"geom20_tile_q_chunk425.tsv": {
+ "bytes":   162923,
+"rows": 3087 
+},
+"geom20_tile_q_chunk426.tsv": {
+ "bytes":   209459,
+"rows": 3969 
+},
+"geom20_tile_q_chunk427.tsv": {
+ "bytes":   209459,
+"rows": 3969 
+},
+"geom20_tile_q_chunk428.tsv": {
+ "bytes":   232727,
+"rows": 4410 
+},
+"geom20_tile_q_chunk429.tsv": {
+ "bytes":   186191,
+"rows": 3528 
+},
+"geom20_tile_q_chunk430.tsv": {
+ "bytes":   162923,
+"rows": 3087 
+},
+"geom20_tile_q_chunk431.tsv": {
+ "bytes":   116387,
+"rows": 2205 
+},
+"geom20_tile_q_chunk432.tsv": {
+ "bytes":   139655,
+"rows": 2646 
+},
+"geom20_tile_q_chunk433.tsv": {
+ "bytes":   139655,
+"rows": 2646 
+},
+"geom20_tile_q_chunk434.tsv": {
+ "bytes":   139655,
+"rows": 2646 
+},
+"geom20_tile_q_chunk435.tsv": {
+ "bytes":   256436,
+"rows": 4851 
+},
+"geom20_tile_q_chunk436.tsv": {
+ "bytes":   209459,
+"rows": 3969 
+},
+"geom20_tile_q_chunk437.tsv": {
+ "bytes":   186191,
+"rows": 3528 
+},
+"geom20_tile_q_chunk438.tsv": {
+ "bytes":   162923,
+"rows": 3087 
+},
+"geom20_tile_q_chunk439.tsv": {
+ "bytes":   139655,
+"rows": 2646 
+},
+"geom20_tile_q_chunk440.tsv": {
+ "bytes":   139655,
+"rows": 2646 
+},
+"geom20_tile_q_chunk441.tsv": {
+ "bytes":   139655,
+"rows": 2646 
+},
+"geom20_tile_q_chunk442.tsv": {
+ "bytes":   280145,
+"rows": 5292 
+},
+"geom20_tile_q_chunk443.tsv": {
+ "bytes":   232727,
+"rows": 4410 
+},
+"geom20_tile_q_chunk444.tsv": {
+ "bytes":   186191,
+"rows": 3528 
+},
+"geom20_tile_q_chunk445.tsv": {
+ "bytes":   162923,
+"rows": 3087 
+},
+"geom20_tile_q_chunk446.tsv": {
+ "bytes":   139655,
+"rows": 2646 
+},
+"geom20_tile_q_chunk447.tsv": {
+ "bytes":   139655,
+"rows": 2646 
+},
+"geom20_tile_q_chunk448.tsv": {
+ "bytes":   139655,
+"rows": 2646 
+},
+"geom20_tile_q_chunk449.tsv": {
+ "bytes":   232727,
+"rows": 4410 
+},
+"geom20_tile_q_chunk450.tsv": {
+ "bytes":   209459,
+"rows": 3969 
+},
+"geom20_tile_q_chunk451.tsv": {
+ "bytes":   162923,
+"rows": 3087 
+},
+"geom20_tile_q_chunk452.tsv": {
+ "bytes":   116387,
+"rows": 2205 
+},
+"geom20_tile_q_chunk453.tsv": {
+ "bytes":   139655,
+"rows": 2646 
+},
+"geom20_tile_q_chunk454.tsv": {
+ "bytes":   139655,
+"rows": 2646 
+},
+"geom20_tile_q_chunk455.tsv": {
+ "bytes":   139655,
+"rows": 2646 
+},
+"geom20_tile_q_chunk456.tsv": {
+ "bytes":   186191,
+"rows": 3528 
+},
+"geom20_tile_q_chunk457.tsv": {
+ "bytes":   162923,
+"rows": 3087 
+},
+"geom20_tile_q_chunk458.tsv": {
+ "bytes":   116387,
+"rows": 2205 
+},
+"geom20_tile_q_chunk459.tsv": {
+ "bytes":   116387,
+"rows": 2205 
+},
+"geom20_tile_q_chunk460.tsv": {
+ "bytes":   116387,
+"rows": 2205 
+},
+"geom20_tile_q_chunk461.tsv": {
+ "bytes":   116387,
+"rows": 2205 
+},
+"geom20_tile_q_chunk462.tsv": {
+ "bytes":   116387,
+"rows": 2205 
+},
+"geom20_tile_q_chunk463.tsv": {
+ "bytes":   256436,
+"rows": 4851 
+},
+"geom20_tile_q_chunk464.tsv": {
+ "bytes":   209459,
+"rows": 3969 
+},
+"geom20_tile_q_chunk465.tsv": {
+ "bytes":   186191,
+"rows": 3528 
+},
+"geom20_tile_q_chunk466.tsv": {
+ "bytes":   116387,
+"rows": 2205 
+},
+"geom20_tile_q_chunk467.tsv": {
+ "bytes":   186191,
+"rows": 3528 
+},
+"geom20_tile_q_chunk468.tsv": {
+ "bytes":   256436,
+"rows": 4851 
+},
+"geom20_tile_q_chunk469.tsv": {
+ "bytes":   327563,
+"rows": 6174 
+},
+"geom20_tile_q_chunk470.tsv": {
+ "bytes":   280145,
+"rows": 5292 
+},
+"geom20_tile_q_chunk471.tsv": {
+ "bytes":   232727,
+"rows": 4410 
+},
+"geom20_tile_q_chunk472.tsv": {
+ "bytes":   209459,
+"rows": 3969 
+},
+"geom20_tile_q_chunk473.tsv": {
+ "bytes":   162923,
+"rows": 3087 
+},
+"geom20_tile_q_chunk474.tsv": {
+ "bytes":   162923,
+"rows": 3087 
+},
+"geom20_tile_q_chunk475.tsv": {
+ "bytes":   256436,
+"rows": 4851 
+},
+"geom20_tile_q_chunk476.tsv": {
+ "bytes":   351272,
+"rows": 6615 
+},
+"geom20_tile_q_chunk477.tsv": {
+ "bytes":   232727,
+"rows": 4410 
+},
+"geom20_tile_q_chunk478.tsv": {
+ "bytes":   186191,
+"rows": 3528 
+},
+"geom20_tile_q_chunk479.tsv": {
+ "bytes":   162923,
+"rows": 3087 
+},
+"geom20_tile_q_chunk480.tsv": {
+ "bytes":   116387,
+"rows": 2205 
+},
+"geom20_tile_q_chunk481.tsv": {
+ "bytes":   186191,
+"rows": 3528 
+},
+"geom20_tile_q_chunk482.tsv": {
+ "bytes":   232727,
+"rows": 4410 
+},
+"geom20_tile_q_chunk483.tsv": {
+ "bytes":   303854,
+"rows": 5733 
+},
+"geom20_tile_q_chunk484.tsv": {
+ "bytes":   232727,
+"rows": 4410 
+},
+"geom20_tile_q_chunk485.tsv": {
+ "bytes":   186191,
+"rows": 3528 
+},
+"geom20_tile_q_chunk486.tsv": {
+ "bytes":   139655,
+"rows": 2646 
+},
+"geom20_tile_q_chunk487.tsv": {
+ "bytes":   116387,
+"rows": 2205 
+},
+"geom20_tile_q_chunk488.tsv": {
+ "bytes":   116387,
+"rows": 2205 
+},
+"geom20_tile_q_chunk489.tsv": {
+ "bytes":   116387,
+"rows": 2205 
+},
+"geom20_tile_q_chunk490.tsv": {
+ "bytes":   116387,
+"rows": 2205 
+},
+"geom20_tile_q_chunk491.tsv": {
+ "bytes":   256436,
+"rows": 4851 
+},
+"geom20_tile_q_chunk492.tsv": {
+ "bytes":   232727,
+"rows": 4410 
+},
+"geom20_tile_q_chunk493.tsv": {
+ "bytes":   186191,
+"rows": 3528 
+},
+"geom20_tile_q_chunk494.tsv": {
+ "bytes":   139655,
+"rows": 2646 
+},
+"geom20_tile_q_chunk495.tsv": {
+ "bytes":   139655,
+"rows": 2646 
+},
+"geom20_tile_q_chunk496.tsv": {
+ "bytes":   139655,
+"rows": 2646 
+},
+"geom20_tile_q_chunk497.tsv": {
+ "bytes":   139655,
+"rows": 2646 
+},
+"geom20_tile_q_chunk498.tsv": {
+ "bytes":   280145,
+"rows": 5292 
+},
+"geom20_tile_q_chunk499.tsv": {
+ "bytes":   232727,
+"rows": 4410 
+},
+"geom20_tile_q_chunk500.tsv": {
+ "bytes":   186191,
+"rows": 3528 
+},
+"geom20_tile_q_chunk501.tsv": {
+ "bytes":   162923,
+"rows": 3087 
+},
+"geom20_tile_q_chunk502.tsv": {
+ "bytes":   139655,
+"rows": 2646 
+},
+"geom20_tile_q_chunk503.tsv": {
+ "bytes":   139655,
+"rows": 2646 
+},
+"geom20_tile_q_chunk504.tsv": {
+ "bytes":   139655,
+"rows": 2646 
+},
+"geom20_tile_q_chunk505.tsv": {
+ "bytes":   232727,
+"rows": 4410 
+},
+"geom20_tile_q_chunk506.tsv": {
+ "bytes":   186191,
+"rows": 3528 
+},
+"geom20_tile_q_chunk507.tsv": {
+ "bytes":   162923,
+"rows": 3087 
+},
+"geom20_tile_q_chunk508.tsv": {
+ "bytes":   139655,
+"rows": 2646 
+},
+"geom20_tile_q_chunk509.tsv": {
+ "bytes":   139655,
+"rows": 2646 
+},
+"geom20_tile_q_chunk510.tsv": {
+ "bytes":   139655,
+"rows": 2646 
+},
+"geom20_tile_q_chunk511.tsv": {
+ "bytes":   139655,
+"rows": 2646 
+},
+"geom20_tile_q_chunk512.tsv": {
+ "bytes":   186191,
+"rows": 3528 
+},
+"geom20_tile_q_chunk513.tsv": {
+ "bytes":   139655,
+"rows": 2646 
+},
+"geom20_tile_q_chunk514.tsv": {
+ "bytes":   116387,
+"rows": 2205 
+},
+"geom20_tile_q_chunk515.tsv": {
+ "bytes":    93119,
+"rows": 1764 
+},
+"geom20_tile_q_chunk516.tsv": {
+ "bytes":    93119,
+"rows": 1764 
+},
+"geom20_tile_q_chunk517.tsv": {
+ "bytes":    93119,
+"rows": 1764 
+},
+"geom20_tile_q_chunk518.tsv": {
+ "bytes":    93119,
+"rows": 1764 
+},
+"geom20_tile_q_chunk519.tsv": {
+ "bytes":   232727,
+"rows": 4410 
+},
+"geom20_tile_q_chunk520.tsv": {
+ "bytes":   186191,
+"rows": 3528 
+},
+"geom20_tile_q_chunk521.tsv": {
+ "bytes":   162923,
+"rows": 3087 
+},
+"geom20_tile_q_chunk522.tsv": {
+ "bytes":   116387,
+"rows": 2205 
+},
+"geom20_tile_q_chunk523.tsv": {
+ "bytes":   186191,
+"rows": 3528 
+},
+"geom20_tile_q_chunk524.tsv": {
+ "bytes":   232727,
+"rows": 4410 
+},
+"geom20_tile_q_chunk525.tsv": {
+ "bytes":   232727,
+"rows": 4410 
+},
+"geom20_tile_q_chunk526.tsv": {
+ "bytes":   280145,
+"rows": 5292 
+},
+"geom20_tile_q_chunk527.tsv": {
+ "bytes":   232727,
+"rows": 4410 
+},
+"geom20_tile_q_chunk528.tsv": {
+ "bytes":   209459,
+"rows": 3969 
+},
+"geom20_tile_q_chunk529.tsv": {
+ "bytes":   162923,
+"rows": 3087 
+},
+"geom20_tile_q_chunk530.tsv": {
+ "bytes":   162923,
+"rows": 3087 
+},
+"geom20_tile_q_chunk531.tsv": {
+ "bytes":   256436,
+"rows": 4851 
+},
+"geom20_tile_q_chunk532.tsv": {
+ "bytes":   303854,
+"rows": 5733 
+},
+"geom20_tile_q_chunk533.tsv": {
+ "bytes":   256436,
+"rows": 4851 
+},
+"geom20_tile_q_chunk534.tsv": {
+ "bytes":   209459,
+"rows": 3969 
+},
+"geom20_tile_q_chunk535.tsv": {
+ "bytes":   162923,
+"rows": 3087 
+},
+"geom20_tile_q_chunk536.tsv": {
+ "bytes":   116387,
+"rows": 2205 
+},
+"geom20_tile_q_chunk537.tsv": {
+ "bytes":   186191,
+"rows": 3528 
+},
+"geom20_tile_q_chunk538.tsv": {
+ "bytes":   232727,
+"rows": 4410 
+},
+"geom20_tile_q_chunk539.tsv": {
+ "bytes":   303854,
+"rows": 5733 
+},
+"geom20_tile_q_chunk540.tsv": {
+ "bytes":   209459,
+"rows": 3969 
+},
+"geom20_tile_q_chunk541.tsv": {
+ "bytes":   186191,
+"rows": 3528 
+},
+"geom20_tile_q_chunk542.tsv": {
+ "bytes":   139655,
+"rows": 2646 
+},
+"geom20_tile_q_chunk543.tsv": {
+ "bytes":   116387,
+"rows": 2205 
+},
+"geom20_tile_q_chunk544.tsv": {
+ "bytes":   116387,
+"rows": 2205 
+},
+"geom20_tile_q_chunk545.tsv": {
+ "bytes":   116387,
+"rows": 2205 
+},
+"geom20_tile_q_chunk546.tsv": {
+ "bytes":   116387,
+"rows": 2205 
+},
+"geom20_tile_q_chunk547.tsv": {
+ "bytes":   256436,
+"rows": 4851 
+},
+"geom20_tile_q_chunk548.tsv": {
+ "bytes":   209459,
+"rows": 3969 
+},
+"geom20_tile_q_chunk549.tsv": {
+ "bytes":   162923,
+"rows": 3087 
+},
+"geom20_tile_q_chunk550.tsv": {
+ "bytes":   116387,
+"rows": 2205 
+},
+"geom20_tile_q_chunk551.tsv": {
+ "bytes":   116387,
+"rows": 2205 
+},
+"geom20_tile_q_chunk552.tsv": {
+ "bytes":   116387,
+"rows": 2205 
+},
+"geom20_tile_q_chunk553.tsv": {
+ "bytes":   116387,
+"rows": 2205 
+},
+"geom20_tile_q_chunk554.tsv": {
+ "bytes":   280145,
+"rows": 5292 
+},
+"geom20_tile_q_chunk555.tsv": {
+ "bytes":   232727,
+"rows": 4410 
+},
+"geom20_tile_q_chunk556.tsv": {
+ "bytes":   186191,
+"rows": 3528 
+},
+"geom20_tile_q_chunk557.tsv": {
+ "bytes":   162923,
+"rows": 3087 
+},
+"geom20_tile_q_chunk558.tsv": {
+ "bytes":   139655,
+"rows": 2646 
+},
+"geom20_tile_q_chunk559.tsv": {
+ "bytes":   139655,
+"rows": 2646 
+},
+"geom20_tile_q_chunk560.tsv": {
+ "bytes":   139655,
+"rows": 2646 
+} 
+} 
+},
+"geom21_path_q": {
+ "geom": "path",
+"classed": "geom21_path_q",
+"aes": {
+"x": "x",
+"y": "y",
+"group": "1",
+"key": "1"
+},
+"params": {
+ "lineend": "butt",
+"linejoin": "round",
+"linemitre":        1,
+"na.rm": false,
+"na.rm": false 
+},
+"types": {
+"x": "numeric",
+"y": "numeric",
+"group": "character",
+"key": "numeric",
+"PANEL": "integer"
+},
+"chunk_order": [],
+"nest_order": [
+ "group" 
+],
+"subset_order": [],
+"chunks": 1,
+"total": 1,
+"chunk_info": {
+ "geom21_path_q_chunk1.tsv": {
+ "bytes":     7745,
+"rows": 200 
+} 
+} 
+},
+"geom22_segment_q": {
+ "geom": "segment",
+"classed": "geom22_segment_q",
+"aes": {
+"x": "from.V1/Delta",
+"y": "from.V2/Delta",
+"xend": "to.V1/Delta",
+"yend": "to.V2/Delta",
+"key": "name",
+"colour": "name",
+"showSelected1": "x.start",
+"showSelected2": "Delta.start",
+"showSelected3": "step.num",
+"showSelected4": "iteration",
+"showSelected5": "name"
+},
+"params": {
+ "lineend": "butt",
+"na.rm": false,
+"na.rm": false,
+"showSelected": [ "x.start", "Delta.start", "step.num", "iteration", "name" ],
+"help_showSelected": [ "x.start", "Delta.start", "step.num", "iteration", "name" ] 
+},
+"types": {
+"colour": "rgb",
+"x": "numeric",
+"xend": "numeric",
+"y": "numeric",
+"yend": "numeric",
+"key": "character",
+"showSelected1": "character",
+"showSelected2": "numeric",
+"showSelected3": "numeric",
+"showSelected4": "numeric",
+"showSelected5": "character",
+"PANEL": "integer",
+"group": "character"
+},
+"chunk_order": [
+ "Delta.start",
+"iteration" 
+],
+"nest_order": [
+ "showSelected1",
+"showSelected3",
+"showSelected5" 
+],
+"subset_order": [
+ "showSelected1",
+"showSelected3",
+"showSelected5" 
+],
+"chunks": {
+ "0.015625": {
+ "1": 1,
+"2": 2,
+"3": 3 
+},
+"0.0625": {
+ "1": 4,
+"2": 5,
+"3": 6 
+},
+"0.25": {
+ "1": 7,
+"2": 8,
+"3": 9 
+},
+"1": {
+ "1": 10,
+"2": 11,
+"3": 12 
+},
+"4": {
+ "1": 13,
+"2": 14,
+"3": 15 
+},
+"16": {
+ "1": 16,
+"2": 17,
+"3": 18 
+},
+"64": {
+ "1": 19,
+"2": 20,
+"3": 21 
+} 
+},
+"total": 21,
+"chunk_info": {
+ "geom22_segment_q_chunk1.tsv": {
+ "bytes":   130869,
+"rows": 2320 
+},
+"geom22_segment_q_chunk2.tsv": {
+ "bytes":    70756,
+"rows": 803 
+},
+"geom22_segment_q_chunk3.tsv": {
+ "bytes":    88244,
+"rows": 1038 
+},
+"geom22_segment_q_chunk4.tsv": {
+ "bytes":   103643,
+"rows": 1861 
+},
+"geom22_segment_q_chunk5.tsv": {
+ "bytes":    73123,
+"rows": 833 
+},
+"geom22_segment_q_chunk6.tsv": {
+ "bytes":    89547,
+"rows": 1056 
+},
+"geom22_segment_q_chunk7.tsv": {
+ "bytes":    78465,
+"rows": 1431 
+},
+"geom22_segment_q_chunk8.tsv": {
+ "bytes":    74024,
+"rows": 845 
+},
+"geom22_segment_q_chunk9.tsv": {
+ "bytes":    89408,
+"rows": 1056 
+},
+"geom22_segment_q_chunk10.tsv": {
+ "bytes":    58932,
+"rows": 1104 
+},
+"geom22_segment_q_chunk11.tsv": {
+ "bytes":    79421,
+"rows": 910 
+},
+"geom22_segment_q_chunk12.tsv": {
+ "bytes":    93382,
+"rows": 1104 
+},
+"geom22_segment_q_chunk13.tsv": {
+ "bytes":    56031,
+"rows": 1069 
+},
+"geom22_segment_q_chunk14.tsv": {
+ "bytes":    90748,
+"rows": 1039 
+},
+"geom22_segment_q_chunk15.tsv": {
+ "bytes":   110079,
+"rows": 1302 
+},
+"geom22_segment_q_chunk16.tsv": {
+ "bytes":    72808,
+"rows": 1394 
+},
+"geom22_segment_q_chunk17.tsv": {
+ "bytes":   121807,
+"rows": 1393 
+},
+"geom22_segment_q_chunk18.tsv": {
+ "bytes":   153458,
+"rows": 1824 
+},
+"geom22_segment_q_chunk19.tsv": {
+ "bytes":    90967,
+"rows": 1735 
+},
+"geom22_segment_q_chunk20.tsv": {
+ "bytes":   152215,
+"rows": 1734 
+},
+"geom22_segment_q_chunk21.tsv": {
+ "bytes":   197966,
+"rows": 2349 
+} 
+} 
+},
+"geom23_point_q": {
+ "geom": "point",
+"classed": "geom23_point_q",
+"aes": {
+"x": "to.V1/Delta",
+"y": "to.V2/Delta",
+"colour": "name",
+"key": "name",
+"showSelected1": "x.start",
+"showSelected2": "Delta.start",
+"showSelected3": "step.num",
+"showSelected4": "iteration",
+"showSelected5": "name"
+},
+"params": {
+ "na.rm": false,
+"na.rm": false,
+"size":        4,
+"showSelected": [ "x.start", "Delta.start", "step.num", "iteration", "name" ],
+"help_showSelected": [ "x.start", "Delta.start", "step.num", "iteration", "name" ] 
+},
+"types": {
+"colour": "rgb",
+"x": "numeric",
+"y": "numeric",
+"key": "character",
+"showSelected1": "character",
+"showSelected2": "numeric",
+"showSelected3": "numeric",
+"showSelected4": "numeric",
+"showSelected5": "character",
+"PANEL": "integer",
+"group": "character",
+"fill": "rgb"
+},
+"chunk_order": [
+ "Delta.start",
+"iteration" 
+],
+"nest_order": [
+ "showSelected1",
+"showSelected3",
+"showSelected5" 
+],
+"subset_order": [
+ "showSelected1",
+"showSelected3",
+"showSelected5" 
+],
+"chunks": {
+ "0.015625": {
+ "1": 1,
+"2": 2,
+"3": 3 
+},
+"0.0625": {
+ "1": 4,
+"2": 5,
+"3": 6 
+},
+"0.25": {
+ "1": 7,
+"2": 8,
+"3": 9 
+},
+"1": {
+ "1": 10,
+"2": 11,
+"3": 12 
+},
+"4": {
+ "1": 13,
+"2": 14,
+"3": 15 
+},
+"16": {
+ "1": 16,
+"2": 17,
+"3": 18 
+},
+"64": {
+ "1": 19,
+"2": 20,
+"3": 21 
+} 
+},
+"total": 21,
+"chunk_info": {
+ "geom23_point_q_chunk1.tsv": {
+ "bytes":   140144,
+"rows": 2320 
+},
+"geom23_point_q_chunk2.tsv": {
+ "bytes":    60029,
+"rows": 803 
+},
+"geom23_point_q_chunk3.tsv": {
+ "bytes":    79909,
+"rows": 1038 
+},
+"geom23_point_q_chunk4.tsv": {
+ "bytes":   111082,
+"rows": 1861 
+},
+"geom23_point_q_chunk5.tsv": {
+ "bytes":    62086,
+"rows": 833 
+},
+"geom23_point_q_chunk6.tsv": {
+ "bytes":    81060,
+"rows": 1056 
+},
+"geom23_point_q_chunk7.tsv": {
+ "bytes":    84184,
+"rows": 1431 
+},
+"geom23_point_q_chunk8.tsv": {
+ "bytes":    62917,
+"rows": 845 
+},
+"geom23_point_q_chunk9.tsv": {
+ "bytes":    80944,
+"rows": 1056 
+},
+"geom23_point_q_chunk10.tsv": {
+ "bytes":    63343,
+"rows": 1104 
+},
+"geom23_point_q_chunk11.tsv": {
+ "bytes":    67653,
+"rows": 910 
+},
+"geom23_point_q_chunk12.tsv": {
+ "bytes":    84554,
+"rows": 1104 
+},
+"geom23_point_q_chunk13.tsv": {
+ "bytes":    60302,
+"rows": 1069 
+},
+"geom23_point_q_chunk14.tsv": {
+ "bytes":    77147,
+"rows": 1039 
+},
+"geom23_point_q_chunk15.tsv": {
+ "bytes":    99670,
+"rows": 1302 
+},
+"geom23_point_q_chunk16.tsv": {
+ "bytes":    78379,
+"rows": 1394 
+},
+"geom23_point_q_chunk17.tsv": {
+ "bytes":   103244,
+"rows": 1393 
+},
+"geom23_point_q_chunk18.tsv": {
+ "bytes":   139080,
+"rows": 1824 
+},
+"geom23_point_q_chunk19.tsv": {
+ "bytes":    97902,
+"rows": 1735 
+},
+"geom23_point_q_chunk20.tsv": {
+ "bytes":   128703,
+"rows": 1734 
+},
+"geom23_point_q_chunk21.tsv": {
+ "bytes":   179472,
+"rows": 2349 
+} 
+} 
+},
+"geom24_point_q": {
+ "geom": "point",
+"classed": "geom24_point_q",
+"aes": {
+"x": "x/Delta",
+"y": "y/Delta",
+"colour": "name",
+"key": "1",
+"showSelected1": "x.start",
+"showSelected2": "Delta.start",
+"showSelected3": "step.num",
+"showSelected4": "name"
+},
+"params": {
+ "na.rm": false,
+"na.rm": false,
+"size":        4,
+"showSelected": [ "x.start", "Delta.start", "step.num", "name" ],
+"help_showSelected": [ "x.start", "Delta.start", "step.num", "name" ] 
+},
+"types": {
+"colour": "rgb",
+"x": "numeric",
+"y": "numeric",
+"key": "numeric",
+"showSelected1": "character",
+"showSelected2": "numeric",
+"showSelected3": "numeric",
+"showSelected4": "character",
+"PANEL": "integer",
+"group": "character",
+"fill": "rgb"
+},
+"chunk_order": [],
+"nest_order": [
+ "showSelected1",
+"showSelected2",
+"showSelected3",
+"showSelected4" 
+],
+"subset_order": [
+ "showSelected1",
+"showSelected2",
+"showSelected3",
+"showSelected4" 
+],
+"chunks": 1,
+"total": 1,
+"chunk_info": {
+ "geom24_point_q_chunk1.tsv": {
+ "bytes":     1476,
+"rows": 19 
+} 
+} 
+},
+"geom25_point_q": {
+ "geom": "point",
+"classed": "geom25_point_q",
+"aes": {
+"x": "iteration/max(iteration)",
+"y": "1.04",
+"key": "iteration",
+"clickSelects": "iteration",
+"showSelected1": "x.start",
+"showSelected2": "Delta.start",
+"showSelected3": "step.num"
+},
+"params": {
+ "na.rm": false,
+"na.rm": false,
+"size":        8,
+"fill": "#FFFFFF",
+"colour": "#000000",
+"showSelected": [ "x.start", "Delta.start", "step.num" ],
+"clickSelects": "iteration",
+"help_showSelected": [ "x.start", "Delta.start", "step.num" ],
+"help_clickSelects": "iteration" 
+},
+"types": {
+"x": "numeric",
+"y": "numeric",
+"key": "numeric",
+"clickSelects": "numeric",
+"showSelected1": "character",
+"showSelected2": "numeric",
+"showSelected3": "numeric",
+"PANEL": "integer",
+"group": "character"
+},
+"chunk_order": [
+ "Delta.start" 
+],
+"nest_order": [
+ "showSelected1",
+"showSelected3" 
+],
+"subset_order": [
+ "showSelected1",
+"showSelected3" 
+],
+"chunks": {
+ "0.015625": 1,
+"0.0625": 2,
+"0.25": 3,
+"1": 4,
+"4": 5,
+"16": 6,
+"64": 7 
+},
+"total": 7,
+"chunk_info": {
+ "geom25_point_q_chunk1.tsv": {
+ "bytes":    58224,
+"rows": 1630 
+},
+"geom25_point_q_chunk2.tsv": {
+ "bytes":    52761,
+"rows": 1499 
+},
+"geom25_point_q_chunk3.tsv": {
+ "bytes":    47330,
+"rows": 1361 
+},
+"geom25_point_q_chunk4.tsv": {
+ "bytes":    44872,
+"rows": 1304 
+},
+"geom25_point_q_chunk5.tsv": {
+ "bytes":    49271,
+"rows": 1445 
+},
+"geom25_point_q_chunk6.tsv": {
+ "bytes":    66657,
+"rows": 1962 
+},
+"geom25_point_q_chunk7.tsv": {
+ "bytes":    84451,
+"rows": 2480 
+} 
+} 
+},
+"geom26_text_q": {
+ "geom": "text",
+"classed": "geom26_text_q",
+"aes": {
+"x": "iteration/max(iteration)",
+"y": "1",
+"key": "iteration",
+"label": "iteration",
+"clickSelects": "iteration",
+"showSelected1": "x.start",
+"showSelected2": "Delta.start",
+"showSelected3": "step.num"
+},
+"params": {
+ "parse": false,
+"check_overlap": false,
+"na.rm": false,
+"na.rm": false,
+"showSelected": [ "x.start", "Delta.start", "step.num" ],
+"clickSelects": "iteration",
+"help_showSelected": [ "x.start", "Delta.start", "step.num" ],
+"help_clickSelects": "iteration" 
+},
+"types": {
+"x": "numeric",
+"y": "numeric",
+"key": "numeric",
+"label": "numeric",
+"clickSelects": "numeric",
+"showSelected1": "character",
+"showSelected2": "numeric",
+"showSelected3": "numeric",
+"PANEL": "integer",
+"group": "character"
+},
+"chunk_order": [
+ "Delta.start" 
+],
+"nest_order": [
+ "showSelected1",
+"showSelected3" 
+],
+"subset_order": [
+ "showSelected1",
+"showSelected3" 
+],
+"chunks": {
+ "0.015625": 1,
+"0.0625": 2,
+"0.25": 3,
+"1": 4,
+"4": 5,
+"16": 6,
+"64": 7 
+},
+"total": 7,
+"chunk_info": {
+ "geom26_text_q_chunk1.tsv": {
+ "bytes":    56600,
+"rows": 1630 
+},
+"geom26_text_q_chunk2.tsv": {
+ "bytes":    51268,
+"rows": 1499 
+},
+"geom26_text_q_chunk3.tsv": {
+ "bytes":    45975,
+"rows": 1361 
+},
+"geom26_text_q_chunk4.tsv": {
+ "bytes":    43574,
+"rows": 1304 
+},
+"geom26_text_q_chunk5.tsv": {
+ "bytes":    47832,
+"rows": 1445 
+},
+"geom26_text_q_chunk6.tsv": {
+ "bytes":    64701,
+"rows": 1962 
+},
+"geom26_text_q_chunk7.tsv": {
+ "bytes":    81977,
+"rows": 2480 
+} 
+} 
+} 
+},
+"duration": {
+ "step.num":      500 
+},
+"selectors": {
+ "name": {
+ "type": "multiple",
+"legend": true,
+"is.variable.value": false,
+"showSelected": true,
+"selected": [ "neg.grad", "cgrad", "iterate", "dir", "p", "result", "min" ],
+"levels": [ "neg.grad", "cgrad", "iterate", "dir", "p", "result", "min" ],
+"update": [
+ "geom8_segment_variables",
+"geom9_point_variables",
+"geom10_point_variables",
+"geom22_segment_q",
+"geom23_point_q",
+"geom24_point_q" 
+] 
+},
+"x.start": {
+ "is.variable.value": false,
+"type": "single",
+"showSelected": true,
+"chunks": "x.start_Delta.start",
+"clickSelects": true,
+"selected": "-1.0, -1.0",
+"levels": [ "-1.0, -1.0", "-1.0, -2.0", "-1.0, -3.0", "-1.0, -4.0", "-1.0, 0.0", "-1.0, 1.0", "-1.0, 2.0", "-1.0, 3.0", "-1.0, 4.0", "-2.0, -1.0", "-2.0, -2.0", "-2.0, -3.0", "-2.0, -4.0", "-2.0, 0.0", "-2.0, 1.0", "-2.0, 2.0", "-2.0, 3.0", "-2.0, 4.0", "-3.0, -1.0", "-3.0, -2.0", "-3.0, -3.0", "-3.0, -4.0", "-3.0, 0.0", "-3.0, 1.0", "-3.0, 2.0", "-3.0, 3.0", "-3.0, 4.0", "-4.0, -1.0", "-4.0, -2.0", "-4.0, -3.0", "-4.0, -4.0", "-4.0, 0.0", "-4.0, 1.0", "-4.0, 2.0", "-4.0, 3.0", "-4.0, 4.0", "0.0, -1.0", "0.0, -2.0", "0.0, -3.0", "0.0, -4.0", "0.0, 0.0", "0.0, 1.0", "0.0, 2.0", "0.0, 3.0", "0.0, 4.0", "1.0, -1.0", "1.0, -2.0", "1.0, -3.0", "1.0, -4.0", "1.0, 0.0", "1.0, 1.0", "1.0, 2.0", "1.0, 3.0", "1.0, 4.0", "2.0, -1.0", "2.0, -2.0", "2.0, -3.0", "2.0, -4.0", "2.0, 0.0", "2.0, 1.0", "2.0, 2.0", "2.0, 3.0", "2.0, 4.0", "3.0, -1.0", "3.0, -2.0", "3.0, -3.0", "3.0, -4.0", "3.0, 0.0", "3.0, 1.0", "3.0, 2.0", "3.0, 3.0", "3.0, 4.0", "4.0, -1.0", "4.0, -2.0", "4.0, -3.0", "4.0, -4.0", "4.0, 0.0", "4.0, 1.0", "4.0, 2.0", "4.0, 3.0", "4.0, 4.0" ],
+"update": [
+ "geom1_line_steps",
+"geom2_text_steps",
+"geom5_text_steps",
+"geom7_path_variables",
+"geom8_segment_variables",
+"geom9_point_variables",
+"geom10_point_variables",
+"geom11_text_variables",
+"geom12_path_variables",
+"geom13_point_variables",
+"geom15_path_initx",
+"geom16_path_initx",
+"geom17_point_initx",
+"geom18_point_initx",
+"geom19_text_initx",
+"geom20_tile_q",
+"geom22_segment_q",
+"geom23_point_q",
+"geom24_point_q",
+"geom25_point_q",
+"geom26_text_q" 
+] 
+},
+"Delta.start": {
+ "is.variable.value": false,
+"type": "single",
+"showSelected": true,
+"chunks": [ "Delta.start", "x.start_Delta.start", "Delta.start_iteration" ],
+"clickSelects": true,
+"selected": "0.015625",
+"levels": [ "0.015625", "0.0625", "0.25", "1", "4", "16", "64" ],
+"update": [
+ "geom1_line_steps",
+"geom2_text_steps",
+"geom4_point_steps",
+"geom5_text_steps",
+"geom7_path_variables",
+"geom8_segment_variables",
+"geom9_point_variables",
+"geom10_point_variables",
+"geom11_text_variables",
+"geom12_path_variables",
+"geom16_path_initx",
+"geom17_point_initx",
+"geom20_tile_q",
+"geom22_segment_q",
+"geom23_point_q",
+"geom24_point_q",
+"geom25_point_q",
+"geom26_text_q" 
+] 
+},
+"step.num": {
+ "is.variable.value": false,
+"type": "single",
+"clickSelects": true,
+"showSelected": true,
+"selected": "0",
+"levels": [ "0", "1", "2", "3", "4", "5", "6", "7", "8", "9", "10", "11", "12", "13", "14", "15", "16", "17", "18", "19" ],
+"update": [
+ "geom3_tallrect_steps",
+"geom7_path_variables",
+"geom8_segment_variables",
+"geom9_point_variables",
+"geom10_point_variables",
+"geom11_text_variables",
+"geom12_path_variables",
+"geom20_tile_q",
+"geom22_segment_q",
+"geom23_point_q",
+"geom24_point_q",
+"geom25_point_q",
+"geom26_text_q" 
+],
+"duration":      500 
+},
+"iteration": {
+ "is.variable.value": false,
+"type": "single",
+"showSelected": true,
+"chunks": "Delta.start_iteration",
+"clickSelects": true,
+"selected": "1",
+"levels": [ "1", "2", "3" ],
+"update": [
+ "geom22_segment_q",
+"geom23_point_q",
+"geom25_point_q",
+"geom26_text_q" 
+] 
+} 
+},
+"plots": {
+ "steps": {
+ "panel_margin_lines":     0.25,
+"legend": {},
+"strips": {
+ "right": [
+ "log10(|∇f|)",
+"log10(f)",
+"log2(Δ)" 
+],
+"top": [
+ "",
+"",
+"" 
+],
+"n": {
+ "top":        1,
+"right":        1 
+} 
+},
+"layout": {
+ "PANEL": [ "1", "2", "3" ],
+"ROW": [ 1, 2, 3 ],
+"COL": [ 1, 1, 1 ],
+"variable": [ "log10(|∇f|)", "log10(f)", "log2(Δ)" ],
+"SCALE_X": [ 1, 1, 1 ],
+"SCALE_Y": [ 1, 2, 3 ],
+"AXIS_Y": [ true, true, true ],
+"AXIS_X": [ false, false, true ],
+"coord_fixed": [ false, false, false ],
+"width_proportion": [        1,        1,        1 ],
+"height_proportion": [ 0.3333333, 0.3333333, 0.3333333 ] 
+},
+"panel_background": {
+ "fill": "#EBEBEB",
+"colour": "transparent",
+"size":      0.5,
+"linetype":        1 
+},
+"panel_border": [],
+"grid_major": {
+ "colour": "#FFFFFF",
+"size":      0.5,
+"linetype":        1,
+"lineend": "butt",
+"loc": {
+ "x": [
+ [
+        0,
+       1,
+       2,
+       3,
+       4,
+       5,
+       6,
+       7,
+       8,
+       9,
+      10,
+      11,
+      12,
+      13,
+      14,
+      15,
+      16,
+      17,
+      18,
+      19,
+      20 
+],
+[
+        0,
+       1,
+       2,
+       3,
+       4,
+       5,
+       6,
+       7,
+       8,
+       9,
+      10,
+      11,
+      12,
+      13,
+      14,
+      15,
+      16,
+      17,
+      18,
+      19,
+      20 
+],
+[
+        0,
+       1,
+       2,
+       3,
+       4,
+       5,
+       6,
+       7,
+       8,
+       9,
+      10,
+      11,
+      12,
+      13,
+      14,
+      15,
+      16,
+      17,
+      18,
+      19,
+      20 
+] 
+],
+"y": [
+ [
+      -15,
+     -10,
+      -5,
+       0,
+       5 
+],
+[
+      -30,
+     -20,
+     -10,
+       0 
+],
+[
+       -4,
+       0,
+       4 
+] 
+] 
+} 
+},
+"grid_minor": {
+ "colour": "#FFFFFF",
+"size":     0.25,
+"linetype":        1,
+"lineend": "butt",
+"loc": {
+ "x": [
+ [
+       -1,
+    -0.5,
+       0,
+     0.5,
+       1,
+     1.5,
+       2,
+     2.5,
+       3,
+     3.5,
+       4,
+     4.5,
+       5,
+     5.5,
+       6,
+     6.5,
+       7,
+     7.5,
+       8,
+     8.5,
+       9,
+     9.5,
+      10,
+    10.5,
+      11,
+    11.5,
+      12,
+    12.5,
+      13,
+    13.5,
+      14,
+    14.5,
+      15,
+    15.5,
+      16,
+    16.5,
+      17,
+    17.5,
+      18,
+    18.5,
+      19,
+    19.5,
+      20,
+    20.5 
+],
+[
+       -1,
+    -0.5,
+       0,
+     0.5,
+       1,
+     1.5,
+       2,
+     2.5,
+       3,
+     3.5,
+       4,
+     4.5,
+       5,
+     5.5,
+       6,
+     6.5,
+       7,
+     7.5,
+       8,
+     8.5,
+       9,
+     9.5,
+      10,
+    10.5,
+      11,
+    11.5,
+      12,
+    12.5,
+      13,
+    13.5,
+      14,
+    14.5,
+      15,
+    15.5,
+      16,
+    16.5,
+      17,
+    17.5,
+      18,
+    18.5,
+      19,
+    19.5,
+      20,
+    20.5 
+],
+[
+       -1,
+    -0.5,
+       0,
+     0.5,
+       1,
+     1.5,
+       2,
+     2.5,
+       3,
+     3.5,
+       4,
+     4.5,
+       5,
+     5.5,
+       6,
+     6.5,
+       7,
+     7.5,
+       8,
+     8.5,
+       9,
+     9.5,
+      10,
+    10.5,
+      11,
+    11.5,
+      12,
+    12.5,
+      13,
+    13.5,
+      14,
+    14.5,
+      15,
+    15.5,
+      16,
+    16.5,
+      17,
+    17.5,
+      18,
+    18.5,
+      19,
+    19.5,
+      20,
+    20.5 
+] 
+],
+"y": [
+ [
+      -15,
+   -12.5,
+     -10,
+    -7.5,
+      -5,
+    -2.5,
+       0,
+     2.5,
+       5 
+],
+[
+      -30,
+     -25,
+     -20,
+     -15,
+     -10,
+      -5,
+       0,
+       5 
+],
+[
+       -6,
+      -4,
+      -2,
+       0,
+       2,
+       4,
+       6 
+] 
+] 
+} 
+},
+"axis1": {
+ "x": [
+        0,
+       1,
+       2,
+       3,
+       4,
+       5,
+       6,
+       7,
+       8,
+       9,
+      10,
+      11,
+      12,
+      13,
+      14,
+      15,
+      16,
+      17,
+      18,
+      19,
+      20 
+],
+"xlab": [
+ "0",
+"1",
+"2",
+"3",
+"4",
+"5",
+"6",
+"7",
+"8",
+"9",
+"10",
+"11",
+"12",
+"13",
+"14",
+"15",
+"16",
+"17",
+"18",
+"19",
+"20" 
+],
+"xrange": [     -1.5,     20.5 ],
+"xline": true,
+"xticks": true,
+"y": [
+      -15,
+     -10,
+      -5,
+       0,
+       5 
+],
+"ylab": [
+ "-15",
+"-10",
+"-5",
+"0",
+"5" 
+],
+"yrange": [ -15.17861, 7.068673 ],
+"yline": true,
+"yticks": true 
+},
+"axis2": {
+ "x": [
+        0,
+       1,
+       2,
+       3,
+       4,
+       5,
+       6,
+       7,
+       8,
+       9,
+      10,
+      11,
+      12,
+      13,
+      14,
+      15,
+      16,
+      17,
+      18,
+      19,
+      20 
+],
+"xlab": [
+ "0",
+"1",
+"2",
+"3",
+"4",
+"5",
+"6",
+"7",
+"8",
+"9",
+"10",
+"11",
+"12",
+"13",
+"14",
+"15",
+"16",
+"17",
+"18",
+"19",
+"20" 
+],
+"xrange": [     -1.5,     20.5 ],
+"xline": true,
+"xticks": true,
+"y": [
+      -30,
+     -20,
+     -10,
+       0 
+],
+"ylab": [
+ "-30",
+"-20",
+"-10",
+"0" 
+],
+"yrange": [ -31.97181, 9.141995 ],
+"yline": true,
+"yticks": true 
+},
+"axis3": {
+ "x": [
+        0,
+       1,
+       2,
+       3,
+       4,
+       5,
+       6,
+       7,
+       8,
+       9,
+      10,
+      11,
+      12,
+      13,
+      14,
+      15,
+      16,
+      17,
+      18,
+      19,
+      20 
+],
+"xlab": [
+ "0",
+"1",
+"2",
+"3",
+"4",
+"5",
+"6",
+"7",
+"8",
+"9",
+"10",
+"11",
+"12",
+"13",
+"14",
+"15",
+"16",
+"17",
+"18",
+"19",
+"20" 
+],
+"xrange": [     -1.5,     20.5 ],
+"xline": true,
+"xticks": true,
+"y": [
+       -4,
+       0,
+       4 
+],
+"ylab": [
+ "-4",
+"0",
+"4" 
+],
+"yrange": [   -7.125,    6.625 ],
+"yline": true,
+"yticks": true 
+},
+"xtitle": "Step number",
+"strip_text_xsize": "11pt",
+"xsize": "11pt",
+"xangle":        0,
+"xanchor": "middle",
+"ytitle": "",
+"strip_text_ysize": "11pt",
+"ysize": "11pt",
+"yangle":        0,
+"yanchor": "end",
+"xlabs": [
+ "0",
+"1",
+"2",
+"3",
+"4",
+"5",
+"6",
+"7",
+"8",
+"9",
+"10",
+"11",
+"12",
+"13",
+"14",
+"15",
+"16",
+"17",
+"18",
+"19",
+"20" 
+],
+"ylabs": [
+ "-15",
+"-10",
+"-5",
+"0",
+"5",
+"-30",
+"-20",
+"-4",
+"4" 
+],
+"title": "Select step and initial region size Δ",
+"title_size": "13.2pt",
+"options": {
+ "width":      500,
+"height":      500 
+},
+"span": {
+ "rowspan": null,
+"colspan": null,
+"last_in_row": null 
+},
+"geoms": [
+ "geom1_line_steps",
+"geom2_text_steps",
+"geom3_tallrect_steps",
+"geom4_point_steps",
+"geom5_text_steps" 
+] 
+},
+"variables": {
+ "panel_margin_lines":     0.25,
+"legend": {
+ "name": {
+ "guide": "legend",
+"geoms": [ "path", "point", "point" ],
+"title": "Vector",
+"class": "name",
+"selector": "name",
+"is_discrete": true,
+"legend_type": "colour",
+"text_size": "8.8pt",
+"title_size": "11pt",
+"entries": [
+ {
+ "pathcolour": "#F8766D",
+"pathsize":      0.5,
+"pathlinetype":        1,
+"label": "cgrad",
+"pointcolour": "#F8766D",
+"pointshape":       21,
+"pointsize":        4,
+"pointstroke":      0.5 
+},
+{
+ "pathcolour": "#00BA38",
+"pathsize":      0.5,
+"pathlinetype":        1,
+"label": "iterate",
+"pointcolour": "#00BA38",
+"pointshape":       21,
+"pointsize":        4,
+"pointstroke":      0.5 
+},
+{
+ "pathcolour": "#619CFF",
+"pathsize":      0.5,
+"pathlinetype":        1,
+"label": "neg.grad",
+"pointcolour": "#619CFF",
+"pointshape":       21,
+"pointsize":        4,
+"pointstroke":      0.5 
+} 
+] 
+},
+"log10.f": {
+ "guide": "legend",
+"geoms": "polygon",
+"title": "log10.f",
+"class": "log10.f",
+"selector": null,
+"is_discrete": false,
+"legend_type": "fill",
+"text_size": "8.8pt",
+"title_size": "11pt",
+"entries": [
+ {
+ "polygonfill": "#D1B4FF",
+"polygonsize":      0.1,
+"polygonlinetype":        1,
+"label": "2" 
+},
+{
+ "polygonfill": "#9366FF",
+"polygonsize":      0.1,
+"polygonlinetype":        1,
+"label": "1" 
+},
+{
+ "polygonfill": "#0000FF",
+"polygonsize":      0.1,
+"polygonlinetype":        1,
+"label": "0" 
+} 
+] 
+} 
+},
+"strips": {
+ "top": [
+ "" 
+],
+"right": [
+ "" 
+],
+"n": {
+ "top":        0,
+"right":        0 
+} 
+},
+"layout": {
+ "PANEL": [ 1 ],
+"ROW": [ 1 ],
+"COL": [ 1 ],
+"SCALE_X": [ 1 ],
+"SCALE_Y": [ 1 ],
+"AXIS_X": [ true ],
+"AXIS_Y": [ true ],
+"coord_fixed": [ false ],
+"width_proportion": [        1 ],
+"height_proportion": [        1 ] 
+},
+"panel_background": {
+ "fill": "#EBEBEB",
+"colour": "transparent",
+"size":      0.5,
+"linetype":        1 
+},
+"panel_border": [],
+"grid_major": {
+ "colour": "#FFFFFF",
+"size":      0.5,
+"linetype":        1,
+"lineend": "butt",
+"loc": {
+ "x": [
+ [
+       -5,
+    -2.5,
+       0,
+     2.5,
+       5 
+] 
+],
+"y": [
+ [
+       -5,
+    -2.5,
+       0,
+     2.5,
+       5 
+] 
+] 
+} 
+},
+"grid_minor": {
+ "colour": "#FFFFFF",
+"size":     0.25,
+"linetype":        1,
+"lineend": "butt",
+"loc": {
+ "x": [
+ [
+       -5,
+   -3.75,
+    -2.5,
+   -1.25,
+       0,
+    1.25,
+     2.5,
+    3.75,
+       5 
+] 
+],
+"y": [
+ [
+       -5,
+   -3.75,
+    -2.5,
+   -1.25,
+       0,
+    1.25,
+     2.5,
+    3.75,
+       5 
+] 
+] 
+} 
+},
+"axis1": {
+ "x": [
+       -5,
+    -2.5,
+       0,
+     2.5,
+       5 
+],
+"xlab": [
+ "-5.0",
+"-2.5",
+"0.0",
+"2.5",
+"5.0" 
+],
+"xrange": [     -5.5,      5.5 ],
+"xline": true,
+"xticks": true,
+"y": [
+       -5,
+    -2.5,
+       0,
+     2.5,
+       5 
+],
+"ylab": [
+ "-5.0",
+"-2.5",
+"0.0",
+"2.5",
+"5.0" 
+],
+"yrange": [     -5.5,      5.5 ],
+"yline": true,
+"yticks": true 
+},
+"xtitle": "x1 = first optimization variable",
+"strip_text_xsize": "11pt",
+"xsize": "11pt",
+"xangle":        0,
+"xanchor": "middle",
+"ytitle": "x2 = second optimization variable",
+"strip_text_ysize": "11pt",
+"ysize": "11pt",
+"yangle":        0,
+"yanchor": "end",
+"xlabs": [
+ "-5.0",
+"-2.5",
+"0.0",
+"2.5",
+"5.0" 
+],
+"ylabs": [
+ "-5.0",
+"-2.5",
+"0.0",
+"2.5",
+"5.0" 
+],
+"title": "Cost f(x), select x start",
+"title_size": "13.2pt",
+"options": {
+ "width":      500,
+"height":      500 
+},
+"span": {
+ "rowspan": null,
+"colspan": null,
+"last_in_row": true 
+},
+"geoms": [
+ "geom6_tile_variables",
+"geom7_path_variables",
+"geom8_segment_variables",
+"geom9_point_variables",
+"geom10_point_variables",
+"geom11_text_variables",
+"geom12_path_variables",
+"geom13_point_variables" 
+] 
+},
+"initx": {
+ "panel_margin_lines":     0.25,
+"legend": {
+ "log10.f": {
+ "guide": "legend",
+"geoms": "polygon",
+"title": "log10.f",
+"class": "log10.f",
+"selector": null,
+"is_discrete": false,
+"legend_type": "fill",
+"text_size": "8.8pt",
+"title_size": "11pt",
+"entries": [
+ {
+ "polygonfill": "#D1B4FF",
+"polygonsize":      0.1,
+"polygonlinetype":        1,
+"label": "2" 
+},
+{
+ "polygonfill": "#9366FF",
+"polygonsize":      0.1,
+"polygonlinetype":        1,
+"label": "1" 
+},
+{
+ "polygonfill": "#0000FF",
+"polygonsize":      0.1,
+"polygonlinetype":        1,
+"label": "0" 
+} 
+] 
+} 
+},
+"strips": {
+ "top": [
+ "" 
+],
+"right": [
+ "" 
+],
+"n": {
+ "top":        0,
+"right":        0 
+} 
+},
+"layout": {
+ "PANEL": [ 1 ],
+"ROW": [ 1 ],
+"COL": [ 1 ],
+"SCALE_X": [ 1 ],
+"SCALE_Y": [ 1 ],
+"AXIS_X": [ true ],
+"AXIS_Y": [ true ],
+"coord_fixed": [ false ],
+"width_proportion": [        1 ],
+"height_proportion": [        1 ] 
+},
+"panel_background": {
+ "fill": "#EBEBEB",
+"colour": "transparent",
+"size":      0.5,
+"linetype":        1 
+},
+"panel_border": [],
+"grid_major": {
+ "colour": "#FFFFFF",
+"size":      0.5,
+"linetype":        1,
+"lineend": "butt",
+"loc": {
+ "x": [
+ [
+       -5,
+    -2.5,
+       0,
+     2.5,
+       5 
+] 
+],
+"y": [
+ [
+       -5,
+    -2.5,
+       0,
+     2.5,
+       5 
+] 
+] 
+} 
+},
+"grid_minor": {
+ "colour": "#FFFFFF",
+"size":     0.25,
+"linetype":        1,
+"lineend": "butt",
+"loc": {
+ "x": [
+ [
+       -5,
+   -3.75,
+    -2.5,
+   -1.25,
+       0,
+    1.25,
+     2.5,
+    3.75,
+       5 
+] 
+],
+"y": [
+ [
+       -5,
+   -3.75,
+    -2.5,
+   -1.25,
+       0,
+    1.25,
+     2.5,
+    3.75,
+       5 
+] 
+] 
+} 
+},
+"axis1": {
+ "x": [
+       -5,
+    -2.5,
+       0,
+     2.5,
+       5 
+],
+"xlab": [
+ "-5.0",
+"-2.5",
+"0.0",
+"2.5",
+"5.0" 
+],
+"xrange": [     -5.5,      5.5 ],
+"xline": true,
+"xticks": true,
+"y": [
+       -5,
+    -2.5,
+       0,
+     2.5,
+       5 
+],
+"ylab": [
+ "-5.0",
+"-2.5",
+"0.0",
+"2.5",
+"5.0" 
+],
+"yrange": [     -5.5,      5.5 ],
+"yline": true,
+"yticks": true 
+},
+"xtitle": "V1",
+"strip_text_xsize": "11pt",
+"xsize": "11pt",
+"xangle":        0,
+"xanchor": "middle",
+"ytitle": "V2",
+"strip_text_ysize": "11pt",
+"ysize": "11pt",
+"yangle":        0,
+"yanchor": "end",
+"xlabs": [
+ "-5.0",
+"-2.5",
+"0.0",
+"2.5",
+"5.0" 
+],
+"ylabs": [
+ "-5.0",
+"-2.5",
+"0.0",
+"2.5",
+"5.0" 
+],
+"title": "Select initial values",
+"title_size": "13.2pt",
+"options": {
+ "width":      500,
+"height":      500 
+},
+"span": {
+ "rowspan": null,
+"colspan": null,
+"last_in_row": null 
+},
+"geoms": [
+ "geom14_tile_initx",
+"geom15_path_initx",
+"geom16_path_initx",
+"geom17_point_initx",
+"geom18_point_initx",
+"geom19_text_initx" 
+] 
+},
+"q": {
+ "panel_margin_lines":     0.25,
+"legend": {
+ "Relative q(d)": {
+ "guide": "legend",
+"geoms": "polygon",
+"title": "Relative q(d)",
+"class": "Relative q(d)",
+"selector": null,
+"is_discrete": false,
+"legend_type": "fill",
+"text_size": "8.8pt",
+"title_size": "11pt",
+"entries": [
+ {
+ "polygonfill": "#FFFFFF",
+"polygonsize":      0.1,
+"polygonlinetype":        1,
+"label": "1.00" 
+},
+{
+ "polygonfill": "#DCC4FF",
+"polygonsize":      0.1,
+"polygonlinetype":        1,
+"label": "0.75" 
+},
+{
+ "polygonfill": "#B38BFF",
+"polygonsize":      0.1,
+"polygonlinetype":        1,
+"label": "0.50" 
+},
+{
+ "polygonfill": "#7E52FF",
+"polygonsize":      0.1,
+"polygonlinetype":        1,
+"label": "0.25" 
+},
+{
+ "polygonfill": "#0000FF",
+"polygonsize":      0.1,
+"polygonlinetype":        1,
+"label": "0.00" 
+} 
+] 
+},
+"name": {
+ "guide": "legend",
+"geoms": [ "path", "point", "point" ],
+"title": "Vector",
+"class": "name",
+"selector": "name",
+"is_discrete": true,
+"legend_type": "colour",
+"text_size": "8.8pt",
+"title_size": "11pt",
+"entries": [
+ {
+ "pathcolour": "#F8766D",
+"pathsize":      0.5,
+"pathlinetype":        1,
+"label": "dir",
+"pointcolour": "#F8766D",
+"pointshape":       21,
+"pointsize":        4,
+"pointstroke":      0.5 
+},
+{
+ "pathcolour": "#7CAE00",
+"pathsize":      0.5,
+"pathlinetype":        1,
+"label": "min",
+"pointcolour": "#7CAE00",
+"pointshape":       21,
+"pointsize":        4,
+"pointstroke":      0.5 
+},
+{
+ "pathcolour": "#00BFC4",
+"pathsize":      0.5,
+"pathlinetype":        1,
+"label": "p",
+"pointcolour": "#00BFC4",
+"pointshape":       21,
+"pointsize":        4,
+"pointstroke":      0.5 
+},
+{
+ "pathcolour": "#C77CFF",
+"pathsize":      0.5,
+"pathlinetype":        1,
+"label": "result",
+"pointcolour": "#C77CFF",
+"pointshape":       21,
+"pointsize":        4,
+"pointstroke":      0.5 
+} 
+] 
+} 
+},
+"strips": {
+ "top": [
+ "" 
+],
+"right": [
+ "" 
+],
+"n": {
+ "top":        0,
+"right":        0 
+} 
+},
+"layout": {
+ "PANEL": [ 1 ],
+"ROW": [ 1 ],
+"COL": [ 1 ],
+"SCALE_X": [ 1 ],
+"SCALE_Y": [ 1 ],
+"AXIS_X": [ true ],
+"AXIS_Y": [ true ],
+"coord_fixed": [ true ],
+"width_proportion": [        1 ],
+"height_proportion": [        1 ] 
+},
+"panel_background": {
+ "fill": "#EBEBEB",
+"colour": "transparent",
+"size":      0.5,
+"linetype":        1 
+},
+"panel_border": [],
+"grid_major": {
+ "colour": "#FFFFFF",
+"size":      0.5,
+"linetype":        1,
+"lineend": "butt",
+"loc": {
+ "x": [
+ [
+       -1,
+       0,
+       1 
+] 
+],
+"y": [
+ [
+       -1,
+       0,
+       1 
+] 
+] 
+} 
+},
+"grid_minor": {
+ "colour": "#FFFFFF",
+"size":     0.25,
+"linetype":        1,
+"lineend": "butt",
+"loc": {
+ "x": [
+ [
+       -1,
+    -0.5,
+       0,
+     0.5,
+       1 
+] 
+],
+"y": [
+ [
+       -1,
+    -0.5,
+       0,
+     0.5,
+       1 
+] 
+] 
+} 
+},
+"axis1": {
+ "x": [
+       -1,
+       0,
+       1 
+],
+"xlab": [
+ "-Δ",
+"0",
+"Δ" 
+],
+"xrange": [     -1.1,      1.1 ],
+"xline": true,
+"xticks": true,
+"y": [
+       -1,
+       0,
+       1 
+],
+"ylab": [
+ "-Δ",
+"0",
+"Δ" 
+],
+"yrange": [     -1.1,      1.1 ],
+"yline": true,
+"yticks": true 
+},
+"xtitle": "d1 relative to trust region",
+"strip_text_xsize": "11pt",
+"xsize": "11pt",
+"xangle":        0,
+"xanchor": "middle",
+"ytitle": "d2 relative to trust region",
+"strip_text_ysize": "11pt",
+"ysize": "11pt",
+"yangle":        0,
+"yanchor": "end",
+"xlabs": [
+ "-Δ",
+"0",
+"Δ" 
+],
+"ylabs": [
+ "-Δ",
+"0",
+"Δ" 
+],
+"title": "q(d), select conj. grad. iteration",
+"title_size": "13.2pt",
+"options": {
+ "width":      500,
+"height":      500 
+},
+"span": {
+ "rowspan": null,
+"colspan": null,
+"last_in_row": null 
+},
+"geoms": [
+ "geom20_tile_q",
+"geom21_path_q",
+"geom22_segment_q",
+"geom23_point_q",
+"geom24_point_q",
+"geom25_point_q",
+"geom26_text_q" 
+] 
+} 
+},
+"source": "https://github.com/tdhock/2026-05-nlopt/blob/main/figure-trust-region-2D.R",
+"title": "2D Trust region and conjugate gradient" 
+}
